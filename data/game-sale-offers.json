@@ -1,17 +1,1504 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T03:10:33.015Z",
+  "generatedAt": "2026-11-29T12:00:40.391Z",
   "country": "JP",
   "currency": "JPY",
   "status": "ok",
-  "items": [],
+  "items": [
+    {
+      "id": "steam:2947440",
+      "appId": 2947440,
+      "title": "SILENT HILL f",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/2947440/?cc=jp&l=japanese",
+      "regularPrice": 8580,
+      "salePrice": 2402,
+      "discountPercent": 72,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-11-29T12:00:40.391Z",
+      "endsAt": "2026-12-09T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A2947440%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/2947440/?cc=jp&l=japanese",
+        "appId": 2947440,
+        "packageId": 1049570,
+        "discountEndDate": 1796839200,
+        "checkedAt": "2026-11-29T12:00:40.391Z",
+        "regularPrice": 8580,
+        "salePrice": 2402,
+        "discountPercent": 72,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-11-29T18:00:40.391Z",
+      "priceValidUntil": "2026-11-30T12:00:40.391Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=2947440&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/7e5d923ac622bd1775ebc9b5d4b5b0a24bf5ed40/header.jpg?t=1770169624",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261129-481556"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261129-481556",
+          "title": "『サイバーパンク2077』が70％オフで約2600円。『SILENT HILL f』は72％オフの約2400円。『デトロイト ビカム ヒューマン』は90％オフでわずか450円。今週の高割引率PCゲーム",
+          "publishedAt": "2026-11-29T08:05:56.000Z",
+          "topicId": "auto-games-サイバーパンク2077-が70-オフで約2600円-silent-hill-f-は72-オフの約2400円-デトロイト-ビカム-ヒューマン-は90-オフでわずか-automaton-media.com/articles/newsjp/20261129-481556",
+          "gameTitle": "SILENT HILL f"
+        }
+      ],
+      "featuredInArticle": true,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 2947440
+          },
+          "kind": "release",
+          "checkedAt": "2026-11-29T12:00:40.391Z",
+          "freshUntil": "2026-11-29T18:00:40.391Z",
+          "date": "2025-09-24",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=2947440&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:1091500",
+      "appId": 1091500,
+      "title": "サイバーパンク2077",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/1091500/?cc=jp&l=japanese",
+      "regularPrice": 8778,
+      "salePrice": 2633,
+      "discountPercent": 70,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-11-29T12:00:40.391Z",
+      "endsAt": null,
+      "deadlineSource": null,
+      "freshUntil": "2026-11-29T18:00:40.391Z",
+      "priceValidUntil": "2026-11-30T12:00:40.391Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=1091500&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/48a93d6445a67520ea49833c93dae8f2e68fc540/header_alt_assets_9.jpg?t=1794474878",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261129-481556"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261129-481556",
+          "title": "『サイバーパンク2077』が70％オフで約2600円。『SILENT HILL f』は72％オフの約2400円。『デトロイト ビカム ヒューマン』は90％オフでわずか450円。今週の高割引率PCゲーム",
+          "publishedAt": "2026-11-29T08:05:56.000Z",
+          "topicId": "auto-games-サイバーパンク2077-が70-オフで約2600円-silent-hill-f-は72-オフの約2400円-デトロイト-ビカム-ヒューマン-は90-オフでわずか-automaton-media.com/articles/newsjp/20261129-481556",
+          "gameTitle": "サイバーパンク2077"
+        }
+      ],
+      "featuredInArticle": true,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 1091500
+          },
+          "kind": "release",
+          "checkedAt": "2026-11-29T12:00:40.391Z",
+          "freshUntil": "2026-11-29T18:00:40.391Z",
+          "date": "2020-12-09",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=1091500&cc=jp&l=japanese",
+            "verified": true
+          }
+        },
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 1091500
+          },
+          "kind": "update",
+          "checkedAt": "2026-11-29T12:00:40.391Z",
+          "freshUntil": "2026-11-29T18:00:40.391Z",
+          "eventId": "steam-announcement-671757730685388198",
+          "date": "2026-10-21T15:45:15.000Z",
+          "title": "Check out what's coming to Cyberpunk 2077 in the Edgerunners 2 Update!",
+          "eventType": "release-notes",
+          "source": {
+            "kind": "official-game",
+            "gameKey": "steam:1091500",
+            "url": "https://steamcommunity.com/ogg/1091500/announcements/detail/671757730685388198",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:311690",
+      "appId": 311690,
+      "title": "Enter the Gungeon",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/311690/?cc=jp&l=japanese",
+      "regularPrice": 1700,
+      "salePrice": 340,
+      "discountPercent": 80,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-11-29T12:00:40.391Z",
+      "endsAt": "2026-11-30T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A311690%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/311690/?cc=jp&l=japanese",
+        "appId": 311690,
+        "packageId": 46873,
+        "discountEndDate": 1796061600,
+        "checkedAt": "2026-11-29T12:00:40.391Z",
+        "regularPrice": 1700,
+        "salePrice": 340,
+        "discountPercent": 80,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-11-29T18:00:40.391Z",
+      "priceValidUntil": "2026-11-30T12:00:40.391Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=311690&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311690/02a3c050bb8d038bc411db79afcb11f1a320d98a/header_japanese.jpg?t=1779733990",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261129-481556"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261129-481556",
+          "title": "『サイバーパンク2077』が70％オフで約2600円。『SILENT HILL f』は72％オフの約2400円。『デトロイト ビカム ヒューマン』は90％オフでわずか450円。今週の高割引率PCゲーム",
+          "publishedAt": "2026-11-29T08:05:56.000Z",
+          "topicId": "auto-games-サイバーパンク2077-が70-オフで約2600円-silent-hill-f-は72-オフの約2400円-デトロイト-ビカム-ヒューマン-は90-オフでわずか-automaton-media.com/articles/newsjp/20261129-481556",
+          "gameTitle": "Enter the Gungeon"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 311690
+          },
+          "kind": "release",
+          "checkedAt": "2026-11-29T12:00:40.391Z",
+          "freshUntil": "2026-11-29T18:00:40.391Z",
+          "date": "2016-04-05",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=311690&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:2403620",
+      "appId": 2403620,
+      "title": "Air Twister",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/2403620/?cc=jp&l=japanese",
+      "regularPrice": 2800,
+      "salePrice": 560,
+      "discountPercent": 80,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-11-29T12:00:40.391Z",
+      "endsAt": "2026-11-30T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A2403620%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/2403620/?cc=jp&l=japanese",
+        "appId": 2403620,
+        "packageId": 864879,
+        "discountEndDate": 1796061600,
+        "checkedAt": "2026-11-29T12:00:40.391Z",
+        "regularPrice": 2800,
+        "salePrice": 560,
+        "discountPercent": 80,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-11-29T18:00:40.391Z",
+      "priceValidUntil": "2026-11-30T12:00:40.391Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=2403620&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2403620/header_japanese.jpg?t=1768984598",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261129-481556"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261129-481556",
+          "title": "『サイバーパンク2077』が70％オフで約2600円。『SILENT HILL f』は72％オフの約2400円。『デトロイト ビカム ヒューマン』は90％オフでわずか450円。今週の高割引率PCゲーム",
+          "publishedAt": "2026-11-29T08:05:56.000Z",
+          "topicId": "auto-games-サイバーパンク2077-が70-オフで約2600円-silent-hill-f-は72-オフの約2400円-デトロイト-ビカム-ヒューマン-は90-オフでわずか-automaton-media.com/articles/newsjp/20261129-481556",
+          "gameTitle": "Air Twister"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 2403620
+          },
+          "kind": "release",
+          "checkedAt": "2026-11-29T12:00:40.391Z",
+          "freshUntil": "2026-11-29T18:00:40.391Z",
+          "date": "2023-11-10",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=2403620&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:1309950",
+      "appId": 1309950,
+      "title": "Children of the Sun",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/1309950/?cc=jp&l=japanese",
+      "regularPrice": 1700,
+      "salePrice": 425,
+      "discountPercent": 75,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-11-29T12:00:40.391Z",
+      "endsAt": "2026-11-30T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A1309950%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/1309950/?cc=jp&l=japanese",
+        "appId": 1309950,
+        "packageId": 457291,
+        "discountEndDate": 1796061600,
+        "checkedAt": "2026-11-29T12:00:40.391Z",
+        "regularPrice": 1700,
+        "salePrice": 425,
+        "discountPercent": 75,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-11-29T18:00:40.391Z",
+      "priceValidUntil": "2026-11-30T12:00:40.391Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=1309950&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1309950/header.jpg?t=1745814512",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261129-481556"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261129-481556",
+          "title": "『サイバーパンク2077』が70％オフで約2600円。『SILENT HILL f』は72％オフの約2400円。『デトロイト ビカム ヒューマン』は90％オフでわずか450円。今週の高割引率PCゲーム",
+          "publishedAt": "2026-11-29T08:05:56.000Z",
+          "topicId": "auto-games-サイバーパンク2077-が70-オフで約2600円-silent-hill-f-は72-オフの約2400円-デトロイト-ビカム-ヒューマン-は90-オフでわずか-automaton-media.com/articles/newsjp/20261129-481556",
+          "gameTitle": "Children of the Sun"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 1309950
+          },
+          "kind": "release",
+          "checkedAt": "2026-11-29T12:00:40.391Z",
+          "freshUntil": "2026-11-29T18:00:40.391Z",
+          "date": "2024-04-09",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=1309950&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:641990",
+      "appId": 641990,
+      "title": "The Escapists 2",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/641990/?cc=jp&l=japanese",
+      "regularPrice": 1980,
+      "salePrice": 198,
+      "discountPercent": 90,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-11-29T12:00:40.391Z",
+      "endsAt": "2026-12-05T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A641990%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/641990/?cc=jp&l=japanese",
+        "appId": 641990,
+        "packageId": 178436,
+        "discountEndDate": 1796493600,
+        "checkedAt": "2026-11-29T12:00:40.391Z",
+        "regularPrice": 1980,
+        "salePrice": 198,
+        "discountPercent": 90,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-11-29T18:00:40.391Z",
+      "priceValidUntil": "2026-11-30T12:00:40.391Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=641990&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/641990/header.jpg?t=1795604869",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261129-481556"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261129-481556",
+          "title": "『サイバーパンク2077』が70％オフで約2600円。『SILENT HILL f』は72％オフの約2400円。『デトロイト ビカム ヒューマン』は90％オフでわずか450円。今週の高割引率PCゲーム",
+          "publishedAt": "2026-11-29T08:05:56.000Z",
+          "topicId": "auto-games-サイバーパンク2077-が70-オフで約2600円-silent-hill-f-は72-オフの約2400円-デトロイト-ビカム-ヒューマン-は90-オフでわずか-automaton-media.com/articles/newsjp/20261129-481556",
+          "gameTitle": "The Escapists 2"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 641990
+          },
+          "kind": "release",
+          "checkedAt": "2026-11-29T12:00:40.391Z",
+          "freshUntil": "2026-11-29T18:00:40.391Z",
+          "date": "2017-08-21",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=641990&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:1145360",
+      "appId": 1145360,
+      "title": "Hades",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/1145360/?cc=jp&l=japanese",
+      "regularPrice": 2800,
+      "salePrice": 700,
+      "discountPercent": 75,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-11-29T12:00:40.391Z",
+      "endsAt": "2026-12-01T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A1145360%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/1145360/?cc=jp&l=japanese",
+        "appId": 1145360,
+        "packageId": 415372,
+        "discountEndDate": 1796148000,
+        "checkedAt": "2026-11-29T12:00:40.391Z",
+        "regularPrice": 2800,
+        "salePrice": 700,
+        "discountPercent": 75,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-11-29T18:00:40.391Z",
+      "priceValidUntil": "2026-11-30T12:00:40.391Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=1145360&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/header.jpg?t=1758127023",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261129-481556"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261129-481556",
+          "title": "『サイバーパンク2077』が70％オフで約2600円。『SILENT HILL f』は72％オフの約2400円。『デトロイト ビカム ヒューマン』は90％オフでわずか450円。今週の高割引率PCゲーム",
+          "publishedAt": "2026-11-29T08:05:56.000Z",
+          "topicId": "auto-games-サイバーパンク2077-が70-オフで約2600円-silent-hill-f-は72-オフの約2400円-デトロイト-ビカム-ヒューマン-は90-オフでわずか-automaton-media.com/articles/newsjp/20261129-481556",
+          "gameTitle": "Hades"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 1145360
+          },
+          "kind": "release",
+          "checkedAt": "2026-11-29T12:00:40.391Z",
+          "freshUntil": "2026-11-29T18:00:40.391Z",
+          "date": "2020-09-17",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=1145360&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:1164940",
+      "appId": 1164940,
+      "title": "Trepang2",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/1164940/?cc=jp&l=japanese",
+      "regularPrice": 3499,
+      "salePrice": 699,
+      "discountPercent": 80,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-11-29T12:00:40.391Z",
+      "endsAt": "2026-12-10T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A1164940%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/1164940/?cc=jp&l=japanese",
+        "appId": 1164940,
+        "packageId": 397900,
+        "discountEndDate": 1796925600,
+        "checkedAt": "2026-11-29T12:00:40.391Z",
+        "regularPrice": 3499,
+        "salePrice": 699,
+        "discountPercent": 80,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-11-29T18:00:40.391Z",
+      "priceValidUntil": "2026-11-30T12:00:40.391Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=1164940&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1164940/header.jpg?t=1765814715",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261129-481556"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261129-481556",
+          "title": "『サイバーパンク2077』が70％オフで約2600円。『SILENT HILL f』は72％オフの約2400円。『デトロイト ビカム ヒューマン』は90％オフでわずか450円。今週の高割引率PCゲーム",
+          "publishedAt": "2026-11-29T08:05:56.000Z",
+          "topicId": "auto-games-サイバーパンク2077-が70-オフで約2600円-silent-hill-f-は72-オフの約2400円-デトロイト-ビカム-ヒューマン-は90-オフでわずか-automaton-media.com/articles/newsjp/20261129-481556",
+          "gameTitle": "Trepang2"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 1164940
+          },
+          "kind": "release",
+          "checkedAt": "2026-11-29T12:00:40.391Z",
+          "freshUntil": "2026-11-29T18:00:40.391Z",
+          "date": "2023-06-21",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=1164940&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:1336490",
+      "appId": 1336490,
+      "title": "Against the Storm アゲインスト・ザ・ストーム",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/1336490/?cc=jp&l=japanese",
+      "regularPrice": 2980,
+      "salePrice": 596,
+      "discountPercent": 80,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-11-29T12:00:40.391Z",
+      "endsAt": "2026-12-05T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A1336490%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/1336490/?cc=jp&l=japanese",
+        "appId": 1336490,
+        "packageId": 467072,
+        "discountEndDate": 1796493600,
+        "checkedAt": "2026-11-29T12:00:40.391Z",
+        "regularPrice": 2980,
+        "salePrice": 596,
+        "discountPercent": 80,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-11-29T18:00:40.391Z",
+      "priceValidUntil": "2026-11-30T12:00:40.391Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=1336490&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1336490/55e6b9fefcbdf0e9a45b8f136889f97993eed75c/header_japanese.jpg?t=1795529301",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261129-481556"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261129-481556",
+          "title": "『サイバーパンク2077』が70％オフで約2600円。『SILENT HILL f』は72％オフの約2400円。『デトロイト ビカム ヒューマン』は90％オフでわずか450円。今週の高割引率PCゲーム",
+          "publishedAt": "2026-11-29T08:05:56.000Z",
+          "topicId": "auto-games-サイバーパンク2077-が70-オフで約2600円-silent-hill-f-は72-オフの約2400円-デトロイト-ビカム-ヒューマン-は90-オフでわずか-automaton-media.com/articles/newsjp/20261129-481556",
+          "gameTitle": "Against the Storm アゲインスト・ザ・ストーム"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 1336490
+          },
+          "kind": "release",
+          "checkedAt": "2026-11-29T12:00:40.391Z",
+          "freshUntil": "2026-11-29T18:00:40.391Z",
+          "date": "2023-12-08",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=1336490&cc=jp&l=japanese",
+            "verified": true
+          }
+        },
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 1336490
+          },
+          "kind": "update",
+          "checkedAt": "2026-11-29T12:00:40.391Z",
+          "freshUntil": "2026-11-29T18:00:40.391Z",
+          "eventId": "steam-announcement-703283562262039094",
+          "date": "2026-11-03T08:26:10.000Z",
+          "title": "Patch 1.11.5 (Rebel Hideout, Homesick)",
+          "eventType": "release-notes",
+          "source": {
+            "kind": "official-game",
+            "gameKey": "steam:1336490",
+            "url": "https://steamcommunity.com/ogg/1336490/announcements/detail/703283562262039094",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:686200",
+      "appId": 686200,
+      "title": "Door Kickers: Action Squad",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/686200/?cc=jp&l=japanese",
+      "regularPrice": 1600,
+      "salePrice": 240,
+      "discountPercent": 85,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-11-29T12:00:40.391Z",
+      "endsAt": "2026-12-03T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A686200%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/686200/?cc=jp&l=japanese",
+        "appId": 686200,
+        "packageId": 196428,
+        "discountEndDate": 1796320800,
+        "checkedAt": "2026-11-29T12:00:40.391Z",
+        "regularPrice": 1600,
+        "salePrice": 240,
+        "discountPercent": 85,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-11-29T18:00:40.391Z",
+      "priceValidUntil": "2026-11-30T12:00:40.391Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=686200&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/686200/header.jpg?t=1725308354",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261129-481556"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261129-481556",
+          "title": "『サイバーパンク2077』が70％オフで約2600円。『SILENT HILL f』は72％オフの約2400円。『デトロイト ビカム ヒューマン』は90％オフでわずか450円。今週の高割引率PCゲーム",
+          "publishedAt": "2026-11-29T08:05:56.000Z",
+          "topicId": "auto-games-サイバーパンク2077-が70-オフで約2600円-silent-hill-f-は72-オフの約2400円-デトロイト-ビカム-ヒューマン-は90-オフでわずか-automaton-media.com/articles/newsjp/20261129-481556",
+          "gameTitle": "Door Kickers: Action Squad"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 686200
+          },
+          "kind": "release",
+          "checkedAt": "2026-11-29T12:00:40.391Z",
+          "freshUntil": "2026-11-29T18:00:40.391Z",
+          "date": "2018-09-10",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=686200&cc=jp&l=japanese",
+            "verified": true
+          }
+        },
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 686200
+          },
+          "kind": "update",
+          "checkedAt": "2026-11-29T12:00:40.391Z",
+          "freshUntil": "2026-11-29T18:00:40.391Z",
+          "eventId": "steam-announcement-1762501075636855848",
+          "date": "2019-02-20T09:39:30.000Z",
+          "title": "Update + announcing add-on and exciting future stuff!",
+          "eventType": "release-notes",
+          "source": {
+            "kind": "official-game",
+            "gameKey": "steam:686200",
+            "url": "https://steamcommunity.com/ogg/686200/announcements/detail/1762501075636855848",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:650510",
+      "appId": 650510,
+      "title": "ZONE OF THE ENDERS THE 2nd RUNNER : M∀RS / アヌビス ゾーン・オブ・エンダーズ : マーズ",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/650510/?cc=jp&l=japanese",
+      "regularPrice": 5478,
+      "salePrice": 1095,
+      "discountPercent": 80,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-11-29T12:00:40.391Z",
+      "endsAt": null,
+      "deadlineSource": null,
+      "freshUntil": "2026-11-29T18:00:40.391Z",
+      "priceValidUntil": "2026-11-30T12:00:40.391Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=650510&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/650510/header_japanese.jpg?t=1737487666",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261129-481556"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261129-481556",
+          "title": "『サイバーパンク2077』が70％オフで約2600円。『SILENT HILL f』は72％オフの約2400円。『デトロイト ビカム ヒューマン』は90％オフでわずか450円。今週の高割引率PCゲーム",
+          "publishedAt": "2026-11-29T08:05:56.000Z",
+          "topicId": "auto-games-サイバーパンク2077-が70-オフで約2600円-silent-hill-f-は72-オフの約2400円-デトロイト-ビカム-ヒューマン-は90-オフでわずか-automaton-media.com/articles/newsjp/20261129-481556",
+          "gameTitle": "アヌビス ゾーン・オブ・エンダーズ : マーズ"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 650510
+          },
+          "kind": "release",
+          "checkedAt": "2026-11-29T12:00:40.391Z",
+          "freshUntil": "2026-11-29T18:00:40.391Z",
+          "date": "2018-09-04",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=650510&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:1222140",
+      "appId": 1222140,
+      "title": "Detroit: Become Human",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/1222140/?cc=jp&l=japanese",
+      "regularPrice": 4500,
+      "salePrice": 450,
+      "discountPercent": 90,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-11-29T12:00:40.391Z",
+      "endsAt": "2026-11-30T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A1222140%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/1222140/?cc=jp&l=japanese",
+        "appId": 1222140,
+        "packageId": 423337,
+        "discountEndDate": 1796061600,
+        "checkedAt": "2026-11-29T12:00:40.391Z",
+        "regularPrice": 4500,
+        "salePrice": 450,
+        "discountPercent": 90,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-11-29T18:00:40.391Z",
+      "priceValidUntil": "2026-11-30T12:00:40.391Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=1222140&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/header.jpg?t=1667468479",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261129-481556"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261129-481556",
+          "title": "『サイバーパンク2077』が70％オフで約2600円。『SILENT HILL f』は72％オフの約2400円。『デトロイト ビカム ヒューマン』は90％オフでわずか450円。今週の高割引率PCゲーム",
+          "publishedAt": "2026-11-29T08:05:56.000Z",
+          "topicId": "auto-games-サイバーパンク2077-が70-オフで約2600円-silent-hill-f-は72-オフの約2400円-デトロイト-ビカム-ヒューマン-は90-オフでわずか-automaton-media.com/articles/newsjp/20261129-481556",
+          "gameTitle": "Detroit: Become Human"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 1222140
+          },
+          "kind": "release",
+          "checkedAt": "2026-11-29T12:00:40.391Z",
+          "freshUntil": "2026-11-29T18:00:40.391Z",
+          "date": "2020-06-18",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=1222140&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:5527800",
+      "appId": 5527800,
+      "title": "No Asteroids",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/5527800/?cc=jp&l=japanese",
+      "regularPrice": 1150,
+      "salePrice": 920,
+      "discountPercent": 20,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-11-29T12:00:40.391Z",
+      "endsAt": "2026-12-08T18:00:24.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A5527800%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/5527800/?cc=jp&l=japanese",
+        "appId": 5527800,
+        "packageId": 1906509,
+        "discountEndDate": 1796752824,
+        "checkedAt": "2026-11-29T12:00:40.391Z",
+        "regularPrice": 1150,
+        "salePrice": 920,
+        "discountPercent": 20,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-11-29T18:00:40.391Z",
+      "priceValidUntil": "2026-11-30T12:00:40.391Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=5527800&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/d62c870790fcce767edd856ce3e7e6df2a9b1395/header.jpg?t=1795785016",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261129-481556"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261129-481556",
+          "title": "『サイバーパンク2077』が70％オフで約2600円。『SILENT HILL f』は72％オフの約2400円。『デトロイト ビカム ヒューマン』は90％オフでわずか450円。今週の高割引率PCゲーム",
+          "publishedAt": "2026-11-29T08:05:56.000Z",
+          "topicId": "auto-games-サイバーパンク2077-が70-オフで約2600円-silent-hill-f-は72-オフの約2400円-デトロイト-ビカム-ヒューマン-は90-オフでわずか-automaton-media.com/articles/newsjp/20261129-481556",
+          "gameTitle": "No Asteroids"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 5527800
+          },
+          "kind": "release",
+          "checkedAt": "2026-11-29T12:00:40.391Z",
+          "freshUntil": "2026-11-29T18:00:40.391Z",
+          "date": "2026-11-24",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=5527800&cc=jp&l=japanese",
+            "verified": true
+          }
+        },
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 5527800
+          },
+          "kind": "update",
+          "checkedAt": "2026-11-29T12:00:40.391Z",
+          "freshUntil": "2026-11-29T18:00:40.391Z",
+          "eventId": "steam-announcement-698782503191709421",
+          "date": "2026-11-27T20:22:33.000Z",
+          "title": "Update 1.0.9 — Custom Asteroids Beta & Co-op Improvements",
+          "eventType": "release-notes",
+          "source": {
+            "kind": "official-game",
+            "gameKey": "steam:5527800",
+            "url": "https://steamcommunity.com/ogg/5527800/announcements/detail/698782503191709421",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:5513420",
+      "appId": 5513420,
+      "title": "C.L.T.",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/5513420/?cc=jp&l=japanese",
+      "regularPrice": 1400,
+      "salePrice": 980,
+      "discountPercent": 30,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-11-29T12:00:40.391Z",
+      "endsAt": "2026-12-08T18:00:04.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A5513420%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/5513420/?cc=jp&l=japanese",
+        "appId": 5513420,
+        "packageId": 1901768,
+        "discountEndDate": 1796752804,
+        "checkedAt": "2026-11-29T12:00:40.391Z",
+        "regularPrice": 1400,
+        "salePrice": 980,
+        "discountPercent": 30,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-11-29T18:00:40.391Z",
+      "priceValidUntil": "2026-11-30T12:00:40.391Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=5513420&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5513420/8e8eb9bd3f125a252747211b75492e9dffd6807c/header.jpg?t=1795533905",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261129-481556"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261129-481556",
+          "title": "『サイバーパンク2077』が70％オフで約2600円。『SILENT HILL f』は72％オフの約2400円。『デトロイト ビカム ヒューマン』は90％オフでわずか450円。今週の高割引率PCゲーム",
+          "publishedAt": "2026-11-29T08:05:56.000Z",
+          "topicId": "auto-games-サイバーパンク2077-が70-オフで約2600円-silent-hill-f-は72-オフの約2400円-デトロイト-ビカム-ヒューマン-は90-オフでわずか-automaton-media.com/articles/newsjp/20261129-481556",
+          "gameTitle": "C.L.T."
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 5513420
+          },
+          "kind": "release",
+          "checkedAt": "2026-11-29T12:00:40.391Z",
+          "freshUntil": "2026-11-29T18:00:40.391Z",
+          "date": "2026-11-24",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=5513420&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:2984800",
+      "appId": 2984800,
+      "title": "Double Whammy",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/2984800/?cc=jp&l=japanese",
+      "regularPrice": 2100,
+      "salePrice": 1890,
+      "discountPercent": 10,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-11-29T12:00:40.391Z",
+      "endsAt": "2026-12-08T18:00:59.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A2984800%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/2984800/?cc=jp&l=japanese",
+        "appId": 2984800,
+        "packageId": 1062123,
+        "discountEndDate": 1796752859,
+        "checkedAt": "2026-11-29T12:00:40.391Z",
+        "regularPrice": 2100,
+        "salePrice": 1890,
+        "discountPercent": 10,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-11-29T18:00:40.391Z",
+      "priceValidUntil": "2026-11-30T12:00:40.391Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=2984800&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2984800/cb6b2bad12edf416fac0cd1a8220525d7ed9c2a3/header.jpg?t=1795772010",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261129-481556"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261129-481556",
+          "title": "『サイバーパンク2077』が70％オフで約2600円。『SILENT HILL f』は72％オフの約2400円。『デトロイト ビカム ヒューマン』は90％オフでわずか450円。今週の高割引率PCゲーム",
+          "publishedAt": "2026-11-29T08:05:56.000Z",
+          "topicId": "auto-games-サイバーパンク2077-が70-オフで約2600円-silent-hill-f-は72-オフの約2400円-デトロイト-ビカム-ヒューマン-は90-オフでわずか-automaton-media.com/articles/newsjp/20261129-481556",
+          "gameTitle": "Double Whammy"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 2984800
+          },
+          "kind": "release",
+          "checkedAt": "2026-11-29T12:00:40.391Z",
+          "freshUntil": "2026-11-29T18:00:40.391Z",
+          "date": "2026-11-24",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=2984800&cc=jp&l=japanese",
+            "verified": true
+          }
+        },
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 2984800
+          },
+          "kind": "update",
+          "checkedAt": "2026-11-29T12:00:40.391Z",
+          "freshUntil": "2026-11-29T18:00:40.391Z",
+          "eventId": "steam-announcement-679642204775384756",
+          "date": "2026-11-28T06:56:42.000Z",
+          "title": "0.4.17.01 - ASIO support (experimental)",
+          "eventType": "release-notes",
+          "source": {
+            "kind": "official-game",
+            "gameKey": "steam:2984800",
+            "url": "https://steamcommunity.com/ogg/2984800/announcements/detail/679642204775384756",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:4253570",
+      "appId": 4253570,
+      "title": "Reshine",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/4253570/?cc=jp&l=japanese",
+      "regularPrice": 1280,
+      "salePrice": 1024,
+      "discountPercent": 20,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-11-29T12:00:40.391Z",
+      "endsAt": "2026-12-03T18:00:49.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A4253570%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/4253570/?cc=jp&l=japanese",
+        "appId": 4253570,
+        "packageId": 1488810,
+        "discountEndDate": 1796320849,
+        "checkedAt": "2026-11-29T12:00:40.391Z",
+        "regularPrice": 1280,
+        "salePrice": 1024,
+        "discountPercent": 20,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-11-29T18:00:40.391Z",
+      "priceValidUntil": "2026-11-30T12:00:40.391Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=4253570&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4253570/646bb149524f3e9fbe8e294fccf88c6d91247ac2/header_alt_assets_1.jpg?t=1795802478",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261129-481556"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261129-481556",
+          "title": "『サイバーパンク2077』が70％オフで約2600円。『SILENT HILL f』は72％オフの約2400円。『デトロイト ビカム ヒューマン』は90％オフでわずか450円。今週の高割引率PCゲーム",
+          "publishedAt": "2026-11-29T08:05:56.000Z",
+          "topicId": "auto-games-サイバーパンク2077-が70-オフで約2600円-silent-hill-f-は72-オフの約2400円-デトロイト-ビカム-ヒューマン-は90-オフでわずか-automaton-media.com/articles/newsjp/20261129-481556",
+          "gameTitle": "Reshine"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 4253570
+          },
+          "kind": "release",
+          "checkedAt": "2026-11-29T12:00:40.391Z",
+          "freshUntil": "2026-11-29T18:00:40.391Z",
+          "date": "2026-11-26",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=4253570&cc=jp&l=japanese",
+            "verified": true
+          }
+        },
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 4253570
+          },
+          "kind": "update",
+          "checkedAt": "2026-11-29T12:00:40.391Z",
+          "freshUntil": "2026-11-29T18:00:40.391Z",
+          "eventId": "steam-announcement-692027103749605003",
+          "date": "2026-11-27T15:31:24.000Z",
+          "title": "Hotfix (ID 5183)",
+          "eventType": "release-notes",
+          "source": {
+            "kind": "official-game",
+            "gameKey": "steam:4253570",
+            "url": "https://steamcommunity.com/ogg/4253570/announcements/detail/692027103749605003",
+            "verified": true
+          }
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "kind": "article",
+      "url": "https://automaton-media.com/articles/newsjp/20261129-481556",
+      "checkedAt": "2026-11-29T12:00:40.391Z",
+      "status": "ok",
+      "candidates": [
+        {
+          "appId": 2947440,
+          "articleGameTitle": "SILENT HILL f"
+        },
+        {
+          "appId": 1091500,
+          "articleGameTitle": "サイバーパンク2077"
+        },
+        {
+          "appId": 311690,
+          "articleGameTitle": "Enter the Gungeon"
+        },
+        {
+          "appId": 2403620,
+          "articleGameTitle": "Air Twister"
+        },
+        {
+          "appId": 1309950,
+          "articleGameTitle": "Children of the Sun"
+        },
+        {
+          "appId": 641990,
+          "articleGameTitle": "The Escapists 2"
+        },
+        {
+          "appId": 1145360,
+          "articleGameTitle": "Hades"
+        },
+        {
+          "appId": 1164940,
+          "articleGameTitle": "Trepang2"
+        },
+        {
+          "appId": 1336490,
+          "articleGameTitle": "Against the Storm アゲインスト・ザ・ストーム"
+        },
+        {
+          "appId": 686200,
+          "articleGameTitle": "Door Kickers: Action Squad"
+        },
+        {
+          "appId": 650510,
+          "articleGameTitle": "アヌビス ゾーン・オブ・エンダーズ : マーズ"
+        },
+        {
+          "appId": 1222140,
+          "articleGameTitle": "Detroit: Become Human"
+        },
+        {
+          "appId": 5527800,
+          "articleGameTitle": "No Asteroids"
+        },
+        {
+          "appId": 5513420,
+          "articleGameTitle": "C.L.T."
+        },
+        {
+          "appId": 2984800,
+          "articleGameTitle": "Double Whammy"
+        },
+        {
+          "appId": 4253570,
+          "articleGameTitle": "Reshine"
+        }
+      ]
+    },
+    {
+      "kind": "article",
       "url": "https://news.denfaminicogamer.jp/news/2611272z",
-      "checkedAt": "2026-11-28T21:49:10.827Z",
-      "status": "cached",
+      "checkedAt": "2026-11-29T12:00:40.391Z",
+      "status": "ok",
       "candidates": []
+    },
+    {
+      "kind": "steam",
+      "appId": 2947440,
+      "url": "https://store.steampowered.com/api/appdetails?appids=2947440&cc=jp&l=japanese",
+      "checkedAt": "2026-11-29T12:00:40.391Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261129-481556"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 1091500,
+      "url": "https://store.steampowered.com/api/appdetails?appids=1091500&cc=jp&l=japanese",
+      "checkedAt": "2026-11-29T12:00:40.391Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261129-481556"
+      ],
+      "deadlineStatus": "unknown",
+      "followUpdateStatus": "verified"
+    },
+    {
+      "kind": "steam",
+      "appId": 311690,
+      "url": "https://store.steampowered.com/api/appdetails?appids=311690&cc=jp&l=japanese",
+      "checkedAt": "2026-11-29T12:00:40.391Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261129-481556"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 2403620,
+      "url": "https://store.steampowered.com/api/appdetails?appids=2403620&cc=jp&l=japanese",
+      "checkedAt": "2026-11-29T12:00:40.391Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261129-481556"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 1309950,
+      "url": "https://store.steampowered.com/api/appdetails?appids=1309950&cc=jp&l=japanese",
+      "checkedAt": "2026-11-29T12:00:40.391Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261129-481556"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 641990,
+      "url": "https://store.steampowered.com/api/appdetails?appids=641990&cc=jp&l=japanese",
+      "checkedAt": "2026-11-29T12:00:40.391Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261129-481556"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 1145360,
+      "url": "https://store.steampowered.com/api/appdetails?appids=1145360&cc=jp&l=japanese",
+      "checkedAt": "2026-11-29T12:00:40.391Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261129-481556"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 1164940,
+      "url": "https://store.steampowered.com/api/appdetails?appids=1164940&cc=jp&l=japanese",
+      "checkedAt": "2026-11-29T12:00:40.391Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261129-481556"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 1336490,
+      "url": "https://store.steampowered.com/api/appdetails?appids=1336490&cc=jp&l=japanese",
+      "checkedAt": "2026-11-29T12:00:40.391Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261129-481556"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "verified"
+    },
+    {
+      "kind": "steam",
+      "appId": 686200,
+      "url": "https://store.steampowered.com/api/appdetails?appids=686200&cc=jp&l=japanese",
+      "checkedAt": "2026-11-29T12:00:40.391Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261129-481556"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "verified"
+    },
+    {
+      "kind": "steam",
+      "appId": 650510,
+      "url": "https://store.steampowered.com/api/appdetails?appids=650510&cc=jp&l=japanese",
+      "checkedAt": "2026-11-29T12:00:40.391Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261129-481556"
+      ],
+      "deadlineStatus": "unknown",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 1222140,
+      "url": "https://store.steampowered.com/api/appdetails?appids=1222140&cc=jp&l=japanese",
+      "checkedAt": "2026-11-29T12:00:40.391Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261129-481556"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 5527800,
+      "url": "https://store.steampowered.com/api/appdetails?appids=5527800&cc=jp&l=japanese",
+      "checkedAt": "2026-11-29T12:00:40.391Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261129-481556"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "verified"
+    },
+    {
+      "kind": "steam",
+      "appId": 5513420,
+      "url": "https://store.steampowered.com/api/appdetails?appids=5513420&cc=jp&l=japanese",
+      "checkedAt": "2026-11-29T12:00:40.391Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261129-481556"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 2984800,
+      "url": "https://store.steampowered.com/api/appdetails?appids=2984800&cc=jp&l=japanese",
+      "checkedAt": "2026-11-29T12:00:40.391Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261129-481556"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "verified"
+    },
+    {
+      "kind": "steam",
+      "appId": 4253570,
+      "url": "https://store.steampowered.com/api/appdetails?appids=4253570&cc=jp&l=japanese",
+      "checkedAt": "2026-11-29T12:00:40.391Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261129-481556"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "verified"
     }
   ]
 }

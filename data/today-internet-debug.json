@@ -1,42 +1,94 @@
 {
-  "generatedAt": "2026-11-29T20:27:06.143Z",
+  "generatedAt": "2026-11-30T02:15:56.946Z",
   "fallbackUsed": false,
-  "selectedClusterId": "today-cluster-30",
-  "selectedTitle": "【速報】朝日新聞、首相に関する記事の公開停止",
+  "selectedClusterId": "today-cluster-12",
+  "selectedTitle": "【注目】「監禁された少女」が母親を説得し地下から脱出するゲーム『Am I Nima』Steamで「圧倒的に好評」に。発売2日で1035件ものレビュー集まる",
   "candidates": [
     {
-      "clusterId": "today-cluster-30",
-      "title": "【速報】朝日新聞、首相に関する記事の公開停止",
-      "category": "politics",
+      "clusterId": "today-cluster-12",
+      "title": "【注目】「監禁された少女」が母親を説得し地下から脱出するゲーム『Am I Nima』Steamで「圧倒的に好評」に。発売2日で1035件ものレビュー集まる",
+      "category": "games",
       "categories": [
-        "politics",
-        "business",
-        "sns",
+        "games",
+        "game-features",
         "net-culture",
-        "entertainment",
         "general"
       ],
-      "buzzScore": 72,
-      "confidence": 0.45,
+      "buzzScore": 83.7,
+      "confidence": 0.53,
       "articleCount": 3,
       "sourceCount": 2,
       "uniqueDomainCount": 2,
       "whyRanked": [
+        "直近数時間で関連記事が増加",
         "既存トレンド指標でも反応が強い",
-        "海外SNSでも関連投稿が増加"
+        "アーカイブ上でも近い話題が連続出現"
       ],
       "scoreBreakdown": {
         "coverage": 5.4,
         "sourceDiversity": 4.7,
-        "trend": 22,
+        "trend": 18.9,
         "internetNativeBoost": 8,
-        "search": 6.5,
-        "social": 8.4,
-        "velocity": 0,
-        "freshness": 5.5,
+        "search": 6.3,
+        "social": 7.4,
+        "velocity": 8,
+        "freshness": 8.5,
         "authority": 2.5,
-        "categoryBias": 9,
+        "categoryBias": 14,
         "penalty": 0
+      },
+      "externalSignalStats": {
+        "searchScore": 0,
+        "socialScore": 0,
+        "searchAvailable": false,
+        "socialAvailable": false
+      },
+      "internalSignalStats": {
+        "browseMatchCount": 1,
+        "archiveMatchCount": 2,
+        "repeatedAppearanceScore": 30,
+        "crossCategoryScore": 80,
+        "archiveHeatScore": 86,
+        "internalSearchScore": 49.6,
+        "internalSocialScore": 57.5
+      },
+      "externalSignalErrors": [
+        "search:http 429 Too Many Requests",
+        "reddit:http 403 Blocked",
+        "bluesky:http 403 Forbidden"
+      ]
+    },
+    {
+      "clusterId": "today-cluster-3",
+      "title": "【58％オフ】「Adobe Creative Cloud Pro」オンラインコード版12か月分が58％オフとなる大型セール開催中！参考価格10万2960円→「4万2811円」で購入できる大特価",
+      "category": "tech",
+      "categories": [
+        "tech",
+        "games",
+        "net-culture",
+        "general"
+      ],
+      "buzzScore": 71,
+      "confidence": 0.43,
+      "articleCount": 2,
+      "sourceCount": 1,
+      "uniqueDomainCount": 1,
+      "whyRanked": [
+        "直近数時間で関連記事が増加",
+        "既存トレンド指標でも反応が強い"
+      ],
+      "scoreBreakdown": {
+        "coverage": 3.6,
+        "sourceDiversity": 2.3,
+        "trend": 18,
+        "internetNativeBoost": 8,
+        "search": 5.7,
+        "social": 7,
+        "velocity": 5.3,
+        "freshness": 8.5,
+        "authority": 1.5,
+        "categoryBias": 14,
+        "penalty": -3
       },
       "externalSignalStats": {
         "searchScore": 0,
@@ -48,10 +100,10 @@
         "browseMatchCount": 1,
         "archiveMatchCount": 1,
         "repeatedAppearanceScore": 24,
-        "crossCategoryScore": 100,
-        "archiveHeatScore": 100,
-        "internalSearchScore": 50.6,
-        "internalSocialScore": 65.8
+        "crossCategoryScore": 80,
+        "archiveHeatScore": 82,
+        "internalSearchScore": 44.3,
+        "internalSocialScore": 54.8
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",
@@ -60,19 +112,18 @@
       ]
     },
     {
-      "clusterId": "today-cluster-1350",
-      "title": "農家「このタイプは初めて」→収穫したリンゴを見ると……　目を疑う光景に「任天堂に是非報告しましょう！」",
-      "category": "sns",
+      "clusterId": "today-cluster-1083",
+      "title": "壊れたSwitchを任天堂へ修理に出したら……返ってきた“まさかの状態”が27万表示「すごい」「ホスピタリティー」",
+      "category": "games",
       "categories": [
-        "sns",
         "games",
         "entertainment",
+        "sns",
         "net-culture",
-        "general",
-        "matome"
+        "general"
       ],
-      "buzzScore": 65.5,
-      "confidence": 0.35,
+      "buzzScore": 69.2,
+      "confidence": 0.38,
       "articleCount": 2,
       "sourceCount": 2,
       "uniqueDomainCount": 2,
@@ -82,9 +133,9 @@
       "scoreBreakdown": {
         "coverage": 3.6,
         "sourceDiversity": 4.7,
-        "trend": 18,
+        "trend": 21.1,
         "internetNativeBoost": 8,
-        "search": 3.9,
+        "search": 4.6,
         "social": 7.2,
         "velocity": 0,
         "freshness": 3.5,
@@ -103,8 +154,8 @@
         "archiveMatchCount": 1,
         "repeatedAppearanceScore": 3,
         "crossCategoryScore": 100,
-        "archiveHeatScore": 82,
-        "internalSearchScore": 30.7,
+        "archiveHeatScore": 96,
+        "internalSearchScore": 35.6,
         "internalSocialScore": 56.4
       },
       "externalSignalErrors": [
@@ -114,87 +165,37 @@
       ]
     },
     {
-      "clusterId": "today-cluster-533",
-      "title": "壊れたSwitchを任天堂へ修理に出したら……返ってきた“まさかの状態”が27万表示「すごい」「ホスピタリティー」",
-      "category": "games",
-      "categories": [
-        "games",
-        "entertainment",
-        "sns",
-        "net-culture",
-        "general"
-      ],
-      "buzzScore": 63.2,
-      "confidence": 0.33,
-      "articleCount": 1,
-      "sourceCount": 1,
-      "uniqueDomainCount": 1,
-      "whyRanked": [
-        "既存トレンド指標でも反応が強い"
-      ],
-      "scoreBreakdown": {
-        "coverage": 1.8,
-        "sourceDiversity": 2.3,
-        "trend": 21.1,
-        "internetNativeBoost": 8,
-        "search": 4.6,
-        "social": 7.3,
-        "velocity": 0,
-        "freshness": 5.5,
-        "authority": 1.5,
-        "categoryBias": 14,
-        "penalty": -3
-      },
-      "externalSignalStats": {
-        "searchScore": 0,
-        "socialScore": 0,
-        "searchAvailable": false,
-        "socialAvailable": false
-      },
-      "internalSignalStats": {
-        "browseMatchCount": 0,
-        "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 4.2,
-        "crossCategoryScore": 100,
-        "archiveHeatScore": 96,
-        "internalSearchScore": 36.3,
-        "internalSocialScore": 56.9
-      },
-      "externalSignalErrors": [
-        "search:http 429 Too Many Requests",
-        "reddit:http 403 Blocked",
-        "bluesky:http 403 Forbidden"
-      ]
-    },
-    {
-      "clusterId": "today-cluster-41",
-      "title": "政治資金でメイク代など“ビジュアル”関連支出500万円超…高市首相の収支報告書にSNS疑問",
+      "clusterId": "today-cluster-72",
+      "title": "首相会見の分析記事、公開停止　朝日新聞、専門家側に政治資金",
       "category": "politics",
       "categories": [
         "politics",
-        "net-culture",
+        "business",
         "sns",
+        "net-culture",
+        "entertainment",
         "general"
       ],
-      "buzzScore": 62.9,
-      "confidence": 0.43,
+      "buzzScore": 66.3,
+      "confidence": 0.41,
       "articleCount": 3,
       "sourceCount": 2,
       "uniqueDomainCount": 2,
       "whyRanked": [
-        "既存トレンド指標でも反応が強い"
+        "既存トレンド指標でも反応が強い",
+        "海外SNSでも関連投稿が増加"
       ],
       "scoreBreakdown": {
         "coverage": 5.4,
         "sourceDiversity": 4.7,
-        "trend": 19.8,
+        "trend": 18.9,
         "internetNativeBoost": 8,
-        "search": 6,
-        "social": 7,
+        "search": 5.8,
+        "social": 8.4,
         "velocity": 0,
-        "freshness": 5.5,
+        "freshness": 3.5,
         "authority": 2.5,
-        "categoryBias": 4,
+        "categoryBias": 9,
         "penalty": 0
       },
       "externalSignalStats": {
@@ -207,10 +208,10 @@
         "browseMatchCount": 1,
         "archiveMatchCount": 1,
         "repeatedAppearanceScore": 24,
-        "crossCategoryScore": 80,
-        "archiveHeatScore": 90,
-        "internalSearchScore": 47.1,
-        "internalSocialScore": 54.8
+        "crossCategoryScore": 100,
+        "archiveHeatScore": 86,
+        "internalSearchScore": 45.7,
+        "internalSocialScore": 65.8
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",
@@ -219,36 +220,33 @@
       ]
     },
     {
-      "clusterId": "today-cluster-21",
-      "title": "朝日新聞「スピーチの専門家が見た高市首相の解散表明」記事を公開停止…首相の政治団体が専門家側に１２００万円以上支出判明",
-      "category": "politics",
+      "clusterId": "today-cluster-4",
+      "title": "『レッド・デッド・リデンプション2』Steam版、ここにきて初の「同接10万人」突破。“『GTA6』待ち”のPCゲーマーが、西部開拓に押し寄せる",
+      "category": "games",
       "categories": [
-        "politics",
-        "sns",
-        "net-culture",
-        "entertainment",
+        "games",
         "general"
       ],
-      "buzzScore": 61.2,
-      "confidence": 0.37,
+      "buzzScore": 65.5,
+      "confidence": 0.47,
       "articleCount": 2,
       "sourceCount": 1,
       "uniqueDomainCount": 1,
       "whyRanked": [
-        "既存トレンド指標でも反応が強い",
-        "海外SNSでも関連投稿が増加"
+        "直近数時間で関連記事が増加",
+        "既存トレンド指標でも反応が強い"
       ],
       "scoreBreakdown": {
         "coverage": 3.6,
         "sourceDiversity": 2.3,
-        "trend": 19.8,
+        "trend": 18.7,
         "internetNativeBoost": 8,
-        "search": 6,
-        "social": 8.4,
-        "velocity": 0,
-        "freshness": 5.5,
+        "search": 5.8,
+        "social": 4.2,
+        "velocity": 8.3,
+        "freshness": 10,
         "authority": 1.5,
-        "categoryBias": 9,
+        "categoryBias": 6,
         "penalty": -3
       },
       "externalSignalStats": {
@@ -261,10 +259,10 @@
         "browseMatchCount": 1,
         "archiveMatchCount": 1,
         "repeatedAppearanceScore": 24,
-        "crossCategoryScore": 100,
-        "archiveHeatScore": 90,
-        "internalSearchScore": 47.1,
-        "internalSocialScore": 65.8
+        "crossCategoryScore": 40,
+        "archiveHeatScore": 85,
+        "internalSearchScore": 45.3,
+        "internalSocialScore": 32.8
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",

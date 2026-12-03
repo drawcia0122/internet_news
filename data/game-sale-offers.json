@@ -1,9 +1,92 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T16:55:24.801Z",
+  "generatedAt": "2026-12-03T18:54:05.509Z",
   "country": "JP",
   "currency": "JPY",
   "status": "ok",
-  "items": [],
-  "sources": []
+  "items": [
+    {
+      "id": "steam:2880730",
+      "appId": 2880730,
+      "title": "AI2U: 最後まで一緒だよ∼病みかわ猫耳AI彼女",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/2880730/?cc=jp&l=japanese",
+      "regularPrice": 1700,
+      "salePrice": 1003,
+      "discountPercent": 41,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-03T18:54:05.509Z",
+      "endsAt": null,
+      "deadlineSource": null,
+      "freshUntil": "2026-12-04T00:54:05.509Z",
+      "priceValidUntil": "2026-12-04T18:54:05.509Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=2880730&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2880730/2d88d82bffdd2fddceabfa9948d4ec86e749b150/header.jpg?t=1789534212",
+      "articleUrls": [
+        "https://news.denfaminicogamer.jp/news/2612032s"
+      ],
+      "articles": [
+        {
+          "url": "https://news.denfaminicogamer.jp/news/2612032s",
+          "title": "AIの“ヤンデレ彼女”に監禁される脱出ゲーム『AI2U』がSteamで過去最安の41%オフ、12月17日まで1003円。ヒロインとは自由に会話でき、仲良くなるか逃げ出すかはトーク次第",
+          "publishedAt": "2026-12-03T14:37:15.000Z",
+          "topicId": "auto-games-aiの-ヤンデレ彼女-に監禁される脱出ゲーム-ai2u-がsteamで過去最安の41-オフ-12月17日まで1003円-ヒロインとは自由に会話でき-仲良くなるか-news.denfaminicogamer.jp/news/2612032s",
+          "gameTitle": "AI2U: 最後まで一緒だよ∼病みかわ猫耳AI彼女"
+        }
+      ],
+      "featuredInArticle": true,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 2880730
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-03T18:54:05.509Z",
+          "freshUntil": "2026-12-04T00:54:05.509Z",
+          "date": "2026-08-12",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=2880730&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "article",
+      "url": "https://news.denfaminicogamer.jp/news/2612032s",
+      "checkedAt": "2026-12-03T18:54:05.509Z",
+      "status": "ok",
+      "candidates": [
+        {
+          "appId": 2880730,
+          "articleGameTitle": "AI2U: 最後まで一緒だよ∼病みかわ猫耳AI彼女"
+        }
+      ]
+    },
+    {
+      "kind": "steam",
+      "appId": 2880730,
+      "url": "https://store.steampowered.com/api/appdetails?appids=2880730&cc=jp&l=japanese",
+      "checkedAt": "2026-12-03T18:54:05.509Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://news.denfaminicogamer.jp/news/2612032s"
+      ],
+      "deadlineStatus": "unknown",
+      "followUpdateStatus": "none"
+    }
+  ]
 }

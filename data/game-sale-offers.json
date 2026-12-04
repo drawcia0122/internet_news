@@ -1,44 +1,58 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T18:54:05.509Z",
+  "generatedAt": "2026-12-04T10:07:39.793Z",
   "country": "JP",
   "currency": "JPY",
   "status": "ok",
   "items": [
     {
-      "id": "steam:2880730",
-      "appId": 2880730,
-      "title": "AI2U: 最後まで一緒だよ∼病みかわ猫耳AI彼女",
+      "id": "steam:3764200",
+      "appId": 3764200,
+      "title": "BIOHAZARD requiem",
       "edition": "base-game",
       "store": "Steam",
       "platform": "PC",
-      "storeUrl": "https://store.steampowered.com/app/2880730/?cc=jp&l=japanese",
-      "regularPrice": 1700,
-      "salePrice": 1003,
-      "discountPercent": 41,
+      "storeUrl": "https://store.steampowered.com/app/3764200/?cc=jp&l=japanese",
+      "regularPrice": 8990,
+      "salePrice": 5124,
+      "discountPercent": 43,
       "currency": "JPY",
       "country": "JP",
-      "checkedAt": "2026-12-03T18:54:05.509Z",
-      "endsAt": null,
-      "deadlineSource": null,
-      "freshUntil": "2026-12-04T00:54:05.509Z",
-      "priceValidUntil": "2026-12-04T18:54:05.509Z",
+      "checkedAt": "2026-12-04T10:07:39.793Z",
+      "endsAt": "2026-12-17T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A3764200%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/3764200/?cc=jp&l=japanese",
+        "appId": 3764200,
+        "packageId": 1424513,
+        "discountEndDate": 1797530400,
+        "checkedAt": "2026-12-04T10:07:39.793Z",
+        "regularPrice": 8990,
+        "salePrice": 5124,
+        "discountPercent": 43,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-04T16:07:39.793Z",
+      "priceValidUntil": "2026-12-05T10:07:39.793Z",
       "status": "verified",
       "priceSource": {
-        "url": "https://store.steampowered.com/api/appdetails?appids=2880730&cc=jp&l=japanese",
+        "url": "https://store.steampowered.com/api/appdetails?appids=3764200&cc=jp&l=japanese",
         "kind": "steam-appdetails"
       },
-      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2880730/2d88d82bffdd2fddceabfa9948d4ec86e749b150/header.jpg?t=1789534212",
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/46a28870620bab1c2bc4de903bdcbcf4e423c58b/header_japanese.jpg?t=1779840172",
       "articleUrls": [
-        "https://news.denfaminicogamer.jp/news/2612032s"
+        "https://news.denfaminicogamer.jp/news/2612043y"
       ],
       "articles": [
         {
-          "url": "https://news.denfaminicogamer.jp/news/2612032s",
-          "title": "AIの“ヤンデレ彼女”に監禁される脱出ゲーム『AI2U』がSteamで過去最安の41%オフ、12月17日まで1003円。ヒロインとは自由に会話でき、仲良くなるか逃げ出すかはトーク次第",
-          "publishedAt": "2026-12-03T14:37:15.000Z",
-          "topicId": "auto-games-aiの-ヤンデレ彼女-に監禁される脱出ゲーム-ai2u-がsteamで過去最安の41-オフ-12月17日まで1003円-ヒロインとは自由に会話でき-仲良くなるか-news.denfaminicogamer.jp/news/2612032s",
-          "gameTitle": "AI2U: 最後まで一緒だよ∼病みかわ猫耳AI彼女"
+          "url": "https://news.denfaminicogamer.jp/news/2612043y",
+          "title": "『バイオハザード レクイエム』43％オフの5124円、『ロックマンエグゼ アドバンスドコレクション』75％オフの1497円になる「カプコン ウィンターセール」がSteamにて開催中！",
+          "publishedAt": "2026-12-04T09:35:20.000Z",
+          "topicId": "auto-games-バイオハザード-レクイエム-43-オフの5124円-ロックマンエグゼ-アドバンスドコレクション-75-オフの1497円になる-カプコン-ウィンターセール-がst-news.denfaminicogamer.jp/news/2612043y",
+          "gameTitle": "バイオハザード レクイエム"
         }
       ],
       "featuredInArticle": true,
@@ -46,16 +60,498 @@
         {
           "identity": {
             "kind": "steam",
-            "appId": 2880730
+            "appId": 3764200
           },
           "kind": "release",
-          "checkedAt": "2026-12-03T18:54:05.509Z",
-          "freshUntil": "2026-12-04T00:54:05.509Z",
-          "date": "2026-08-12",
+          "checkedAt": "2026-12-04T10:07:39.793Z",
+          "freshUntil": "2026-12-04T16:07:39.793Z",
+          "date": "2026-02-26",
           "status": "released",
           "source": {
             "kind": "steam-appdetails",
-            "url": "https://store.steampowered.com/api/appdetails?appids=2880730&cc=jp&l=japanese",
+            "url": "https://store.steampowered.com/api/appdetails?appids=3764200&cc=jp&l=japanese",
+            "verified": true
+          }
+        },
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 3764200
+          },
+          "kind": "update",
+          "checkedAt": "2026-12-04T10:07:39.793Z",
+          "freshUntil": "2026-12-04T16:07:39.793Z",
+          "eventId": "steam-announcement-715657047106912639",
+          "date": "2026-06-25T05:04:00.000Z",
+          "title": "Notice of Update Distribution",
+          "eventType": "release-notes",
+          "source": {
+            "kind": "official-game",
+            "gameKey": "steam:3764200",
+            "url": "https://steamcommunity.com/ogg/3764200/announcements/detail/715657047106912639",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:2638890",
+      "appId": 2638890,
+      "title": "鬼武者 Way of the Sword",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/2638890/?cc=jp&l=japanese",
+      "regularPrice": 8990,
+      "salePrice": 7192,
+      "discountPercent": 20,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-04T10:07:39.793Z",
+      "endsAt": "2026-12-17T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A2638890%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/2638890/?cc=jp&l=japanese",
+        "appId": 2638890,
+        "packageId": 1666297,
+        "discountEndDate": 1797530400,
+        "checkedAt": "2026-12-04T10:07:39.793Z",
+        "regularPrice": 8990,
+        "salePrice": 7192,
+        "discountPercent": 20,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-04T16:07:39.793Z",
+      "priceValidUntil": "2026-12-05T10:07:39.793Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=2638890&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/ce31174fea86d0bafa21b26e853dcd0b7326e36f/header.jpg?t=1794985748",
+      "articleUrls": [
+        "https://news.denfaminicogamer.jp/news/2612043y"
+      ],
+      "articles": [
+        {
+          "url": "https://news.denfaminicogamer.jp/news/2612043y",
+          "title": "『バイオハザード レクイエム』43％オフの5124円、『ロックマンエグゼ アドバンスドコレクション』75％オフの1497円になる「カプコン ウィンターセール」がSteamにて開催中！",
+          "publishedAt": "2026-12-04T09:35:20.000Z",
+          "topicId": "auto-games-バイオハザード-レクイエム-43-オフの5124円-ロックマンエグゼ-アドバンスドコレクション-75-オフの1497円になる-カプコン-ウィンターセール-がst-news.denfaminicogamer.jp/news/2612043y",
+          "gameTitle": "鬼武者 Way of the Sword"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 2638890
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-04T10:07:39.793Z",
+          "freshUntil": "2026-12-04T16:07:39.793Z",
+          "date": "2026-09-03",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=2638890&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:3357650",
+      "appId": 3357650,
+      "title": "PRAGMATA",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/3357650/?cc=jp&l=japanese",
+      "regularPrice": 7990,
+      "salePrice": 5273,
+      "discountPercent": 34,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-04T10:07:39.793Z",
+      "endsAt": "2026-12-17T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A3357650%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/3357650/?cc=jp&l=japanese",
+        "appId": 3357650,
+        "packageId": 1188354,
+        "discountEndDate": 1797530400,
+        "checkedAt": "2026-12-04T10:07:39.793Z",
+        "regularPrice": 7990,
+        "salePrice": 5273,
+        "discountPercent": 34,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-04T16:07:39.793Z",
+      "priceValidUntil": "2026-12-05T10:07:39.793Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=3357650&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg?t=1791454600",
+      "articleUrls": [
+        "https://news.denfaminicogamer.jp/news/2612043y"
+      ],
+      "articles": [
+        {
+          "url": "https://news.denfaminicogamer.jp/news/2612043y",
+          "title": "『バイオハザード レクイエム』43％オフの5124円、『ロックマンエグゼ アドバンスドコレクション』75％オフの1497円になる「カプコン ウィンターセール」がSteamにて開催中！",
+          "publishedAt": "2026-12-04T09:35:20.000Z",
+          "topicId": "auto-games-バイオハザード-レクイエム-43-オフの5124円-ロックマンエグゼ-アドバンスドコレクション-75-オフの1497円になる-カプコン-ウィンターセール-がst-news.denfaminicogamer.jp/news/2612043y",
+          "gameTitle": "PRAGMATA"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 3357650
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-04T10:07:39.793Z",
+          "freshUntil": "2026-12-04T16:07:39.793Z",
+          "date": "2026-04-16",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=3357650&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:787480",
+      "appId": 787480,
+      "title": "逆転裁判123 成歩堂セレクション",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/787480/?cc=jp&l=japanese",
+      "regularPrice": 2990,
+      "salePrice": 747,
+      "discountPercent": 75,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-04T10:07:39.793Z",
+      "endsAt": null,
+      "deadlineSource": null,
+      "freshUntil": "2026-12-04T16:07:39.793Z",
+      "priceValidUntil": "2026-12-05T10:07:39.793Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=787480&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787480/header_japanese.jpg?t=1768866317",
+      "articleUrls": [
+        "https://news.denfaminicogamer.jp/news/2612043y"
+      ],
+      "articles": [
+        {
+          "url": "https://news.denfaminicogamer.jp/news/2612043y",
+          "title": "『バイオハザード レクイエム』43％オフの5124円、『ロックマンエグゼ アドバンスドコレクション』75％オフの1497円になる「カプコン ウィンターセール」がSteamにて開催中！",
+          "publishedAt": "2026-12-04T09:35:20.000Z",
+          "topicId": "auto-games-バイオハザード-レクイエム-43-オフの5124円-ロックマンエグゼ-アドバンスドコレクション-75-オフの1497円になる-カプコン-ウィンターセール-がst-news.denfaminicogamer.jp/news/2612043y",
+          "gameTitle": "逆転裁判123 成歩堂セレクション"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 787480
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-04T10:07:39.793Z",
+          "freshUntil": "2026-12-04T16:07:39.793Z",
+          "date": "2019-04-09",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=787480&cc=jp&l=japanese",
+            "verified": true
+          }
+        },
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 787480
+          },
+          "kind": "update",
+          "checkedAt": "2026-12-04T10:07:39.793Z",
+          "freshUntil": "2026-12-04T16:07:39.793Z",
+          "eventId": "steam-announcement-4588693113464240768",
+          "date": "2024-09-10T08:01:38.000Z",
+          "title": "Update Information (September 10th, 2024)",
+          "eventType": "release-notes",
+          "source": {
+            "kind": "official-game",
+            "gameKey": "steam:787480",
+            "url": "https://steamcommunity.com/ogg/787480/announcements/detail/4588693113464240768",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:3500390",
+      "appId": 3500390,
+      "title": "流星のロックマン パーフェクトコレクション",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/3500390/?cc=jp&l=japanese",
+      "regularPrice": 4990,
+      "salePrice": 2994,
+      "discountPercent": 40,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-04T10:07:39.793Z",
+      "endsAt": "2026-12-17T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A3500390%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/3500390/?cc=jp&l=japanese",
+        "appId": 3500390,
+        "packageId": 1236038,
+        "discountEndDate": 1797530400,
+        "checkedAt": "2026-12-04T10:07:39.793Z",
+        "regularPrice": 4990,
+        "salePrice": 2994,
+        "discountPercent": 40,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-04T16:07:39.793Z",
+      "priceValidUntil": "2026-12-05T10:07:39.793Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=3500390&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3500390/2a5862a137188eb8a8037f3aa68e654bfc0218c1/header_japanese.jpg?t=1788912796",
+      "articleUrls": [
+        "https://news.denfaminicogamer.jp/news/2612043y"
+      ],
+      "articles": [
+        {
+          "url": "https://news.denfaminicogamer.jp/news/2612043y",
+          "title": "『バイオハザード レクイエム』43％オフの5124円、『ロックマンエグゼ アドバンスドコレクション』75％オフの1497円になる「カプコン ウィンターセール」がSteamにて開催中！",
+          "publishedAt": "2026-12-04T09:35:20.000Z",
+          "topicId": "auto-games-バイオハザード-レクイエム-43-オフの5124円-ロックマンエグゼ-アドバンスドコレクション-75-オフの1497円になる-カプコン-ウィンターセール-がst-news.denfaminicogamer.jp/news/2612043y",
+          "gameTitle": "流星のロックマン パーフェクトコレクション"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 3500390
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-04T10:07:39.793Z",
+          "freshUntil": "2026-12-04T16:07:39.793Z",
+          "date": "2026-03-26",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=3500390&cc=jp&l=japanese",
+            "verified": true
+          }
+        },
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 3500390
+          },
+          "kind": "update",
+          "checkedAt": "2026-12-04T10:07:39.793Z",
+          "freshUntil": "2026-12-04T16:07:39.793Z",
+          "eventId": "steam-announcement-701019078932825818",
+          "date": "2026-06-15T08:07:30.000Z",
+          "title": "Update Patch Notice",
+          "eventType": "release-notes",
+          "source": {
+            "kind": "official-game",
+            "gameKey": "steam:3500390",
+            "url": "https://steamcommunity.com/ogg/3500390/announcements/detail/701019078932825818",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:1364780",
+      "appId": 1364780,
+      "title": "Street Fighter 6",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/1364780/?cc=jp&l=japanese",
+      "regularPrice": 4990,
+      "salePrice": 2495,
+      "discountPercent": 50,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-04T10:07:39.793Z",
+      "endsAt": "2026-12-17T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A1364780%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/1364780/?cc=jp&l=japanese",
+        "appId": 1364780,
+        "packageId": 820656,
+        "discountEndDate": 1797530400,
+        "checkedAt": "2026-12-04T10:07:39.793Z",
+        "regularPrice": 4990,
+        "salePrice": 2495,
+        "discountPercent": 50,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-04T16:07:39.793Z",
+      "priceValidUntil": "2026-12-05T10:07:39.793Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=1364780&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/header.jpg?t=1796270712",
+      "articleUrls": [
+        "https://news.denfaminicogamer.jp/news/2612043y"
+      ],
+      "articles": [
+        {
+          "url": "https://news.denfaminicogamer.jp/news/2612043y",
+          "title": "『バイオハザード レクイエム』43％オフの5124円、『ロックマンエグゼ アドバンスドコレクション』75％オフの1497円になる「カプコン ウィンターセール」がSteamにて開催中！",
+          "publishedAt": "2026-12-04T09:35:20.000Z",
+          "topicId": "auto-games-バイオハザード-レクイエム-43-オフの5124円-ロックマンエグゼ-アドバンスドコレクション-75-オフの1497円になる-カプコン-ウィンターセール-がst-news.denfaminicogamer.jp/news/2612043y",
+          "gameTitle": "モンスターハンター"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 1364780
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-04T10:07:39.793Z",
+          "freshUntil": "2026-12-04T16:07:39.793Z",
+          "date": "2023-06-01",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=1364780&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:3907790",
+      "appId": 3907790,
+      "title": "オキシジェン・トレイン",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/3907790/?cc=jp&l=japanese",
+      "regularPrice": 1700,
+      "salePrice": 1122,
+      "discountPercent": 34,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-04T10:07:39.793Z",
+      "endsAt": "2026-12-16T17:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A3907790%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/3907790/?cc=jp&l=japanese",
+        "appId": 3907790,
+        "packageId": 1373360,
+        "discountEndDate": 1797440400,
+        "checkedAt": "2026-12-04T10:07:39.793Z",
+        "regularPrice": 1700,
+        "salePrice": 1122,
+        "discountPercent": 34,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-04T16:07:39.793Z",
+      "priceValidUntil": "2026-12-05T10:07:39.793Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=3907790&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3907790/d3f762bbf3b1060e31cd671e96b7208994cfa69e/header_japanese.jpg?t=1796201599",
+      "articleUrls": [
+        "https://news.denfaminicogamer.jp/news/261204v"
+      ],
+      "articles": [
+        {
+          "url": "https://news.denfaminicogamer.jp/news/261204v",
+          "title": "酸素が少ない世界を“列車”で冒険するゲーム『オキシジェン・トレイン』が34％オフとなるセールがSteamで開催中。「非常に好評」のオープンワールドサバイバル",
+          "publishedAt": "2026-12-04T03:00:15.000Z",
+          "topicId": "auto-games-酸素が少ない世界を-列車-で冒険するゲーム-オキシジェン・トレイン-が34-オフとなるセールがsteamで開催中-非常に好評-のオープンワールドサバイバル-news.denfaminicogamer.jp/news/261204v",
+          "gameTitle": "『オキシジェン・トレイン』"
+        }
+      ],
+      "featuredInArticle": true,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 3907790
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-04T10:07:39.793Z",
+          "freshUntil": "2026-12-04T16:07:39.793Z",
+          "date": "2026-02-20",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=3907790&cc=jp&l=japanese",
+            "verified": true
+          }
+        },
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 3907790
+          },
+          "kind": "update",
+          "checkedAt": "2026-12-04T10:07:39.793Z",
+          "freshUntil": "2026-12-04T16:07:39.793Z",
+          "eventId": "steam-announcement-689775938650505835",
+          "date": "2026-12-03T18:18:00.000Z",
+          "title": "🧂 Salt Pans and Salt Are Here! Collect Seawater, Make Salt and Gradually Restore Your Stored Food's Freshness",
+          "eventType": "release-notes",
+          "source": {
+            "kind": "official-game",
+            "gameKey": "steam:3907790",
+            "url": "https://steamcommunity.com/ogg/3907790/announcements/detail/689775938650505835",
             "verified": true
           }
         }
@@ -65,28 +561,138 @@
   "sources": [
     {
       "kind": "article",
-      "url": "https://news.denfaminicogamer.jp/news/2612032s",
-      "checkedAt": "2026-12-03T18:54:05.509Z",
+      "url": "https://news.denfaminicogamer.jp/news/2612043y",
+      "checkedAt": "2026-12-04T10:07:39.793Z",
       "status": "ok",
       "candidates": [
         {
-          "appId": 2880730,
-          "articleGameTitle": "AI2U: 最後まで一緒だよ∼病みかわ猫耳AI彼女"
+          "appId": 3764200,
+          "articleGameTitle": "バイオハザード レクイエム"
+        },
+        {
+          "appId": 2638890,
+          "articleGameTitle": "鬼武者 Way of the Sword"
+        },
+        {
+          "appId": 3357650,
+          "articleGameTitle": "PRAGMATA"
+        },
+        {
+          "appId": 787480,
+          "articleGameTitle": "逆転裁判123 成歩堂セレクション"
+        },
+        {
+          "appId": 3500390,
+          "articleGameTitle": "流星のロックマン パーフェクトコレクション"
+        },
+        {
+          "appId": 1364780,
+          "articleGameTitle": "モンスターハンター"
+        }
+      ]
+    },
+    {
+      "kind": "article",
+      "url": "https://news.denfaminicogamer.jp/news/261204v",
+      "checkedAt": "2026-12-04T10:07:39.793Z",
+      "status": "ok",
+      "candidates": [
+        {
+          "appId": 3907790,
+          "articleGameTitle": "『オキシジェン・トレイン』"
         }
       ]
     },
     {
       "kind": "steam",
-      "appId": 2880730,
-      "url": "https://store.steampowered.com/api/appdetails?appids=2880730&cc=jp&l=japanese",
-      "checkedAt": "2026-12-03T18:54:05.509Z",
+      "appId": 3764200,
+      "url": "https://store.steampowered.com/api/appdetails?appids=3764200&cc=jp&l=japanese",
+      "checkedAt": "2026-12-04T10:07:39.793Z",
       "status": "ok",
       "discounted": true,
       "articleUrls": [
-        "https://news.denfaminicogamer.jp/news/2612032s"
+        "https://news.denfaminicogamer.jp/news/2612043y"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "verified"
+    },
+    {
+      "kind": "steam",
+      "appId": 2638890,
+      "url": "https://store.steampowered.com/api/appdetails?appids=2638890&cc=jp&l=japanese",
+      "checkedAt": "2026-12-04T10:07:39.793Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://news.denfaminicogamer.jp/news/2612043y"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 3357650,
+      "url": "https://store.steampowered.com/api/appdetails?appids=3357650&cc=jp&l=japanese",
+      "checkedAt": "2026-12-04T10:07:39.793Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://news.denfaminicogamer.jp/news/2612043y"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 787480,
+      "url": "https://store.steampowered.com/api/appdetails?appids=787480&cc=jp&l=japanese",
+      "checkedAt": "2026-12-04T10:07:39.793Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://news.denfaminicogamer.jp/news/2612043y"
       ],
       "deadlineStatus": "unknown",
+      "followUpdateStatus": "verified"
+    },
+    {
+      "kind": "steam",
+      "appId": 3500390,
+      "url": "https://store.steampowered.com/api/appdetails?appids=3500390&cc=jp&l=japanese",
+      "checkedAt": "2026-12-04T10:07:39.793Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://news.denfaminicogamer.jp/news/2612043y"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "verified"
+    },
+    {
+      "kind": "steam",
+      "appId": 1364780,
+      "url": "https://store.steampowered.com/api/appdetails?appids=1364780&cc=jp&l=japanese",
+      "checkedAt": "2026-12-04T10:07:39.793Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://news.denfaminicogamer.jp/news/2612043y"
+      ],
+      "deadlineStatus": "verified",
       "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 3907790,
+      "url": "https://store.steampowered.com/api/appdetails?appids=3907790&cc=jp&l=japanese",
+      "checkedAt": "2026-12-04T10:07:39.793Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://news.denfaminicogamer.jp/news/261204v"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "verified"
     }
   ]
 }

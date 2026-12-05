@@ -1,38 +1,42 @@
 {
-  "generatedAt": "2026-12-05T10:35:24.415Z",
+  "generatedAt": "2026-12-05T18:58:18.453Z",
   "fallbackUsed": false,
-  "selectedClusterId": "today-cluster-30",
-  "selectedTitle": "「遊んだゲームから年齢を当てる」診断サイトが登場ですぐさま話題。懐かしの名作を選ぶだけ、SNSで「当たった」「外れた」の大盛り上がり",
+  "selectedClusterId": "today-cluster-90",
+  "selectedTitle": "5.4億円の行政相談システム　AI活用1時間で作成できたと問題提起",
   "candidates": [
     {
-      "clusterId": "today-cluster-30",
-      "title": "「遊んだゲームから年齢を当てる」診断サイトが登場ですぐさま話題。懐かしの名作を選ぶだけ、SNSで「当たった」「外れた」の大盛り上がり",
-      "category": "games",
+      "clusterId": "today-cluster-90",
+      "title": "5.4億円の行政相談システム　AI活用1時間で作成できたと問題提起",
+      "category": "tech",
       "categories": [
-        "games",
+        "tech",
+        "entertainment",
+        "sns",
         "net-culture",
         "general"
       ],
-      "buzzScore": 67.5,
-      "confidence": 0.4,
-      "articleCount": 2,
-      "sourceCount": 1,
-      "uniqueDomainCount": 1,
+      "buzzScore": 74.3,
+      "confidence": 0.44,
+      "articleCount": 4,
+      "sourceCount": 2,
+      "uniqueDomainCount": 2,
       "whyRanked": [
-        "既存トレンド指標でも反応が強い"
+        "既存トレンド指標でも反応が強い",
+        "海外SNSでも関連投稿が増加",
+        "アーカイブ上でも近い話題が連続出現"
       ],
       "scoreBreakdown": {
-        "coverage": 3.6,
-        "sourceDiversity": 2.3,
-        "trend": 22,
+        "coverage": 7.2,
+        "sourceDiversity": 4.7,
+        "trend": 17.6,
         "internetNativeBoost": 8,
-        "search": 6.5,
-        "social": 5.6,
+        "search": 6.1,
+        "social": 8.8,
         "velocity": 0,
-        "freshness": 7,
-        "authority": 1.5,
+        "freshness": 5.5,
+        "authority": 2.5,
         "categoryBias": 14,
-        "penalty": -3
+        "penalty": 0
       },
       "externalSignalStats": {
         "searchScore": 0,
@@ -42,12 +46,12 @@
       },
       "internalSignalStats": {
         "browseMatchCount": 1,
-        "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 24,
-        "crossCategoryScore": 60,
-        "archiveHeatScore": 100,
-        "internalSearchScore": 50.6,
-        "internalSocialScore": 43.8
+        "archiveMatchCount": 2,
+        "repeatedAppearanceScore": 30,
+        "crossCategoryScore": 100,
+        "archiveHeatScore": 80,
+        "internalSearchScore": 47.5,
+        "internalSocialScore": 68.5
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",
@@ -56,34 +60,34 @@
       ]
     },
     {
-      "clusterId": "today-cluster-153",
-      "title": "Nintendo Switch 2のゲームカード用とみられるメモリ、価格が1年間で「最大約7倍」にまで高騰していた。キーカードとの“コスト格差”も報じられる",
-      "category": "games",
+      "clusterId": "today-cluster-49",
+      "title": "朝の支度に「男性より時間がかかる」高市首相の国会答弁になぜモヤモヤしてしまうのか　女性保守政治家の研究者が示した、意外な読み解き方",
+      "category": "politics",
       "categories": [
-        "games",
-        "general",
+        "politics",
         "sns",
-        "net-culture"
+        "net-culture",
+        "general"
       ],
-      "buzzScore": 64.7,
-      "confidence": 0.36,
-      "articleCount": 2,
+      "buzzScore": 63.6,
+      "confidence": 0.44,
+      "articleCount": 3,
       "sourceCount": 2,
-      "uniqueDomainCount": 1,
+      "uniqueDomainCount": 2,
       "whyRanked": [
         "既存トレンド指標でも反応が強い"
       ],
       "scoreBreakdown": {
-        "coverage": 3.6,
-        "sourceDiversity": 3.8,
-        "trend": 17.2,
+        "coverage": 5.4,
+        "sourceDiversity": 4.7,
+        "trend": 20.7,
         "internetNativeBoost": 8,
-        "search": 5.2,
+        "search": 6,
         "social": 6.8,
         "velocity": 0,
-        "freshness": 3.5,
+        "freshness": 5.5,
         "authority": 2.5,
-        "categoryBias": 14,
+        "categoryBias": 4,
         "penalty": 0
       },
       "externalSignalStats": {
@@ -97,8 +101,8 @@
         "archiveMatchCount": 1,
         "repeatedAppearanceScore": 21,
         "crossCategoryScore": 80,
-        "archiveHeatScore": 78,
-        "internalSearchScore": 40.9,
+        "archiveHeatScore": 94,
+        "internalSearchScore": 46.6,
         "internalSocialScore": 53.5
       },
       "externalSignalErrors": [
@@ -108,89 +112,35 @@
       ]
     },
     {
-      "clusterId": "today-cluster-289",
-      "title": "週刊Steam広場 第182号：「Freestyle Football 2」や「Dawn of War IV」が発売に",
-      "category": "games",
+      "clusterId": "today-cluster-82",
+      "title": "企業のサイバー対応業務、残業上限規制の例外に　政府が指針検討",
+      "category": "business",
       "categories": [
-        "games",
-        "sports",
-        "general"
-      ],
-      "buzzScore": 61.5,
-      "confidence": 0.38,
-      "articleCount": 1,
-      "sourceCount": 1,
-      "uniqueDomainCount": 1,
-      "whyRanked": [
-        "直近数時間で関連記事が増加",
-        "既存トレンド指標でも反応が強い"
-      ],
-      "scoreBreakdown": {
-        "coverage": 1.8,
-        "sourceDiversity": 2.3,
-        "trend": 21.3,
-        "internetNativeBoost": 8,
-        "search": 4.8,
-        "social": 4.6,
-        "velocity": 2.7,
-        "freshness": 8.5,
-        "authority": 1.5,
-        "categoryBias": 9,
-        "penalty": -3
-      },
-      "externalSignalStats": {
-        "searchScore": 0,
-        "socialScore": 0,
-        "searchAvailable": false,
-        "socialAvailable": false
-      },
-      "internalSignalStats": {
-        "browseMatchCount": 0,
-        "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 6,
-        "crossCategoryScore": 60,
-        "archiveHeatScore": 97,
-        "internalSearchScore": 37.8,
-        "internalSocialScore": 35.7
-      },
-      "externalSignalErrors": [
-        "search:http 429 Too Many Requests",
-        "reddit:http 403 Blocked",
-        "bluesky:http 403 Forbidden"
-      ]
-    },
-    {
-      "clusterId": "today-cluster-343",
-      "title": "[ITmedia Mobile] カブアンド株主は退会できない――表記巡り炎上　「誤解を招く表記となっておりました」と運営元",
-      "category": "sns",
-      "categories": [
+        "business",
         "sns",
         "net-culture",
-        "business",
-        "tech",
         "general"
       ],
-      "buzzScore": 60.9,
-      "confidence": 0.35,
-      "articleCount": 1,
-      "sourceCount": 1,
-      "uniqueDomainCount": 1,
+      "buzzScore": 60,
+      "confidence": 0.41,
+      "articleCount": 3,
+      "sourceCount": 2,
+      "uniqueDomainCount": 2,
       "whyRanked": [
-        "直近数時間で関連記事が増加",
         "既存トレンド指標でも反応が強い"
       ],
       "scoreBreakdown": {
-        "coverage": 1.8,
-        "sourceDiversity": 2.3,
-        "trend": 18.5,
+        "coverage": 5.4,
+        "sourceDiversity": 4.7,
+        "trend": 17.6,
         "internetNativeBoost": 8,
-        "search": 4.3,
-        "social": 7.4,
-        "velocity": 2.7,
-        "freshness": 8.5,
-        "authority": 1.5,
-        "categoryBias": 9,
-        "penalty": -3
+        "search": 5.4,
+        "social": 6.9,
+        "velocity": 0,
+        "freshness": 5.5,
+        "authority": 2.5,
+        "categoryBias": 4,
+        "penalty": 0
       },
       "externalSignalStats": {
         "searchScore": 0,
@@ -199,13 +149,13 @@
         "socialAvailable": false
       },
       "internalSignalStats": {
-        "browseMatchCount": 0,
+        "browseMatchCount": 1,
         "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 6,
-        "crossCategoryScore": 100,
-        "archiveHeatScore": 84,
-        "internalSearchScore": 33.3,
-        "internalSocialScore": 57.7
+        "repeatedAppearanceScore": 22.2,
+        "crossCategoryScore": 80,
+        "archiveHeatScore": 80,
+        "internalSearchScore": 42.4,
+        "internalSocialScore": 54
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",
@@ -214,15 +164,15 @@
       ]
     },
     {
-      "clusterId": "today-cluster-95",
-      "title": "『GTA6』の強盗、手口が自由すぎる。レッカー車でATMを壁から引き抜く、巨大タンカーに大量の高級車を積んで海を渡るなど多彩な強盗が話題に",
+      "clusterId": "today-cluster-73",
+      "title": "「遊んだゲームから年齢を当てる」診断サイトが登場ですぐさま話題。懐かしの名作を選ぶだけ、SNSで「当たった」「外れた」の大盛り上がり",
       "category": "games",
       "categories": [
         "games",
         "net-culture",
         "general"
       ],
-      "buzzScore": 60.2,
+      "buzzScore": 59.9,
       "confidence": 0.35,
       "articleCount": 2,
       "sourceCount": 1,
@@ -233,12 +183,12 @@
       "scoreBreakdown": {
         "coverage": 3.6,
         "sourceDiversity": 2.3,
-        "trend": 17.4,
+        "trend": 18.9,
         "internetNativeBoost": 8,
-        "search": 5.4,
-        "social": 5.5,
+        "search": 5.6,
+        "social": 5.4,
         "velocity": 0,
-        "freshness": 5.5,
+        "freshness": 3.5,
         "authority": 1.5,
         "categoryBias": 14,
         "penalty": -3
@@ -252,11 +202,66 @@
       "internalSignalStats": {
         "browseMatchCount": 1,
         "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 22.2,
+        "repeatedAppearanceScore": 21,
         "crossCategoryScore": 60,
-        "archiveHeatScore": 79,
-        "internalSearchScore": 42.1,
-        "internalSocialScore": 43
+        "archiveHeatScore": 86,
+        "internalSearchScore": 43.8,
+        "internalSocialScore": 42.5
+      },
+      "externalSignalErrors": [
+        "search:http 429 Too Many Requests",
+        "reddit:http 403 Blocked",
+        "bluesky:http 403 Forbidden"
+      ]
+    },
+    {
+      "clusterId": "today-cluster-1",
+      "title": "アニメ『ムルシエラゴ』PV公開　追加キャストに大森日雅、大地葉",
+      "category": "anime",
+      "categories": [
+        "anime",
+        "entertainment",
+        "sns",
+        "net-culture",
+        "general"
+      ],
+      "buzzScore": 59.3,
+      "confidence": 0.45,
+      "articleCount": 2,
+      "sourceCount": 1,
+      "uniqueDomainCount": 1,
+      "whyRanked": [
+        "直近数時間で関連記事が増加",
+        "既存トレンド指標でも反応が強い",
+        "海外SNSでも関連投稿が増加"
+      ],
+      "scoreBreakdown": {
+        "coverage": 3.6,
+        "sourceDiversity": 2.3,
+        "trend": 15.8,
+        "internetNativeBoost": 0,
+        "search": 5.2,
+        "social": 8.4,
+        "velocity": 8.3,
+        "freshness": 10,
+        "authority": 1.5,
+        "categoryBias": 14,
+        "penalty": -10
+      },
+      "externalSignalStats": {
+        "searchScore": 0,
+        "socialScore": 0,
+        "searchAvailable": false,
+        "socialAvailable": false
+      },
+      "internalSignalStats": {
+        "browseMatchCount": 1,
+        "archiveMatchCount": 1,
+        "repeatedAppearanceScore": 24,
+        "crossCategoryScore": 100,
+        "archiveHeatScore": 72,
+        "internalSearchScore": 40.8,
+        "internalSocialScore": 65.8
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",

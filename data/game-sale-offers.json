@@ -1,24 +1,1349 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T19:55:03.819Z",
+  "generatedAt": "2026-12-09T04:53:37.376Z",
   "country": "JP",
   "currency": "JPY",
   "status": "ok",
-  "items": [],
+  "items": [
+    {
+      "id": "steam:247080",
+      "appId": 247080,
+      "title": "Crypt of the NecroDancer",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/247080/?cc=jp&l=japanese",
+      "regularPrice": 1700,
+      "salePrice": 170,
+      "discountPercent": 90,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-09T04:53:37.376Z",
+      "endsAt": "2026-12-17T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A247080%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/247080/?cc=jp&l=japanese",
+        "appId": 247080,
+        "packageId": 47831,
+        "discountEndDate": 1797530400,
+        "checkedAt": "2026-12-09T04:53:37.376Z",
+        "regularPrice": 1700,
+        "salePrice": 170,
+        "discountPercent": 90,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-09T10:53:37.376Z",
+      "priceValidUntil": "2026-12-10T04:53:37.376Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=247080&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/247080/d82a7663aad7a678370462212071264cbee7fb47/header.jpg?t=1796342161",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261206-483034"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261206-483034",
+          "title": "『バイオハザード  RE:2』は80％オフで798円。人気リズムローグライク『Crypt of the NecroDancer』は90％オフ、わずか170円。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-06T03:25:18.000Z",
+          "topicId": "auto-games-バイオハザード-re-2-は80-オフで798円-人気リズムローグライク-crypt-of-the-necrodancer-は90-オフ-わずか170円-今週の-automaton-media.com/articles/newsjp/20261206-483034",
+          "gameTitle": "Crypt of the NecroDancer"
+        }
+      ],
+      "featuredInArticle": true,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 247080
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-09T04:53:37.376Z",
+          "freshUntil": "2026-12-09T10:53:37.376Z",
+          "date": "2015-04-23",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=247080&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:1015890",
+      "appId": 1015890,
+      "title": "黄昏ニ眠ル街",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/1015890/?cc=jp&l=japanese",
+      "regularPrice": 1980,
+      "salePrice": 594,
+      "discountPercent": 70,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-09T04:53:37.376Z",
+      "endsAt": "2026-12-14T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A1015890%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/1015890/?cc=jp&l=japanese",
+        "appId": 1015890,
+        "packageId": 336671,
+        "discountEndDate": 1797271200,
+        "checkedAt": "2026-12-09T04:53:37.376Z",
+        "regularPrice": 1980,
+        "salePrice": 594,
+        "discountPercent": 70,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-09T10:53:37.376Z",
+      "priceValidUntil": "2026-12-10T04:53:37.376Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=1015890&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1015890/header_japanese.jpg?t=1649900007",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261206-483034"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261206-483034",
+          "title": "『バイオハザード  RE:2』は80％オフで798円。人気リズムローグライク『Crypt of the NecroDancer』は90％オフ、わずか170円。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-06T03:25:18.000Z",
+          "topicId": "auto-games-バイオハザード-re-2-は80-オフで798円-人気リズムローグライク-crypt-of-the-necrodancer-は90-オフ-わずか170円-今週の-automaton-media.com/articles/newsjp/20261206-483034",
+          "gameTitle": "黄昏ニ眠ル街"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 1015890
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-09T04:53:37.376Z",
+          "freshUntil": "2026-12-09T10:53:37.376Z",
+          "date": "2021-04-13",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=1015890&cc=jp&l=japanese",
+            "verified": true
+          }
+        },
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 1015890
+          },
+          "kind": "update",
+          "checkedAt": "2026-12-09T04:53:37.376Z",
+          "freshUntil": "2026-12-09T10:53:37.376Z",
+          "eventId": "steam-announcement-3197002825583377659",
+          "date": "2022-04-28T10:02:13.000Z",
+          "title": "April 28, 2022 Patch Notes",
+          "eventType": "release-notes",
+          "source": {
+            "kind": "official-game",
+            "gameKey": "steam:1015890",
+            "url": "https://steamcommunity.com/ogg/1015890/announcements/detail/3197002825583377659",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:330820",
+      "appId": 330820,
+      "title": "2064: Read Only Memories",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/330820/?cc=jp&l=japanese",
+      "regularPrice": 980,
+      "salePrice": 98,
+      "discountPercent": 90,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-09T04:53:37.376Z",
+      "endsAt": "2026-12-14T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A330820%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/330820/?cc=jp&l=japanese",
+        "appId": 330820,
+        "packageId": 53652,
+        "discountEndDate": 1797271200,
+        "checkedAt": "2026-12-09T04:53:37.376Z",
+        "regularPrice": 980,
+        "salePrice": 98,
+        "discountPercent": 90,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-09T10:53:37.376Z",
+      "priceValidUntil": "2026-12-10T04:53:37.376Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=330820&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/330820/cb874e858c4c91614f7719d6ac8d9fe0d3617a55/header.jpg?t=1779486023",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261206-483034"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261206-483034",
+          "title": "『バイオハザード  RE:2』は80％オフで798円。人気リズムローグライク『Crypt of the NecroDancer』は90％オフ、わずか170円。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-06T03:25:18.000Z",
+          "topicId": "auto-games-バイオハザード-re-2-は80-オフで798円-人気リズムローグライク-crypt-of-the-necrodancer-は90-オフ-わずか170円-今週の-automaton-media.com/articles/newsjp/20261206-483034",
+          "gameTitle": "2064: Read Only Memories"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 330820
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-09T04:53:37.376Z",
+          "freshUntil": "2026-12-09T10:53:37.376Z",
+          "date": "2015-10-06",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=330820&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:1355090",
+      "appId": 1355090,
+      "title": "RAILGRADE",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/1355090/?cc=jp&l=japanese",
+      "regularPrice": 3280,
+      "salePrice": 328,
+      "discountPercent": 90,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-09T04:53:37.376Z",
+      "endsAt": null,
+      "deadlineSource": null,
+      "freshUntil": "2026-12-09T10:53:37.376Z",
+      "priceValidUntil": "2026-12-10T04:53:37.376Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=1355090&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1355090/5d56c43d9c1dea736324de52773a2b934a5f633d/header_alt_assets_2_japanese.jpg?t=1795481253",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261206-483034"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261206-483034",
+          "title": "『バイオハザード  RE:2』は80％オフで798円。人気リズムローグライク『Crypt of the NecroDancer』は90％オフ、わずか170円。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-06T03:25:18.000Z",
+          "topicId": "auto-games-バイオハザード-re-2-は80-オフで798円-人気リズムローグライク-crypt-of-the-necrodancer-は90-オフ-わずか170円-今週の-automaton-media.com/articles/newsjp/20261206-483034",
+          "gameTitle": "RAILGRADE"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 1355090
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-09T04:53:37.376Z",
+          "freshUntil": "2026-12-09T10:53:37.376Z",
+          "date": "2023-10-13",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=1355090&cc=jp&l=japanese",
+            "verified": true
+          }
+        },
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 1355090
+          },
+          "kind": "update",
+          "checkedAt": "2026-12-09T04:53:37.376Z",
+          "freshUntil": "2026-12-09T10:53:37.376Z",
+          "eventId": "steam-announcement-7377534039861493440",
+          "date": "2024-04-15T06:26:25.000Z",
+          "title": "Update #6 Patch #1: Fixes + New Workshop Maps",
+          "eventType": "release-notes",
+          "source": {
+            "kind": "official-game",
+            "gameKey": "steam:1355090",
+            "url": "https://steamcommunity.com/ogg/1355090/announcements/detail/7377534039861493440",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:1491670",
+      "appId": 1491670,
+      "title": "Venba",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/1491670/?cc=jp&l=japanese",
+      "regularPrice": 1750,
+      "salePrice": 437,
+      "discountPercent": 75,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-09T04:53:37.376Z",
+      "endsAt": "2026-12-17T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A1491670%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/1491670/?cc=jp&l=japanese",
+        "appId": 1491670,
+        "packageId": 525784,
+        "discountEndDate": 1797530400,
+        "checkedAt": "2026-12-09T04:53:37.376Z",
+        "regularPrice": 1750,
+        "salePrice": 437,
+        "discountPercent": 75,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-09T10:53:37.376Z",
+      "priceValidUntil": "2026-12-10T04:53:37.376Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=1491670&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1491670/header.jpg?t=1781791155",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261206-483034"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261206-483034",
+          "title": "『バイオハザード  RE:2』は80％オフで798円。人気リズムローグライク『Crypt of the NecroDancer』は90％オフ、わずか170円。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-06T03:25:18.000Z",
+          "topicId": "auto-games-バイオハザード-re-2-は80-オフで798円-人気リズムローグライク-crypt-of-the-necrodancer-は90-オフ-わずか170円-今週の-automaton-media.com/articles/newsjp/20261206-483034",
+          "gameTitle": "Venba"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 1491670
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-09T04:53:37.376Z",
+          "freshUntil": "2026-12-09T10:53:37.376Z",
+          "date": "2023-07-31",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=1491670&cc=jp&l=japanese",
+            "verified": true
+          }
+        },
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 1491670
+          },
+          "kind": "update",
+          "checkedAt": "2026-12-09T04:53:37.376Z",
+          "freshUntil": "2026-12-09T10:53:37.376Z",
+          "eventId": "steam-announcement-511844430570850610",
+          "date": "2025-10-07T19:24:54.000Z",
+          "title": "Hotfix to patch Unity security vulnerability",
+          "eventType": "release-notes",
+          "source": {
+            "kind": "official-game",
+            "gameKey": "steam:1491670",
+            "url": "https://steamcommunity.com/ogg/1491670/announcements/detail/511844430570850610",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:787480",
+      "appId": 787480,
+      "title": "逆転裁判123 成歩堂セレクション",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/787480/?cc=jp&l=japanese",
+      "regularPrice": 2990,
+      "salePrice": 747,
+      "discountPercent": 75,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-09T04:53:37.376Z",
+      "endsAt": null,
+      "deadlineSource": null,
+      "freshUntil": "2026-12-09T10:53:37.376Z",
+      "priceValidUntil": "2026-12-10T04:53:37.376Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=787480&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787480/header_japanese.jpg?t=1768866317",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261206-483034"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261206-483034",
+          "title": "『バイオハザード  RE:2』は80％オフで798円。人気リズムローグライク『Crypt of the NecroDancer』は90％オフ、わずか170円。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-06T03:25:18.000Z",
+          "topicId": "auto-games-バイオハザード-re-2-は80-オフで798円-人気リズムローグライク-crypt-of-the-necrodancer-は90-オフ-わずか170円-今週の-automaton-media.com/articles/newsjp/20261206-483034",
+          "gameTitle": "逆転裁判123 成歩堂セレクション"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 787480
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-09T04:53:37.376Z",
+          "freshUntil": "2026-12-09T10:53:37.376Z",
+          "date": "2019-04-09",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=787480&cc=jp&l=japanese",
+            "verified": true
+          }
+        },
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 787480
+          },
+          "kind": "update",
+          "checkedAt": "2026-12-09T04:53:37.376Z",
+          "freshUntil": "2026-12-09T10:53:37.376Z",
+          "eventId": "steam-announcement-4588693113464240768",
+          "date": "2024-09-10T08:01:38.000Z",
+          "title": "Update Information (September 10th, 2024)",
+          "eventType": "release-notes",
+          "source": {
+            "kind": "official-game",
+            "gameKey": "steam:787480",
+            "url": "https://steamcommunity.com/ogg/787480/announcements/detail/4588693113464240768",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:493520",
+      "appId": 493520,
+      "title": "GTFO",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/493520/?cc=jp&l=japanese",
+      "regularPrice": 3990,
+      "salePrice": 997,
+      "discountPercent": 75,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-09T04:53:37.376Z",
+      "endsAt": "2026-12-17T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A493520%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/493520/?cc=jp&l=japanese",
+        "appId": 493520,
+        "packageId": 112188,
+        "discountEndDate": 1797530400,
+        "checkedAt": "2026-12-09T04:53:37.376Z",
+        "regularPrice": 3990,
+        "salePrice": 997,
+        "discountPercent": 75,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-09T10:53:37.376Z",
+      "priceValidUntil": "2026-12-10T04:53:37.376Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=493520&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/493520/header.jpg?t=1773842359",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261206-483034"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261206-483034",
+          "title": "『バイオハザード  RE:2』は80％オフで798円。人気リズムローグライク『Crypt of the NecroDancer』は90％オフ、わずか170円。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-06T03:25:18.000Z",
+          "topicId": "auto-games-バイオハザード-re-2-は80-オフで798円-人気リズムローグライク-crypt-of-the-necrodancer-は90-オフ-わずか170円-今週の-automaton-media.com/articles/newsjp/20261206-483034",
+          "gameTitle": "GTFO"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 493520
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-09T04:53:37.376Z",
+          "freshUntil": "2026-12-09T10:53:37.376Z",
+          "date": "2021-12-09",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=493520&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:636450",
+      "appId": 636450,
+      "title": "Rez Infinite",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/636450/?cc=jp&l=japanese",
+      "regularPrice": 2999,
+      "salePrice": 899,
+      "discountPercent": 70,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-09T04:53:37.376Z",
+      "endsAt": "2026-12-09T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A636450%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/636450/?cc=jp&l=japanese",
+        "appId": 636450,
+        "packageId": 202752,
+        "discountEndDate": 1796839200,
+        "checkedAt": "2026-12-09T04:53:37.376Z",
+        "regularPrice": 2999,
+        "salePrice": 899,
+        "discountPercent": 70,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-09T10:53:37.376Z",
+      "priceValidUntil": "2026-12-10T04:53:37.376Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=636450&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/636450/170fa2690cb09f56a8e5f6cf10e31593679833c9/header.jpg?t=1774036946",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261206-483034"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261206-483034",
+          "title": "『バイオハザード  RE:2』は80％オフで798円。人気リズムローグライク『Crypt of the NecroDancer』は90％オフ、わずか170円。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-06T03:25:18.000Z",
+          "topicId": "auto-games-バイオハザード-re-2-は80-オフで798円-人気リズムローグライク-crypt-of-the-necrodancer-は90-オフ-わずか170円-今週の-automaton-media.com/articles/newsjp/20261206-483034",
+          "gameTitle": "Rez Infinite"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 636450
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-09T04:53:37.376Z",
+          "freshUntil": "2026-12-09T10:53:37.376Z",
+          "date": "2017-08-09",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=636450&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:582010",
+      "appId": 582010,
+      "title": "モンスターハンター：ワールド",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/582010/?cc=jp&l=japanese",
+      "regularPrice": 2990,
+      "salePrice": 777,
+      "discountPercent": 74,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-09T04:53:37.376Z",
+      "endsAt": null,
+      "deadlineSource": null,
+      "freshUntil": "2026-12-09T10:53:37.376Z",
+      "priceValidUntil": "2026-12-10T04:53:37.376Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=582010&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582010/header.jpg?t=1791439347",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261206-483034"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261206-483034",
+          "title": "『バイオハザード  RE:2』は80％オフで798円。人気リズムローグライク『Crypt of the NecroDancer』は90％オフ、わずか170円。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-06T03:25:18.000Z",
+          "topicId": "auto-games-バイオハザード-re-2-は80-オフで798円-人気リズムローグライク-crypt-of-the-necrodancer-は90-オフ-わずか170円-今週の-automaton-media.com/articles/newsjp/20261206-483034",
+          "gameTitle": "モンスターハンター：ワールド"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 582010
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-09T04:53:37.376Z",
+          "freshUntil": "2026-12-09T10:53:37.376Z",
+          "date": "2018-08-09",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=582010&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:2688950",
+      "appId": 2688950,
+      "title": "プラネットコースター 2",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/2688950/?cc=jp&l=japanese",
+      "regularPrice": 5500,
+      "salePrice": 1650,
+      "discountPercent": 70,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-09T04:53:37.376Z",
+      "endsAt": null,
+      "deadlineSource": null,
+      "freshUntil": "2026-12-09T10:53:37.376Z",
+      "priceValidUntil": "2026-12-10T04:53:37.376Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=2688950&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688950/header_japanese.jpg?t=1796209669",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261206-483034"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261206-483034",
+          "title": "『バイオハザード  RE:2』は80％オフで798円。人気リズムローグライク『Crypt of the NecroDancer』は90％オフ、わずか170円。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-06T03:25:18.000Z",
+          "topicId": "auto-games-バイオハザード-re-2-は80-オフで798円-人気リズムローグライク-crypt-of-the-necrodancer-は90-オフ-わずか170円-今週の-automaton-media.com/articles/newsjp/20261206-483034",
+          "gameTitle": "プラネットコースター 2"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 2688950
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-09T04:53:37.376Z",
+          "freshUntil": "2026-12-09T10:53:37.376Z",
+          "date": "2024-11-06",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=2688950&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:2183650",
+      "appId": 2183650,
+      "title": "ロックマンX DiVE オフライン",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/2183650/?cc=jp&l=japanese",
+      "regularPrice": 2990,
+      "salePrice": 448,
+      "discountPercent": 85,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-09T04:53:37.376Z",
+      "endsAt": "2026-12-17T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A2183650%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/2183650/?cc=jp&l=japanese",
+        "appId": 2183650,
+        "packageId": 781775,
+        "discountEndDate": 1797530400,
+        "checkedAt": "2026-12-09T04:53:37.376Z",
+        "regularPrice": 2990,
+        "salePrice": 448,
+        "discountPercent": 85,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-09T10:53:37.376Z",
+      "priceValidUntil": "2026-12-10T04:53:37.376Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=2183650&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183650/header_japanese.jpg?t=1787717345",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261206-483034"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261206-483034",
+          "title": "『バイオハザード  RE:2』は80％オフで798円。人気リズムローグライク『Crypt of the NecroDancer』は90％オフ、わずか170円。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-06T03:25:18.000Z",
+          "topicId": "auto-games-バイオハザード-re-2-は80-オフで798円-人気リズムローグライク-crypt-of-the-necrodancer-は90-オフ-わずか170円-今週の-automaton-media.com/articles/newsjp/20261206-483034",
+          "gameTitle": "ロックマンX DiVE オフライン"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 2183650
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-09T04:53:37.376Z",
+          "freshUntil": "2026-12-09T10:53:37.376Z",
+          "date": "2023-08-31",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=2183650&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:2870790",
+      "appId": 2870790,
+      "title": "Dumpster Gang",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/2870790/?cc=jp&l=japanese",
+      "regularPrice": 1250,
+      "salePrice": 1062,
+      "discountPercent": 15,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-09T04:53:37.376Z",
+      "endsAt": "2026-12-17T18:00:36.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A2870790%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/2870790/?cc=jp&l=japanese",
+        "appId": 2870790,
+        "packageId": 1023805,
+        "discountEndDate": 1797530436,
+        "checkedAt": "2026-12-09T04:53:37.376Z",
+        "regularPrice": 1250,
+        "salePrice": 1062,
+        "discountPercent": 15,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-09T10:53:37.376Z",
+      "priceValidUntil": "2026-12-10T04:53:37.376Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=2870790&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/1e0fea89a4a95421f61a597e3ca46ab7708ec3bf/header.jpg?t=1796397053",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261206-483034"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261206-483034",
+          "title": "『バイオハザード  RE:2』は80％オフで798円。人気リズムローグライク『Crypt of the NecroDancer』は90％オフ、わずか170円。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-06T03:25:18.000Z",
+          "topicId": "auto-games-バイオハザード-re-2-は80-オフで798円-人気リズムローグライク-crypt-of-the-necrodancer-は90-オフ-わずか170円-今週の-automaton-media.com/articles/newsjp/20261206-483034",
+          "gameTitle": "Dumpster Gang"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 2870790
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-09T04:53:37.376Z",
+          "freshUntil": "2026-12-09T10:53:37.376Z",
+          "date": "2026-12-03",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=2870790&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:4414620",
+      "appId": 4414620,
+      "title": "Book Nook",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/4414620/?cc=jp&l=japanese",
+      "regularPrice": 1180,
+      "salePrice": 944,
+      "discountPercent": 20,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-09T04:53:37.376Z",
+      "endsAt": "2026-12-15T18:00:14.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A4414620%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/4414620/?cc=jp&l=japanese",
+        "appId": 4414620,
+        "packageId": 1541626,
+        "discountEndDate": 1797357614,
+        "checkedAt": "2026-12-09T04:53:37.376Z",
+        "regularPrice": 1180,
+        "salePrice": 944,
+        "discountPercent": 20,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-09T10:53:37.376Z",
+      "priceValidUntil": "2026-12-10T04:53:37.376Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=4414620&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4414620/1110511aa5a8e7a369a617220f0d384fc3d06154/header.jpg?t=1796252262",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261206-483034"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261206-483034",
+          "title": "『バイオハザード  RE:2』は80％オフで798円。人気リズムローグライク『Crypt of the NecroDancer』は90％オフ、わずか170円。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-06T03:25:18.000Z",
+          "topicId": "auto-games-バイオハザード-re-2-は80-オフで798円-人気リズムローグライク-crypt-of-the-necrodancer-は90-オフ-わずか170円-今週の-automaton-media.com/articles/newsjp/20261206-483034",
+          "gameTitle": "Book Nook"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 4414620
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-09T04:53:37.376Z",
+          "freshUntil": "2026-12-09T10:53:37.376Z",
+          "date": "2026-12-01",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=4414620&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:3465440",
+      "appId": 3465440,
+      "title": "CitaDrill",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/3465440/?cc=jp&l=japanese",
+      "regularPrice": 1600,
+      "salePrice": 1360,
+      "discountPercent": 15,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-09T04:53:37.376Z",
+      "endsAt": null,
+      "deadlineSource": null,
+      "freshUntil": "2026-12-09T10:53:37.376Z",
+      "priceValidUntil": "2026-12-10T04:53:37.376Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=3465440&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3465440/db00878b6305c818cf29468d247866d62a935f61/header.jpg?t=1796591703",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261206-483034"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261206-483034",
+          "title": "『バイオハザード  RE:2』は80％オフで798円。人気リズムローグライク『Crypt of the NecroDancer』は90％オフ、わずか170円。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-06T03:25:18.000Z",
+          "topicId": "auto-games-バイオハザード-re-2-は80-オフで798円-人気リズムローグライク-crypt-of-the-necrodancer-は90-オフ-わずか170円-今週の-automaton-media.com/articles/newsjp/20261206-483034",
+          "gameTitle": "CitaDrill"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 3465440
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-09T04:53:37.376Z",
+          "freshUntil": "2026-12-09T10:53:37.376Z",
+          "date": "2026-12-03",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=3465440&cc=jp&l=japanese",
+            "verified": true
+          }
+        },
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 3465440
+          },
+          "kind": "update",
+          "checkedAt": "2026-12-09T04:53:37.376Z",
+          "freshUntil": "2026-12-09T10:53:37.376Z",
+          "eventId": "steam-announcement-701034937717886321",
+          "date": "2026-12-08T20:43:33.000Z",
+          "title": "CitaDrill v1.0.2 - More bug fixes, resolutions, and UI",
+          "eventType": "release-notes",
+          "source": {
+            "kind": "official-game",
+            "gameKey": "steam:3465440",
+            "url": "https://steamcommunity.com/ogg/3465440/announcements/detail/701034937717886321",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:4251210",
+      "appId": 4251210,
+      "title": "Backflip Madness",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/4251210/?cc=jp&l=japanese",
+      "regularPrice": 700,
+      "salePrice": 700,
+      "discountPercent": 0,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-09T04:53:37.376Z",
+      "endsAt": null,
+      "deadlineSource": null,
+      "freshUntil": "2026-12-09T10:53:37.376Z",
+      "priceValidUntil": "2026-12-10T04:53:37.376Z",
+      "status": "ended",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=4251210&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4251210/3ac03ba1ff284cc21a4a06fa2071affdde5c077d/header.jpg?t=1796754834",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261206-483034"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261206-483034",
+          "title": "『バイオハザード  RE:2』は80％オフで798円。人気リズムローグライク『Crypt of the NecroDancer』は90％オフ、わずか170円。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-06T03:25:18.000Z",
+          "topicId": "auto-games-バイオハザード-re-2-は80-オフで798円-人気リズムローグライク-crypt-of-the-necrodancer-は90-オフ-わずか170円-今週の-automaton-media.com/articles/newsjp/20261206-483034",
+          "gameTitle": "Backflip Madness"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 4251210
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-09T04:53:37.376Z",
+          "freshUntil": "2026-12-09T10:53:37.376Z",
+          "date": "2026-11-30",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=4251210&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "kind": "article",
       "url": "https://news.denfaminicogamer.jp/news/2612082h",
-      "checkedAt": "2026-12-08T19:55:03.819Z",
+      "checkedAt": "2026-12-09T04:53:37.376Z",
       "status": "ok",
       "candidates": []
     },
     {
       "kind": "article",
       "url": "https://news.denfaminicogamer.jp/news/2612082c",
-      "checkedAt": "2026-12-08T19:55:03.819Z",
+      "checkedAt": "2026-12-09T04:53:37.376Z",
       "status": "ok",
       "candidates": []
+    },
+    {
+      "kind": "article",
+      "url": "https://automaton-media.com/articles/newsjp/20261206-483034",
+      "checkedAt": "2026-12-09T04:53:37.376Z",
+      "status": "ok",
+      "candidates": [
+        {
+          "appId": 247080,
+          "articleGameTitle": "Crypt of the NecroDancer"
+        },
+        {
+          "appId": 1015890,
+          "articleGameTitle": "黄昏ニ眠ル街"
+        },
+        {
+          "appId": 330820,
+          "articleGameTitle": "2064: Read Only Memories"
+        },
+        {
+          "appId": 1355090,
+          "articleGameTitle": "RAILGRADE"
+        },
+        {
+          "appId": 1491670,
+          "articleGameTitle": "Venba"
+        },
+        {
+          "appId": 787480,
+          "articleGameTitle": "逆転裁判123 成歩堂セレクション"
+        },
+        {
+          "appId": 493520,
+          "articleGameTitle": "GTFO"
+        },
+        {
+          "appId": 636450,
+          "articleGameTitle": "Rez Infinite"
+        },
+        {
+          "appId": 582010,
+          "articleGameTitle": "モンスターハンター：ワールド"
+        },
+        {
+          "appId": 2688950,
+          "articleGameTitle": "プラネットコースター 2"
+        },
+        {
+          "appId": 2183650,
+          "articleGameTitle": "ロックマンX DiVE オフライン"
+        },
+        {
+          "appId": 2870790,
+          "articleGameTitle": "Dumpster Gang"
+        },
+        {
+          "appId": 4414620,
+          "articleGameTitle": "Book Nook"
+        },
+        {
+          "appId": 3465440,
+          "articleGameTitle": "CitaDrill"
+        },
+        {
+          "appId": 4251210,
+          "articleGameTitle": "Backflip Madness"
+        }
+      ]
+    },
+    {
+      "kind": "steam",
+      "appId": 247080,
+      "url": "https://store.steampowered.com/api/appdetails?appids=247080&cc=jp&l=japanese",
+      "checkedAt": "2026-12-09T04:53:37.376Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261206-483034"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 1015890,
+      "url": "https://store.steampowered.com/api/appdetails?appids=1015890&cc=jp&l=japanese",
+      "checkedAt": "2026-12-09T04:53:37.376Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261206-483034"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "verified"
+    },
+    {
+      "kind": "steam",
+      "appId": 330820,
+      "url": "https://store.steampowered.com/api/appdetails?appids=330820&cc=jp&l=japanese",
+      "checkedAt": "2026-12-09T04:53:37.376Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261206-483034"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 1355090,
+      "url": "https://store.steampowered.com/api/appdetails?appids=1355090&cc=jp&l=japanese",
+      "checkedAt": "2026-12-09T04:53:37.376Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261206-483034"
+      ],
+      "deadlineStatus": "unknown",
+      "followUpdateStatus": "verified"
+    },
+    {
+      "kind": "steam",
+      "appId": 1491670,
+      "url": "https://store.steampowered.com/api/appdetails?appids=1491670&cc=jp&l=japanese",
+      "checkedAt": "2026-12-09T04:53:37.376Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261206-483034"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "verified"
+    },
+    {
+      "kind": "steam",
+      "appId": 787480,
+      "url": "https://store.steampowered.com/api/appdetails?appids=787480&cc=jp&l=japanese",
+      "checkedAt": "2026-12-09T04:53:37.376Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261206-483034"
+      ],
+      "deadlineStatus": "unknown",
+      "followUpdateStatus": "verified"
+    },
+    {
+      "kind": "steam",
+      "appId": 493520,
+      "url": "https://store.steampowered.com/api/appdetails?appids=493520&cc=jp&l=japanese",
+      "checkedAt": "2026-12-09T04:53:37.376Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261206-483034"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 636450,
+      "url": "https://store.steampowered.com/api/appdetails?appids=636450&cc=jp&l=japanese",
+      "checkedAt": "2026-12-09T04:53:37.376Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261206-483034"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 582010,
+      "url": "https://store.steampowered.com/api/appdetails?appids=582010&cc=jp&l=japanese",
+      "checkedAt": "2026-12-09T04:53:37.376Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261206-483034"
+      ],
+      "deadlineStatus": "unknown",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 2688950,
+      "url": "https://store.steampowered.com/api/appdetails?appids=2688950&cc=jp&l=japanese",
+      "checkedAt": "2026-12-09T04:53:37.376Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261206-483034"
+      ],
+      "deadlineStatus": "unknown",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 2183650,
+      "url": "https://store.steampowered.com/api/appdetails?appids=2183650&cc=jp&l=japanese",
+      "checkedAt": "2026-12-09T04:53:37.376Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261206-483034"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 2870790,
+      "url": "https://store.steampowered.com/api/appdetails?appids=2870790&cc=jp&l=japanese",
+      "checkedAt": "2026-12-09T04:53:37.376Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261206-483034"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 4414620,
+      "url": "https://store.steampowered.com/api/appdetails?appids=4414620&cc=jp&l=japanese",
+      "checkedAt": "2026-12-09T04:53:37.376Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261206-483034"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 3465440,
+      "url": "https://store.steampowered.com/api/appdetails?appids=3465440&cc=jp&l=japanese",
+      "checkedAt": "2026-12-09T04:53:37.376Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261206-483034"
+      ],
+      "deadlineStatus": "unknown",
+      "followUpdateStatus": "verified"
+    },
+    {
+      "kind": "steam",
+      "appId": 4251210,
+      "url": "https://store.steampowered.com/api/appdetails?appids=4251210&cc=jp&l=japanese",
+      "checkedAt": "2026-12-09T04:53:37.376Z",
+      "status": "ok",
+      "discounted": false,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261206-483034"
+      ],
+      "deadlineStatus": "unknown",
+      "followUpdateStatus": "none"
     }
   ]
 }

@@ -1,40 +1,95 @@
 {
-  "generatedAt": "2026-12-09T04:45:21.806Z",
+  "generatedAt": "2026-12-09T18:53:13.007Z",
   "fallbackUsed": false,
-  "selectedClusterId": "today-cluster-19",
+  "selectedClusterId": "today-cluster-150",
   "selectedTitle": "このマンガがすごい！2027：1位発表　オトコ編は南賀なん「999号室」　オンナ編はよしながふみ「Talent-タレント-」",
   "candidates": [
     {
-      "clusterId": "today-cluster-19",
+      "clusterId": "today-cluster-150",
       "title": "このマンガがすごい！2027：1位発表　オトコ編は南賀なん「999号室」　オンナ編はよしながふみ「Talent-タレント-」",
-      "category": "games",
+      "category": "manga",
       "categories": [
-        "games",
         "manga",
+        "games",
+        "entertainment",
         "net-culture",
         "books",
-        "general",
-        "entertainment"
+        "general"
       ],
-      "buzzScore": 90.9,
-      "confidence": 0.68,
+      "buzzScore": 81.9,
+      "confidence": 0.62,
+      "articleCount": 10,
+      "sourceCount": 4,
+      "uniqueDomainCount": 4,
+      "whyRanked": [
+        "主要4媒体で同一話題を確認",
+        "既存トレンド指標でも反応が強い"
+      ],
+      "scoreBreakdown": {
+        "coverage": 18,
+        "sourceDiversity": 9.3,
+        "trend": 17.4,
+        "internetNativeBoost": 8,
+        "search": 3.8,
+        "social": 4.4,
+        "velocity": 0,
+        "freshness": 3.5,
+        "authority": 3.5,
+        "categoryBias": 14,
+        "penalty": 0
+      },
+      "externalSignalStats": {
+        "searchScore": 0,
+        "socialScore": 0,
+        "searchAvailable": false,
+        "socialAvailable": false
+      },
+      "internalSignalStats": {
+        "browseMatchCount": 0,
+        "archiveMatchCount": 1,
+        "repeatedAppearanceScore": 3,
+        "crossCategoryScore": 60,
+        "archiveHeatScore": 79,
+        "internalSearchScore": 29.6,
+        "internalSocialScore": 34.4
+      },
+      "externalSignalErrors": [
+        "search:http 429 Too Many Requests",
+        "reddit:http 403 Blocked",
+        "bluesky:http 403 Forbidden"
+      ]
+    },
+    {
+      "clusterId": "today-cluster-130",
+      "title": "アニメ『SHIROBAKO』実写映画化決定　P.A.WORKS監修、脚本は横手美智子が続投",
+      "category": "net-culture",
+      "categories": [
+        "net-culture",
+        "anime",
+        "entertainment",
+        "sns",
+        "general",
+        "manga"
+      ],
+      "buzzScore": 81.8,
+      "confidence": 0.58,
       "articleCount": 8,
       "sourceCount": 3,
       "uniqueDomainCount": 3,
       "whyRanked": [
         "主要3媒体で同一話題を確認",
-        "直近数時間で関連記事が増加",
-        "既存トレンド指標でも反応が強い"
+        "既存トレンド指標でも反応が強い",
+        "海外SNSでも関連投稿が増加"
       ],
       "scoreBreakdown": {
         "coverage": 14.4,
         "sourceDiversity": 7,
-        "trend": 17.4,
+        "trend": 18.3,
         "internetNativeBoost": 8,
-        "search": 5.5,
-        "social": 5.6,
-        "velocity": 8,
-        "freshness": 8.5,
+        "search": 5.7,
+        "social": 8.4,
+        "velocity": 0,
+        "freshness": 3.5,
         "authority": 2.5,
         "categoryBias": 14,
         "penalty": 0
@@ -49,10 +104,10 @@
         "browseMatchCount": 1,
         "archiveMatchCount": 1,
         "repeatedAppearanceScore": 24,
-        "crossCategoryScore": 60,
-        "archiveHeatScore": 79,
-        "internalSearchScore": 43.3,
-        "internalSocialScore": 43.8
+        "crossCategoryScore": 100,
+        "archiveHeatScore": 83,
+        "internalSearchScore": 44.7,
+        "internalSocialScore": 65.8
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",
@@ -61,191 +116,36 @@
       ]
     },
     {
-      "clusterId": "today-cluster-6",
-      "title": "半年で4万人が体験するも“とある事情”により長らく販売停止していたADV『残置物Archive』が待望の販売再開",
-      "category": "games",
-      "categories": [
-        "games",
-        "net-culture",
-        "general"
-      ],
-      "buzzScore": 74.6,
-      "confidence": 0.47,
-      "articleCount": 2,
-      "sourceCount": 1,
-      "uniqueDomainCount": 1,
-      "whyRanked": [
-        "直近数時間で関連記事が増加",
-        "既存トレンド指標でも反応が強い"
-      ],
-      "scoreBreakdown": {
-        "coverage": 3.6,
-        "sourceDiversity": 2.3,
-        "trend": 18.5,
-        "internetNativeBoost": 8,
-        "search": 5.8,
-        "social": 5.6,
-        "velocity": 8.3,
-        "freshness": 10,
-        "authority": 1.5,
-        "categoryBias": 14,
-        "penalty": -3
-      },
-      "externalSignalStats": {
-        "searchScore": 0,
-        "socialScore": 0,
-        "searchAvailable": false,
-        "socialAvailable": false
-      },
-      "internalSignalStats": {
-        "browseMatchCount": 1,
-        "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 24,
-        "crossCategoryScore": 60,
-        "archiveHeatScore": 84,
-        "internalSearchScore": 45,
-        "internalSocialScore": 43.8
-      },
-      "externalSignalErrors": [
-        "search:http 429 Too Many Requests",
-        "reddit:http 403 Blocked",
-        "bluesky:http 403 Forbidden"
-      ]
-    },
-    {
-      "clusterId": "today-cluster-25",
-      "title": "有罪、とAIは告げた：芳根京子主演のドラマ10　エンドクレジットに人気声優の名前　「VIVANTかな？」「ここでも」「AIづいてる」",
+      "clusterId": "today-cluster-111",
+      "title": "アニメ『SHIROBAKO』の実写映画化が決定、2027年春に全国公開へ。アニメ制作の舞台裏を描いた“お仕事アニメの金字塔”",
       "category": "anime",
       "categories": [
         "anime",
-        "tech",
-        "entertainment",
-        "general"
-      ],
-      "buzzScore": 67.5,
-      "confidence": 0.46,
-      "articleCount": 2,
-      "sourceCount": 1,
-      "uniqueDomainCount": 1,
-      "whyRanked": [
-        "直近数時間で関連記事が増加",
-        "既存トレンド指標でも反応が強い"
-      ],
-      "scoreBreakdown": {
-        "coverage": 3.6,
-        "sourceDiversity": 2.3,
-        "trend": 21.8,
-        "internetNativeBoost": 8,
-        "search": 6.4,
-        "social": 7,
-        "velocity": 5.3,
-        "freshness": 8.5,
-        "authority": 1.5,
-        "categoryBias": 6,
-        "penalty": -3
-      },
-      "externalSignalStats": {
-        "searchScore": 0,
-        "socialScore": 0,
-        "searchAvailable": false,
-        "socialAvailable": false
-      },
-      "internalSignalStats": {
-        "browseMatchCount": 1,
-        "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 24,
-        "crossCategoryScore": 80,
-        "archiveHeatScore": 99,
-        "internalSearchScore": 50.3,
-        "internalSocialScore": 54.8
-      },
-      "externalSignalErrors": [
-        "search:http 429 Too Many Requests",
-        "reddit:http 403 Blocked",
-        "bluesky:http 403 Forbidden"
-      ]
-    },
-    {
-      "clusterId": "today-cluster-3",
-      "title": "Steamのケモノが島まるごとお掃除ゲーム『Muri: Wildwoods』、“好評率100％”の大人気スタート。生き物たちも洗ってなでなで、癒しのエコパワーウォッシュ",
-      "category": "games",
-      "categories": [
-        "games",
-        "game-features",
-        "general"
-      ],
-      "buzzScore": 66.9,
-      "confidence": 0.47,
-      "articleCount": 2,
-      "sourceCount": 1,
-      "uniqueDomainCount": 1,
-      "whyRanked": [
-        "直近数時間で関連記事が増加",
-        "既存トレンド指標でも反応が強い"
-      ],
-      "scoreBreakdown": {
-        "coverage": 3.6,
-        "sourceDiversity": 2.3,
-        "trend": 18.7,
-        "internetNativeBoost": 8,
-        "search": 5.8,
-        "social": 5.6,
-        "velocity": 8.3,
-        "freshness": 10,
-        "authority": 1.5,
-        "categoryBias": 6,
-        "penalty": -3
-      },
-      "externalSignalStats": {
-        "searchScore": 0,
-        "socialScore": 0,
-        "searchAvailable": false,
-        "socialAvailable": false
-      },
-      "internalSignalStats": {
-        "browseMatchCount": 1,
-        "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 24,
-        "crossCategoryScore": 60,
-        "archiveHeatScore": 85,
-        "internalSearchScore": 45.3,
-        "internalSocialScore": 43.8
-      },
-      "externalSignalErrors": [
-        "search:http 429 Too Many Requests",
-        "reddit:http 403 Blocked",
-        "bluesky:http 403 Forbidden"
-      ]
-    },
-    {
-      "clusterId": "today-cluster-22",
-      "title": "西部劇×ソウルライク×FPS『ガンズ・オブ・エスカトン』が本日リリース。『Half-Life 2』のヴィクトル・アントノフ氏が関わり、協力プレイやPvPモードもあり",
-      "category": "games",
-      "categories": [
+        "net-culture",
         "games",
         "entertainment",
         "general",
-        "net-culture",
         "sns"
       ],
-      "buzzScore": 66,
-      "confidence": 0.48,
+      "buzzScore": 75.4,
+      "confidence": 0.46,
       "articleCount": 4,
       "sourceCount": 2,
       "uniqueDomainCount": 2,
       "whyRanked": [
-        "直近数時間で関連記事が増加"
+        "既存トレンド指標でも反応が強い",
+        "海外SNSでも関連投稿が増加"
       ],
       "scoreBreakdown": {
         "coverage": 7.2,
         "sourceDiversity": 4.7,
-        "trend": 13.9,
-        "internetNativeBoost": 0,
-        "search": 4.6,
-        "social": 6.8,
-        "velocity": 5.3,
-        "freshness": 8.5,
-        "authority": 1,
+        "trend": 20.9,
+        "internetNativeBoost": 8,
+        "search": 6.3,
+        "social": 8.4,
+        "velocity": 0,
+        "freshness": 3.5,
+        "authority": 2.5,
         "categoryBias": 14,
         "penalty": 0
       },
@@ -258,11 +158,120 @@
       "internalSignalStats": {
         "browseMatchCount": 1,
         "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 21,
-        "crossCategoryScore": 80,
-        "archiveHeatScore": 63,
-        "internalSearchScore": 35.7,
-        "internalSocialScore": 53.5
+        "repeatedAppearanceScore": 24,
+        "crossCategoryScore": 100,
+        "archiveHeatScore": 95,
+        "internalSearchScore": 48.9,
+        "internalSocialScore": 65.8
+      },
+      "externalSignalErrors": [
+        "search:http 429 Too Many Requests",
+        "reddit:http 403 Blocked",
+        "bluesky:http 403 Forbidden"
+      ]
+    },
+    {
+      "clusterId": "today-cluster-1",
+      "title": "TVアニメ『ザ・ファブル』第2期「山岡編」の本PV第1弾が解禁。OPテーマはReolさんの「NOIR」に決定",
+      "category": "anime",
+      "categories": [
+        "anime",
+        "games",
+        "entertainment",
+        "net-culture",
+        "general"
+      ],
+      "buzzScore": 66.9,
+      "confidence": 0.37,
+      "articleCount": 2,
+      "sourceCount": 1,
+      "uniqueDomainCount": 1,
+      "whyRanked": [
+        "既存トレンド指標でも反応が強い",
+        "海外SNSでも関連投稿が増加"
+      ],
+      "scoreBreakdown": {
+        "coverage": 3.6,
+        "sourceDiversity": 2.3,
+        "trend": 19.1,
+        "internetNativeBoost": 8,
+        "search": 5.9,
+        "social": 8.4,
+        "velocity": 0,
+        "freshness": 7,
+        "authority": 1.5,
+        "categoryBias": 14,
+        "penalty": -3
+      },
+      "externalSignalStats": {
+        "searchScore": 0,
+        "socialScore": 0,
+        "searchAvailable": false,
+        "socialAvailable": false
+      },
+      "internalSignalStats": {
+        "browseMatchCount": 1,
+        "archiveMatchCount": 1,
+        "repeatedAppearanceScore": 24,
+        "crossCategoryScore": 100,
+        "archiveHeatScore": 87,
+        "internalSearchScore": 46.1,
+        "internalSocialScore": 65.8
+      },
+      "externalSignalErrors": [
+        "search:http 429 Too Many Requests",
+        "reddit:http 403 Blocked",
+        "bluesky:http 403 Forbidden"
+      ]
+    },
+    {
+      "clusterId": "today-cluster-107",
+      "title": "少女と宇宙で暮らすホラーゲーム『Laica』が話題に　Steamウィッシュリストが10万件を突破",
+      "category": "games",
+      "categories": [
+        "games",
+        "entertainment",
+        "sns",
+        "net-culture",
+        "anime",
+        "general"
+      ],
+      "buzzScore": 63.3,
+      "confidence": 0.35,
+      "articleCount": 2,
+      "sourceCount": 1,
+      "uniqueDomainCount": 1,
+      "whyRanked": [
+        "既存トレンド指標でも反応が強い",
+        "海外SNSでも関連投稿が増加"
+      ],
+      "scoreBreakdown": {
+        "coverage": 3.6,
+        "sourceDiversity": 2.3,
+        "trend": 17.4,
+        "internetNativeBoost": 8,
+        "search": 5.5,
+        "social": 8.4,
+        "velocity": 0,
+        "freshness": 5.5,
+        "authority": 1.5,
+        "categoryBias": 14,
+        "penalty": -3
+      },
+      "externalSignalStats": {
+        "searchScore": 0,
+        "socialScore": 0,
+        "searchAvailable": false,
+        "socialAvailable": false
+      },
+      "internalSignalStats": {
+        "browseMatchCount": 1,
+        "archiveMatchCount": 1,
+        "repeatedAppearanceScore": 24,
+        "crossCategoryScore": 100,
+        "archiveHeatScore": 79,
+        "internalSearchScore": 43.3,
+        "internalSocialScore": 65.8
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",

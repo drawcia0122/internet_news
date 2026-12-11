@@ -1,17 +1,220 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T08:23:34.540Z",
+  "generatedAt": "2026-12-11T02:08:17.885Z",
   "country": "JP",
   "currency": "JPY",
   "status": "ok",
-  "items": [],
+  "items": [
+    {
+      "id": "steam:1092790",
+      "appId": 1092790,
+      "title": "Inscryption",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/1092790/?cc=jp&l=japanese",
+      "regularPrice": 2050,
+      "salePrice": 512,
+      "discountPercent": 75,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-11T02:08:17.885Z",
+      "endsAt": "2026-12-17T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A1092790%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/1092790/?cc=jp&l=japanese",
+        "appId": 1092790,
+        "packageId": 368113,
+        "discountEndDate": 1797530400,
+        "checkedAt": "2026-12-11T02:08:17.885Z",
+        "regularPrice": 2050,
+        "salePrice": 512,
+        "discountPercent": 75,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-11T08:08:17.885Z",
+      "priceValidUntil": "2026-12-12T02:08:17.885Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=1092790&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1092790/header.jpg?t=1777572925",
+      "articleUrls": [
+        "https://news.denfaminicogamer.jp/news/2612103i"
+      ],
+      "articles": [
+        {
+          "url": "https://news.denfaminicogamer.jp/news/2612103i",
+          "title": "【2050円→512円】“ネタバレ厳禁”のホラーカードゲーム『Inscryption』がSteam過去最安の75%オフとなるセール中。デッキ構築と脱出ゲーム、サイコロジカルホラーが融合した名作",
+          "publishedAt": "2026-12-10T12:54:15.000Z",
+          "topicId": "auto-games-2050円-512円-ネタバレ厳禁-のホラーカードゲーム-inscryption-がsteam過去最安の75-オフとなるセール中-デッキ構築と脱出ゲーム-サイコ-news.denfaminicogamer.jp/news/2612103i",
+          "gameTitle": "Steam"
+        }
+      ],
+      "featuredInArticle": true,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 1092790
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-11T02:08:17.885Z",
+          "freshUntil": "2026-12-11T08:08:17.885Z",
+          "date": "2021-10-19",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=1092790&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:1382070",
+      "appId": 1382070,
+      "title": "Viewfinder",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/1382070/?cc=jp&l=japanese",
+      "regularPrice": 2800,
+      "salePrice": 700,
+      "discountPercent": 75,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-11T02:08:17.885Z",
+      "endsAt": "2026-12-17T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A1382070%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/1382070/?cc=jp&l=japanese",
+        "appId": 1382070,
+        "packageId": 484840,
+        "discountEndDate": 1797530400,
+        "checkedAt": "2026-12-11T02:08:17.885Z",
+        "regularPrice": 2800,
+        "salePrice": 700,
+        "discountPercent": 75,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-11T08:08:17.885Z",
+      "priceValidUntil": "2026-12-12T02:08:17.885Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=1382070&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382070/a69eb56f73446624325dec8a4fe74dc4ae09fb96/header.jpg?t=1764842475",
+      "articleUrls": [
+        "https://news.denfaminicogamer.jp/news/2612103c"
+      ],
+      "articles": [
+        {
+          "url": "https://news.denfaminicogamer.jp/news/2612103c",
+          "title": "【2800円→700円】撮った写真がそのまま立体になるパズルゲーム『Viewfinder』がSteamで“過去最安”の75%オフセール中。日本ゲーム大賞2024「ゲームデザイナーズ大賞」受賞作",
+          "publishedAt": "2026-12-10T09:15:26.000Z",
+          "topicId": "auto-games-2800円-700円-撮った写真がそのまま立体になるパズルゲーム-viewfinder-がsteamで-過去最安-の75-オフセール中-日本ゲーム大賞2024--news.denfaminicogamer.jp/news/2612103c",
+          "gameTitle": "Viewfinder"
+        }
+      ],
+      "featuredInArticle": true,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 1382070
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-11T02:08:17.885Z",
+          "freshUntil": "2026-12-11T08:08:17.885Z",
+          "date": "2023-07-18",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=1382070&cc=jp&l=japanese",
+            "verified": true
+          }
+        },
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 1382070
+          },
+          "kind": "update",
+          "checkedAt": "2026-12-11T02:08:17.885Z",
+          "freshUntil": "2026-12-11T08:08:17.885Z",
+          "eventId": "steam-announcement-500591142199361717",
+          "date": "2025-11-26T15:47:02.000Z",
+          "title": "Minor hotfix for v1.1.4",
+          "eventType": "release-notes",
+          "source": {
+            "kind": "official-game",
+            "gameKey": "steam:1382070",
+            "url": "https://steamcommunity.com/ogg/1382070/announcements/detail/500591142199361717",
+            "verified": true
+          }
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "kind": "article",
-      "url": "https://news.denfaminicogamer.jp/news/2612102c",
-      "checkedAt": "2026-12-10T08:23:34.540Z",
+      "url": "https://news.denfaminicogamer.jp/news/2612103i",
+      "checkedAt": "2026-12-11T02:08:17.885Z",
       "status": "ok",
-      "candidates": []
+      "candidates": [
+        {
+          "appId": 1092790,
+          "articleGameTitle": "Steam"
+        }
+      ]
+    },
+    {
+      "kind": "article",
+      "url": "https://news.denfaminicogamer.jp/news/2612103c",
+      "checkedAt": "2026-12-11T02:08:17.885Z",
+      "status": "ok",
+      "candidates": [
+        {
+          "appId": 1382070,
+          "articleGameTitle": "Viewfinder"
+        }
+      ]
+    },
+    {
+      "kind": "steam",
+      "appId": 1092790,
+      "url": "https://store.steampowered.com/api/appdetails?appids=1092790&cc=jp&l=japanese",
+      "checkedAt": "2026-12-11T02:08:17.885Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://news.denfaminicogamer.jp/news/2612103i"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 1382070,
+      "url": "https://store.steampowered.com/api/appdetails?appids=1382070&cc=jp&l=japanese",
+      "checkedAt": "2026-12-11T02:08:17.885Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://news.denfaminicogamer.jp/news/2612103c"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "verified"
     }
   ]
 }

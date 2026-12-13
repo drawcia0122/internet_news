@@ -1,9 +1,1340 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T01:37:15.986Z",
+  "generatedAt": "2026-12-13T15:09:55.997Z",
   "country": "JP",
   "currency": "JPY",
   "status": "ok",
-  "items": [],
-  "sources": []
+  "items": [
+    {
+      "id": "steam:1092790",
+      "appId": 1092790,
+      "title": "Inscryption",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/1092790/?cc=jp&l=japanese",
+      "regularPrice": 2050,
+      "salePrice": 512,
+      "discountPercent": 75,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-13T15:09:55.997Z",
+      "endsAt": "2026-12-17T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A1092790%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/1092790/?cc=jp&l=japanese",
+        "appId": 1092790,
+        "packageId": 368113,
+        "discountEndDate": 1797530400,
+        "checkedAt": "2026-12-13T15:09:55.997Z",
+        "regularPrice": 2050,
+        "salePrice": 512,
+        "discountPercent": 75,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-13T21:09:55.997Z",
+      "priceValidUntil": "2026-12-14T15:09:55.997Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=1092790&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1092790/header.jpg?t=1777572925",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261213-484735"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261213-484735",
+          "title": "人気デッキ構築ホラー『Inscryption』は75％オフで512円。新作発表『バイオショック』はリマスター3作おまとめで87％オフの747円とお安い。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-13T07:35:17.000Z",
+          "topicId": "auto-games-人気デッキ構築ホラー-inscryption-は75-オフで512円-新作発表-バイオショック-はリマスター3作おまとめで87-オフの747円とお安い-今週の高-automaton-media.com/articles/newsjp/20261213-484735",
+          "gameTitle": "Inscryption"
+        }
+      ],
+      "featuredInArticle": true,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 1092790
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-13T15:09:55.997Z",
+          "freshUntil": "2026-12-13T21:09:55.997Z",
+          "date": "2021-10-19",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=1092790&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:996580",
+      "appId": 996580,
+      "title": "Spyro™ Reignited Trilogy",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/996580/?cc=jp&l=japanese",
+      "regularPrice": 5900,
+      "salePrice": 590,
+      "discountPercent": 90,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-13T15:09:55.997Z",
+      "endsAt": null,
+      "deadlineSource": null,
+      "freshUntil": "2026-12-13T21:09:55.997Z",
+      "priceValidUntil": "2026-12-14T15:09:55.997Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=996580&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/header.jpg?t=1797034079",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261213-484735"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261213-484735",
+          "title": "人気デッキ構築ホラー『Inscryption』は75％オフで512円。新作発表『バイオショック』はリマスター3作おまとめで87％オフの747円とお安い。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-13T07:35:17.000Z",
+          "topicId": "auto-games-人気デッキ構築ホラー-inscryption-は75-オフで512円-新作発表-バイオショック-はリマスター3作おまとめで87-オフの747円とお安い-今週の高-automaton-media.com/articles/newsjp/20261213-484735",
+          "gameTitle": "Spyro Reignited Trilogy"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 996580
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-13T15:09:55.997Z",
+          "freshUntil": "2026-12-13T21:09:55.997Z",
+          "date": "2019-09-03",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=996580&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:1321440",
+      "appId": 1321440,
+      "title": "Cassette Beasts カセット ビースト",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/1321440/?cc=jp&l=japanese",
+      "regularPrice": 2299,
+      "salePrice": 574,
+      "discountPercent": 75,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-13T15:09:55.997Z",
+      "endsAt": null,
+      "deadlineSource": null,
+      "freshUntil": "2026-12-13T21:09:55.997Z",
+      "priceValidUntil": "2026-12-14T15:09:55.997Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=1321440&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1321440/header_japanese.jpg?t=1789482081",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261213-484735"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261213-484735",
+          "title": "人気デッキ構築ホラー『Inscryption』は75％オフで512円。新作発表『バイオショック』はリマスター3作おまとめで87％オフの747円とお安い。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-13T07:35:17.000Z",
+          "topicId": "auto-games-人気デッキ構築ホラー-inscryption-は75-オフで512円-新作発表-バイオショック-はリマスター3作おまとめで87-オフの747円とお安い-今週の高-automaton-media.com/articles/newsjp/20261213-484735",
+          "gameTitle": "Cassette Beasts カセット ビースト"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 1321440
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-13T15:09:55.997Z",
+          "freshUntil": "2026-12-13T21:09:55.997Z",
+          "date": "2023-04-26",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=1321440&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:1382070",
+      "appId": 1382070,
+      "title": "Viewfinder",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/1382070/?cc=jp&l=japanese",
+      "regularPrice": 2800,
+      "salePrice": 700,
+      "discountPercent": 75,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-13T15:09:55.997Z",
+      "endsAt": "2026-12-17T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A1382070%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/1382070/?cc=jp&l=japanese",
+        "appId": 1382070,
+        "packageId": 484840,
+        "discountEndDate": 1797530400,
+        "checkedAt": "2026-12-13T15:09:55.997Z",
+        "regularPrice": 2800,
+        "salePrice": 700,
+        "discountPercent": 75,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-13T21:09:55.997Z",
+      "priceValidUntil": "2026-12-14T15:09:55.997Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=1382070&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382070/a69eb56f73446624325dec8a4fe74dc4ae09fb96/header.jpg?t=1764842475",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261213-484735"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261213-484735",
+          "title": "人気デッキ構築ホラー『Inscryption』は75％オフで512円。新作発表『バイオショック』はリマスター3作おまとめで87％オフの747円とお安い。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-13T07:35:17.000Z",
+          "topicId": "auto-games-人気デッキ構築ホラー-inscryption-は75-オフで512円-新作発表-バイオショック-はリマスター3作おまとめで87-オフの747円とお安い-今週の高-automaton-media.com/articles/newsjp/20261213-484735",
+          "gameTitle": "Viewfinder"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 1382070
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-13T15:09:55.997Z",
+          "freshUntil": "2026-12-13T21:09:55.997Z",
+          "date": "2023-07-18",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=1382070&cc=jp&l=japanese",
+            "verified": true
+          }
+        },
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 1382070
+          },
+          "kind": "update",
+          "checkedAt": "2026-12-13T15:09:55.997Z",
+          "freshUntil": "2026-12-13T21:09:55.997Z",
+          "eventId": "steam-announcement-500591142199361717",
+          "date": "2025-11-26T15:47:02.000Z",
+          "title": "Minor hotfix for v1.1.4",
+          "eventType": "release-notes",
+          "source": {
+            "kind": "official-game",
+            "gameKey": "steam:1382070",
+            "url": "https://steamcommunity.com/ogg/1382070/announcements/detail/500591142199361717",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:914010",
+      "appId": 914010,
+      "title": "Train Station Renovation",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/914010/?cc=jp&l=japanese",
+      "regularPrice": 2100,
+      "salePrice": 168,
+      "discountPercent": 92,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-13T15:09:55.997Z",
+      "endsAt": "2026-12-17T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A914010%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/914010/?cc=jp&l=japanese",
+        "appId": 914010,
+        "packageId": 293264,
+        "discountEndDate": 1797530400,
+        "checkedAt": "2026-12-13T15:09:55.997Z",
+        "regularPrice": 2100,
+        "salePrice": 168,
+        "discountPercent": 92,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-13T21:09:55.997Z",
+      "priceValidUntil": "2026-12-14T15:09:55.997Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=914010&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/914010/header.jpg?t=1781086180",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261213-484735"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261213-484735",
+          "title": "人気デッキ構築ホラー『Inscryption』は75％オフで512円。新作発表『バイオショック』はリマスター3作おまとめで87％オフの747円とお安い。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-13T07:35:17.000Z",
+          "topicId": "auto-games-人気デッキ構築ホラー-inscryption-は75-オフで512円-新作発表-バイオショック-はリマスター3作おまとめで87-オフの747円とお安い-今週の高-automaton-media.com/articles/newsjp/20261213-484735",
+          "gameTitle": "Train Station Renovation"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 914010
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-13T15:09:55.997Z",
+          "freshUntil": "2026-12-13T21:09:55.997Z",
+          "date": "2020-10-01",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=914010&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:911220",
+      "appId": 911220,
+      "title": "Dusk Diver 酉閃町",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/911220/?cc=jp&l=japanese",
+      "regularPrice": 3900,
+      "salePrice": 1170,
+      "discountPercent": 70,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-13T15:09:55.997Z",
+      "endsAt": null,
+      "deadlineSource": null,
+      "freshUntil": "2026-12-13T21:09:55.997Z",
+      "priceValidUntil": "2026-12-14T15:09:55.997Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=911220&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/911220/header.jpg?t=1678261001",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261213-484735"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261213-484735",
+          "title": "人気デッキ構築ホラー『Inscryption』は75％オフで512円。新作発表『バイオショック』はリマスター3作おまとめで87％オフの747円とお安い。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-13T07:35:17.000Z",
+          "topicId": "auto-games-人気デッキ構築ホラー-inscryption-は75-オフで512円-新作発表-バイオショック-はリマスター3作おまとめで87-オフの747円とお安い-今週の高-automaton-media.com/articles/newsjp/20261213-484735",
+          "gameTitle": "Dusk Diver 酉閃町"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 911220
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-13T15:09:55.997Z",
+          "freshUntil": "2026-12-13T21:09:55.997Z",
+          "date": "2019-10-23",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=911220&cc=jp&l=japanese",
+            "verified": true
+          }
+        },
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 911220
+          },
+          "kind": "update",
+          "checkedAt": "2026-12-13T15:09:55.997Z",
+          "freshUntil": "2026-12-13T21:09:55.997Z",
+          "eventId": "steam-announcement-4622341472301627575",
+          "date": "2020-10-22T06:09:10.000Z",
+          "title": "10/22 | Update News",
+          "eventType": "release-notes",
+          "source": {
+            "kind": "official-game",
+            "gameKey": "steam:911220",
+            "url": "https://steamcommunity.com/ogg/911220/announcements/detail/4622341472301627575",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:1282100",
+      "appId": 1282100,
+      "title": "REMNANT II®",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/1282100/?cc=jp&l=japanese",
+      "regularPrice": 5500,
+      "salePrice": 550,
+      "discountPercent": 90,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-13T15:09:55.997Z",
+      "endsAt": null,
+      "deadlineSource": null,
+      "freshUntil": "2026-12-13T21:09:55.997Z",
+      "priceValidUntil": "2026-12-14T15:09:55.997Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=1282100&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282100/header.jpg?t=1764659459",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261213-484735"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261213-484735",
+          "title": "人気デッキ構築ホラー『Inscryption』は75％オフで512円。新作発表『バイオショック』はリマスター3作おまとめで87％オフの747円とお安い。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-13T07:35:17.000Z",
+          "topicId": "auto-games-人気デッキ構築ホラー-inscryption-は75-オフで512円-新作発表-バイオショック-はリマスター3作おまとめで87-オフの747円とお安い-今週の高-automaton-media.com/articles/newsjp/20261213-484735",
+          "gameTitle": "REMNANT II"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 1282100
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-13T15:09:55.997Z",
+          "freshUntil": "2026-12-13T21:09:55.997Z",
+          "date": "2023-07-25",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=1282100&cc=jp&l=japanese",
+            "verified": true
+          }
+        },
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 1282100
+          },
+          "kind": "update",
+          "checkedAt": "2026-12-13T15:09:55.997Z",
+          "freshUntil": "2026-12-13T21:09:55.997Z",
+          "eventId": "steam-announcement-4479486532875453030",
+          "date": "2024-11-12T17:17:08.000Z",
+          "title": "Remnant II Hotfix Notes: 453,438- 11/12/2024",
+          "eventType": "release-notes",
+          "source": {
+            "kind": "official-game",
+            "gameKey": "steam:1282100",
+            "url": "https://steamcommunity.com/ogg/1282100/announcements/detail/4479486532875453030",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:361420",
+      "appId": 361420,
+      "title": "ASTRONEER",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/361420/?cc=jp&l=japanese",
+      "regularPrice": 3500,
+      "salePrice": 350,
+      "discountPercent": 90,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-13T15:09:55.997Z",
+      "endsAt": "2026-12-17T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A361420%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/361420/?cc=jp&l=japanese",
+        "appId": 361420,
+        "packageId": 64704,
+        "discountEndDate": 1797530400,
+        "checkedAt": "2026-12-13T15:09:55.997Z",
+        "regularPrice": 3500,
+        "salePrice": 350,
+        "discountPercent": 90,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-13T21:09:55.997Z",
+      "priceValidUntil": "2026-12-14T15:09:55.997Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=361420&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/1c44099d86c824a6fd1098a4215097878d68664e/header.jpg?t=1796940557",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261213-484735"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261213-484735",
+          "title": "人気デッキ構築ホラー『Inscryption』は75％オフで512円。新作発表『バイオショック』はリマスター3作おまとめで87％オフの747円とお安い。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-13T07:35:17.000Z",
+          "topicId": "auto-games-人気デッキ構築ホラー-inscryption-は75-オフで512円-新作発表-バイオショック-はリマスター3作おまとめで87-オフの747円とお安い-今週の高-automaton-media.com/articles/newsjp/20261213-484735",
+          "gameTitle": "ASTRONEER"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 361420
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-13T15:09:55.997Z",
+          "freshUntil": "2026-12-13T21:09:55.997Z",
+          "date": "2019-02-05",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=361420&cc=jp&l=japanese",
+            "verified": true
+          }
+        },
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 361420
+          },
+          "kind": "update",
+          "checkedAt": "2026-12-13T15:09:55.997Z",
+          "freshUntil": "2026-12-13T21:09:55.997Z",
+          "eventId": "steam-announcement-690896761055611940",
+          "date": "2026-10-14T16:56:41.000Z",
+          "title": "Patch 1.45.1",
+          "eventType": "release-notes",
+          "source": {
+            "kind": "official-game",
+            "gameKey": "steam:361420",
+            "url": "https://steamcommunity.com/ogg/361420/announcements/detail/690896761055611940",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:1046480",
+      "appId": 1046480,
+      "title": "アイドルマスター スターリットシーズン",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/1046480/?cc=jp&l=japanese",
+      "regularPrice": 9020,
+      "salePrice": 2706,
+      "discountPercent": 70,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-13T15:09:55.997Z",
+      "endsAt": "2026-12-17T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A1046480%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/1046480/?cc=jp&l=japanese",
+        "appId": 1046480,
+        "packageId": 348854,
+        "discountEndDate": 1797530400,
+        "checkedAt": "2026-12-13T15:09:55.997Z",
+        "regularPrice": 9020,
+        "salePrice": 2706,
+        "discountPercent": 70,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-13T21:09:55.997Z",
+      "priceValidUntil": "2026-12-14T15:09:55.997Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=1046480&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1046480/header.jpg?t=1704409921",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261213-484735"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261213-484735",
+          "title": "人気デッキ構築ホラー『Inscryption』は75％オフで512円。新作発表『バイオショック』はリマスター3作おまとめで87％オフの747円とお安い。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-13T07:35:17.000Z",
+          "topicId": "auto-games-人気デッキ構築ホラー-inscryption-は75-オフで512円-新作発表-バイオショック-はリマスター3作おまとめで87-オフの747円とお安い-今週の高-automaton-media.com/articles/newsjp/20261213-484735",
+          "gameTitle": "アイドルマスター スターリットシーズン"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 1046480
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-13T15:09:55.997Z",
+          "freshUntil": "2026-12-13T21:09:55.997Z",
+          "date": "2021-10-13",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=1046480&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:534380",
+      "appId": 534380,
+      "title": "Dying Light 2 Stay Human: Reloaded Edition",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/534380/?cc=jp&l=japanese",
+      "regularPrice": 8090,
+      "salePrice": 809,
+      "discountPercent": 90,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-13T15:09:55.997Z",
+      "endsAt": null,
+      "deadlineSource": null,
+      "freshUntil": "2026-12-13T21:09:55.997Z",
+      "priceValidUntil": "2026-12-14T15:09:55.997Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=534380&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/header.jpg?t=1796909649",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261213-484735"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261213-484735",
+          "title": "人気デッキ構築ホラー『Inscryption』は75％オフで512円。新作発表『バイオショック』はリマスター3作おまとめで87％オフの747円とお安い。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-13T07:35:17.000Z",
+          "topicId": "auto-games-人気デッキ構築ホラー-inscryption-は75-オフで512円-新作発表-バイオショック-はリマスター3作おまとめで87-オフの747円とお安い-今週の高-automaton-media.com/articles/newsjp/20261213-484735",
+          "gameTitle": "Dying Light 2 Stay Human: Reloaded Edition"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 534380
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-13T15:09:55.997Z",
+          "freshUntil": "2026-12-13T21:09:55.997Z",
+          "date": "2022-02-03",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=534380&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:859570",
+      "appId": 859570,
+      "title": "Secret Neighbor: Hello Neighbor Multiplayer",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/859570/?cc=jp&l=japanese",
+      "regularPrice": 2300,
+      "salePrice": 230,
+      "discountPercent": 90,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-13T15:09:55.997Z",
+      "endsAt": null,
+      "deadlineSource": null,
+      "freshUntil": "2026-12-13T21:09:55.997Z",
+      "priceValidUntil": "2026-12-14T15:09:55.997Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=859570&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/859570/header.jpg?t=1784143260",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261213-484735"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261213-484735",
+          "title": "人気デッキ構築ホラー『Inscryption』は75％オフで512円。新作発表『バイオショック』はリマスター3作おまとめで87％オフの747円とお安い。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-13T07:35:17.000Z",
+          "topicId": "auto-games-人気デッキ構築ホラー-inscryption-は75-オフで512円-新作発表-バイオショック-はリマスター3作おまとめで87-オフの747円とお安い-今週の高-automaton-media.com/articles/newsjp/20261213-484735",
+          "gameTitle": "Secret Neighbor: Hello Neighbor Multiplayer"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 859570
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-13T15:09:55.997Z",
+          "freshUntil": "2026-12-13T21:09:55.997Z",
+          "date": "2019-10-24",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=859570&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:4484810",
+      "appId": 4484810,
+      "title": "Winter Whiskers",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/4484810/?cc=jp&l=japanese",
+      "regularPrice": 845,
+      "salePrice": 676,
+      "discountPercent": 20,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-13T15:09:55.997Z",
+      "endsAt": "2026-12-23T18:00:31.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A4484810%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/4484810/?cc=jp&l=japanese",
+        "appId": 4484810,
+        "packageId": 1565039,
+        "discountEndDate": 1798048831,
+        "checkedAt": "2026-12-13T15:09:55.997Z",
+        "regularPrice": 845,
+        "salePrice": 676,
+        "discountPercent": 20,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-13T21:09:55.997Z",
+      "priceValidUntil": "2026-12-14T15:09:55.997Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=4484810&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4484810/18355a2a61395448d71121f406256e99a142d805/header.jpg?t=1796854831",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261213-484735"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261213-484735",
+          "title": "人気デッキ構築ホラー『Inscryption』は75％オフで512円。新作発表『バイオショック』はリマスター3作おまとめで87％オフの747円とお安い。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-13T07:35:17.000Z",
+          "topicId": "auto-games-人気デッキ構築ホラー-inscryption-は75-オフで512円-新作発表-バイオショック-はリマスター3作おまとめで87-オフの747円とお安い-今週の高-automaton-media.com/articles/newsjp/20261213-484735",
+          "gameTitle": "Winter Whiskers"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 4484810
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-13T15:09:55.997Z",
+          "freshUntil": "2026-12-13T21:09:55.997Z",
+          "date": "2026-12-09",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=4484810&cc=jp&l=japanese",
+            "verified": true
+          }
+        },
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 4484810
+          },
+          "kind": "update",
+          "checkedAt": "2026-12-13T15:09:55.997Z",
+          "freshUntil": "2026-12-13T21:09:55.997Z",
+          "eventId": "steam-announcement-693154271938479830",
+          "date": "2026-12-12T04:13:08.000Z",
+          "title": "Patch Update - Winter Whiskers v1.0.5",
+          "eventType": "release-notes",
+          "source": {
+            "kind": "official-game",
+            "gameKey": "steam:4484810",
+            "url": "https://steamcommunity.com/ogg/4484810/announcements/detail/693154271938479830",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:4314170",
+      "appId": 4314170,
+      "title": "Jibbers",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/4314170/?cc=jp&l=japanese",
+      "regularPrice": 3500,
+      "salePrice": 2800,
+      "discountPercent": 20,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-13T15:09:55.997Z",
+      "endsAt": "2026-12-20T18:00:26.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A4314170%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/4314170/?cc=jp&l=japanese",
+        "appId": 4314170,
+        "packageId": 1508483,
+        "discountEndDate": 1797789626,
+        "checkedAt": "2026-12-13T15:09:55.997Z",
+        "regularPrice": 3500,
+        "salePrice": 2800,
+        "discountPercent": 20,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-13T21:09:55.997Z",
+      "priceValidUntil": "2026-12-14T15:09:55.997Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=4314170&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4314170/0c479b7ecf6f401396fb98d9c76dae34a962ec7c/header.jpg?t=1796576440",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261213-484735"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261213-484735",
+          "title": "人気デッキ構築ホラー『Inscryption』は75％オフで512円。新作発表『バイオショック』はリマスター3作おまとめで87％オフの747円とお安い。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-13T07:35:17.000Z",
+          "topicId": "auto-games-人気デッキ構築ホラー-inscryption-は75-オフで512円-新作発表-バイオショック-はリマスター3作おまとめで87-オフの747円とお安い-今週の高-automaton-media.com/articles/newsjp/20261213-484735",
+          "gameTitle": "Jibbers"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 4314170
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-13T15:09:55.997Z",
+          "freshUntil": "2026-12-13T21:09:55.997Z",
+          "date": "2026-12-06",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=4314170&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:3749760",
+      "appId": 3749760,
+      "title": "いらっしゃい！私の寿司キッチンカー",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/3749760/?cc=jp&l=japanese",
+      "regularPrice": 1700,
+      "salePrice": 1275,
+      "discountPercent": 25,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-13T15:09:55.997Z",
+      "endsAt": null,
+      "deadlineSource": null,
+      "freshUntil": "2026-12-13T21:09:55.997Z",
+      "priceValidUntil": "2026-12-14T15:09:55.997Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=3749760&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3749760/007fec8a81817f39c7fef3cef4a135ab71ebf355/header_japanese.jpg?t=1796748222",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261213-484735"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261213-484735",
+          "title": "人気デッキ構築ホラー『Inscryption』は75％オフで512円。新作発表『バイオショック』はリマスター3作おまとめで87％オフの747円とお安い。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-13T07:35:17.000Z",
+          "topicId": "auto-games-人気デッキ構築ホラー-inscryption-は75-オフで512円-新作発表-バイオショック-はリマスター3作おまとめで87-オフの747円とお安い-今週の高-automaton-media.com/articles/newsjp/20261213-484735",
+          "gameTitle": "いらっしゃい！私の寿司キッチンカー"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 3749760
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-13T15:09:55.997Z",
+          "freshUntil": "2026-12-13T21:09:55.997Z",
+          "date": "2026-12-07",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=3749760&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:5117550",
+      "appId": 5117550,
+      "title": "Fart Together",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/5117550/?cc=jp&l=japanese",
+      "regularPrice": 705,
+      "salePrice": 599,
+      "discountPercent": 15,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-13T15:09:55.997Z",
+      "endsAt": "2026-12-21T18:00:16.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A5117550%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/5117550/?cc=jp&l=japanese",
+        "appId": 5117550,
+        "packageId": 1772588,
+        "discountEndDate": 1797876016,
+        "checkedAt": "2026-12-13T15:09:55.997Z",
+        "regularPrice": 705,
+        "salePrice": 599,
+        "discountPercent": 15,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-13T21:09:55.997Z",
+      "priceValidUntil": "2026-12-14T15:09:55.997Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=5117550&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117550/c66187f3c4e60f8b6337bac7a0e35fe4a53c57a0/header.jpg?t=1797000163",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261213-484735"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261213-484735",
+          "title": "人気デッキ構築ホラー『Inscryption』は75％オフで512円。新作発表『バイオショック』はリマスター3作おまとめで87％オフの747円とお安い。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-13T07:35:17.000Z",
+          "topicId": "auto-games-人気デッキ構築ホラー-inscryption-は75-オフで512円-新作発表-バイオショック-はリマスター3作おまとめで87-オフの747円とお安い-今週の高-automaton-media.com/articles/newsjp/20261213-484735",
+          "gameTitle": "Fart Together"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 5117550
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-13T15:09:55.997Z",
+          "freshUntil": "2026-12-13T21:09:55.997Z",
+          "date": "2026-12-07",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=5117550&cc=jp&l=japanese",
+            "verified": true
+          }
+        },
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 5117550
+          },
+          "kind": "update",
+          "checkedAt": "2026-12-13T15:09:55.997Z",
+          "freshUntil": "2026-12-13T21:09:55.997Z",
+          "eventId": "steam-announcement-655999718150636538",
+          "date": "2026-12-12T15:10:11.000Z",
+          "title": "Building Fart Together With You: Fixes and What's Next!",
+          "eventType": "release-notes",
+          "source": {
+            "kind": "official-game",
+            "gameKey": "steam:5117550",
+            "url": "https://steamcommunity.com/ogg/5117550/announcements/detail/655999718150636538",
+            "verified": true
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "article",
+      "url": "https://automaton-media.com/articles/newsjp/20261213-484735",
+      "checkedAt": "2026-12-13T15:09:55.997Z",
+      "status": "ok",
+      "candidates": [
+        {
+          "appId": 1092790,
+          "articleGameTitle": "Inscryption"
+        },
+        {
+          "appId": 996580,
+          "articleGameTitle": "Spyro Reignited Trilogy"
+        },
+        {
+          "appId": 1321440,
+          "articleGameTitle": "Cassette Beasts カセット ビースト"
+        },
+        {
+          "appId": 1382070,
+          "articleGameTitle": "Viewfinder"
+        },
+        {
+          "appId": 914010,
+          "articleGameTitle": "Train Station Renovation"
+        },
+        {
+          "appId": 911220,
+          "articleGameTitle": "Dusk Diver 酉閃町"
+        },
+        {
+          "appId": 1282100,
+          "articleGameTitle": "REMNANT II"
+        },
+        {
+          "appId": 361420,
+          "articleGameTitle": "ASTRONEER"
+        },
+        {
+          "appId": 1046480,
+          "articleGameTitle": "アイドルマスター スターリットシーズン"
+        },
+        {
+          "appId": 534380,
+          "articleGameTitle": "Dying Light 2 Stay Human: Reloaded Edition"
+        },
+        {
+          "appId": 859570,
+          "articleGameTitle": "Secret Neighbor: Hello Neighbor Multiplayer"
+        },
+        {
+          "appId": 4484810,
+          "articleGameTitle": "Winter Whiskers"
+        },
+        {
+          "appId": 4314170,
+          "articleGameTitle": "Jibbers"
+        },
+        {
+          "appId": 3749760,
+          "articleGameTitle": "いらっしゃい！私の寿司キッチンカー"
+        },
+        {
+          "appId": 5117550,
+          "articleGameTitle": "Fart Together"
+        }
+      ]
+    },
+    {
+      "kind": "steam",
+      "appId": 1092790,
+      "url": "https://store.steampowered.com/api/appdetails?appids=1092790&cc=jp&l=japanese",
+      "checkedAt": "2026-12-13T15:09:55.997Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261213-484735"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 996580,
+      "url": "https://store.steampowered.com/api/appdetails?appids=996580&cc=jp&l=japanese",
+      "checkedAt": "2026-12-13T15:09:55.997Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261213-484735"
+      ],
+      "deadlineStatus": "unknown",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 1321440,
+      "url": "https://store.steampowered.com/api/appdetails?appids=1321440&cc=jp&l=japanese",
+      "checkedAt": "2026-12-13T15:09:55.997Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261213-484735"
+      ],
+      "deadlineStatus": "unknown",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 1382070,
+      "url": "https://store.steampowered.com/api/appdetails?appids=1382070&cc=jp&l=japanese",
+      "checkedAt": "2026-12-13T15:09:55.997Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261213-484735"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "verified"
+    },
+    {
+      "kind": "steam",
+      "appId": 914010,
+      "url": "https://store.steampowered.com/api/appdetails?appids=914010&cc=jp&l=japanese",
+      "checkedAt": "2026-12-13T15:09:55.997Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261213-484735"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 911220,
+      "url": "https://store.steampowered.com/api/appdetails?appids=911220&cc=jp&l=japanese",
+      "checkedAt": "2026-12-13T15:09:55.997Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261213-484735"
+      ],
+      "deadlineStatus": "unknown",
+      "followUpdateStatus": "verified"
+    },
+    {
+      "kind": "steam",
+      "appId": 1282100,
+      "url": "https://store.steampowered.com/api/appdetails?appids=1282100&cc=jp&l=japanese",
+      "checkedAt": "2026-12-13T15:09:55.997Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261213-484735"
+      ],
+      "deadlineStatus": "unknown",
+      "followUpdateStatus": "verified"
+    },
+    {
+      "kind": "steam",
+      "appId": 361420,
+      "url": "https://store.steampowered.com/api/appdetails?appids=361420&cc=jp&l=japanese",
+      "checkedAt": "2026-12-13T15:09:55.997Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261213-484735"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "verified"
+    },
+    {
+      "kind": "steam",
+      "appId": 1046480,
+      "url": "https://store.steampowered.com/api/appdetails?appids=1046480&cc=jp&l=japanese",
+      "checkedAt": "2026-12-13T15:09:55.997Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261213-484735"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 534380,
+      "url": "https://store.steampowered.com/api/appdetails?appids=534380&cc=jp&l=japanese",
+      "checkedAt": "2026-12-13T15:09:55.997Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261213-484735"
+      ],
+      "deadlineStatus": "unknown",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 859570,
+      "url": "https://store.steampowered.com/api/appdetails?appids=859570&cc=jp&l=japanese",
+      "checkedAt": "2026-12-13T15:09:55.997Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261213-484735"
+      ],
+      "deadlineStatus": "unknown",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 4484810,
+      "url": "https://store.steampowered.com/api/appdetails?appids=4484810&cc=jp&l=japanese",
+      "checkedAt": "2026-12-13T15:09:55.997Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261213-484735"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "verified"
+    },
+    {
+      "kind": "steam",
+      "appId": 4314170,
+      "url": "https://store.steampowered.com/api/appdetails?appids=4314170&cc=jp&l=japanese",
+      "checkedAt": "2026-12-13T15:09:55.997Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261213-484735"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 3749760,
+      "url": "https://store.steampowered.com/api/appdetails?appids=3749760&cc=jp&l=japanese",
+      "checkedAt": "2026-12-13T15:09:55.997Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261213-484735"
+      ],
+      "deadlineStatus": "unknown",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 5117550,
+      "url": "https://store.steampowered.com/api/appdetails?appids=5117550&cc=jp&l=japanese",
+      "checkedAt": "2026-12-13T15:09:55.997Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261213-484735"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "verified"
+    }
+  ]
 }

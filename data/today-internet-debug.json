@@ -1,39 +1,42 @@
 {
-  "generatedAt": "2026-12-13T01:32:22.733Z",
+  "generatedAt": "2026-12-13T15:04:44.865Z",
   "fallbackUsed": false,
-  "selectedClusterId": "today-cluster-951",
-  "selectedTitle": "SNSで話題の“インスタント飲料”を飲んでみたら……→「飲みすぎちゃうのでもう買いません！（多分無理）」　「これは……カフェで出される味に極めて近いのではないか！？」「リピ6度目」【レビュー】",
+  "selectedClusterId": "today-cluster-33",
+  "selectedTitle": "同人誌即売会「コミティア」会場で刃物による自傷行為が発生　該当人物以外にケガ人なし",
   "candidates": [
     {
-      "clusterId": "today-cluster-951",
-      "title": "SNSで話題の“インスタント飲料”を飲んでみたら……→「飲みすぎちゃうのでもう買いません！（多分無理）」　「これは……カフェで出される味に極めて近いのではないか！？」「リピ6度目」【レビュー】",
-      "category": "sns",
+      "clusterId": "today-cluster-33",
+      "title": "同人誌即売会「コミティア」会場で刃物による自傷行為が発生　該当人物以外にケガ人なし",
+      "category": "crime",
       "categories": [
+        "crime",
+        "entertainment",
+        "manga",
         "sns",
         "net-culture",
-        "entertainment",
         "general"
       ],
-      "buzzScore": 67.8,
-      "confidence": 0.38,
+      "buzzScore": 59.8,
+      "confidence": 0.36,
       "articleCount": 2,
-      "sourceCount": 2,
-      "uniqueDomainCount": 2,
+      "sourceCount": 1,
+      "uniqueDomainCount": 1,
       "whyRanked": [
-        "既存トレンド指標でも反応が強い"
+        "既存トレンド指標でも反応が強い",
+        "海外SNSでも関連投稿が増加"
       ],
       "scoreBreakdown": {
         "coverage": 3.6,
-        "sourceDiversity": 4.7,
-        "trend": 21.1,
+        "sourceDiversity": 2.3,
+        "trend": 17.4,
         "internetNativeBoost": 8,
-        "search": 4.6,
-        "social": 5.8,
+        "search": 5.5,
+        "social": 8.4,
         "velocity": 0,
-        "freshness": 3.5,
-        "authority": 2.5,
-        "categoryBias": 14,
-        "penalty": 0
+        "freshness": 7,
+        "authority": 1.5,
+        "categoryBias": 9,
+        "penalty": -3
       },
       "externalSignalStats": {
         "searchScore": 0,
@@ -42,13 +45,13 @@
         "socialAvailable": false
       },
       "internalSignalStats": {
-        "browseMatchCount": 0,
+        "browseMatchCount": 1,
         "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 3,
-        "crossCategoryScore": 80,
-        "archiveHeatScore": 96,
-        "internalSearchScore": 35.6,
-        "internalSocialScore": 45.4
+        "repeatedAppearanceScore": 24,
+        "crossCategoryScore": 100,
+        "archiveHeatScore": 79,
+        "internalSearchScore": 43.3,
+        "internalSocialScore": 65.8
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",
@@ -57,8 +60,8 @@
       ]
     },
     {
-      "clusterId": "today-cluster-306",
-      "title": "ソウルでも「うんこ！」と叫ぶ？　うんこミュージアム、海外初の常設店を前に日韓チームが大まじめに話し合ったこと",
+      "clusterId": "today-cluster-205",
+      "title": "久々に帰省した息子→母が“本気”で晩ご飯を作ったら……「母5人くらいいる？」　圧巻の食卓に「こんな幸せな動画ないよ」",
       "category": "entertainment",
       "categories": [
         "entertainment",
@@ -66,24 +69,23 @@
         "net-culture",
         "general"
       ],
-      "buzzScore": 64.5,
-      "confidence": 0.35,
+      "buzzScore": 59.3,
+      "confidence": 0.31,
       "articleCount": 1,
       "sourceCount": 1,
       "uniqueDomainCount": 1,
       "whyRanked": [
-        "直近数時間で関連記事が増加",
         "既存トレンド指標でも反応が強い"
       ],
       "scoreBreakdown": {
         "coverage": 1.8,
         "sourceDiversity": 2.3,
-        "trend": 18.5,
+        "trend": 17.6,
         "internetNativeBoost": 8,
-        "search": 4.3,
+        "search": 4.1,
         "social": 6,
-        "velocity": 2.7,
-        "freshness": 8.5,
+        "velocity": 0,
+        "freshness": 7,
         "authority": 1.5,
         "categoryBias": 14,
         "penalty": -3
@@ -99,8 +101,8 @@
         "archiveMatchCount": 1,
         "repeatedAppearanceScore": 6,
         "crossCategoryScore": 80,
-        "archiveHeatScore": 84,
-        "internalSearchScore": 33.3,
+        "archiveHeatScore": 80,
+        "internalSearchScore": 31.9,
         "internalSocialScore": 46.7
       },
       "externalSignalErrors": [
@@ -110,32 +112,32 @@
       ]
     },
     {
-      "clusterId": "today-cluster-9",
-      "title": "2026年の流行語大賞、候補30語を一つも知らない人が22％　現代で“国民的な流行”は成立するのか？",
-      "category": "net-culture",
+      "clusterId": "today-cluster-473",
+      "title": "ソウルでも「うんこ！」と叫ぶ？　うんこミュージアム、海外初の常設店を前に日韓チームが大まじめに話し合ったこと",
+      "category": "entertainment",
       "categories": [
-        "net-culture",
         "entertainment",
         "sns",
+        "net-culture",
         "general"
       ],
-      "buzzScore": 63.9,
-      "confidence": 0.36,
-      "articleCount": 2,
+      "buzzScore": 56.4,
+      "confidence": 0.3,
+      "articleCount": 1,
       "sourceCount": 1,
       "uniqueDomainCount": 1,
       "whyRanked": [
         "既存トレンド指標でも反応が強い"
       ],
       "scoreBreakdown": {
-        "coverage": 3.6,
+        "coverage": 1.8,
         "sourceDiversity": 2.3,
-        "trend": 17.8,
+        "trend": 18.5,
         "internetNativeBoost": 8,
-        "search": 5.6,
-        "social": 7,
+        "search": 4,
+        "social": 5.8,
         "velocity": 0,
-        "freshness": 7,
+        "freshness": 3.5,
         "authority": 1.5,
         "categoryBias": 14,
         "penalty": -3
@@ -147,13 +149,13 @@
         "socialAvailable": false
       },
       "internalSignalStats": {
-        "browseMatchCount": 1,
+        "browseMatchCount": 0,
         "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 24,
+        "repeatedAppearanceScore": 3,
         "crossCategoryScore": 80,
-        "archiveHeatScore": 81,
-        "internalSearchScore": 44,
-        "internalSocialScore": 54.8
+        "archiveHeatScore": 84,
+        "internalSearchScore": 31.4,
+        "internalSocialScore": 45.4
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",
@@ -162,37 +164,88 @@
       ]
     },
     {
-      "clusterId": "today-cluster-27",
-      "title": "『ふつうの軽音部』のテレビアニメ化が決定、2027年7月より放送開始。制作はA-1 PicturesとPsyde Kick Studioが担当",
-      "category": "anime",
+      "clusterId": "today-cluster-3",
+      "title": "“自分だけのMMORPG”を運営するゲーム『MMOS: MMO Simulator』がSteamで“非常に好評”スタート。「カスタマイズの幅が驚くほど広い」「時間が溶けすぎる」など高評価",
+      "category": "games",
       "categories": [
-        "anime",
         "games",
-        "entertainment",
         "net-culture",
-        "manga",
-        "sns",
         "general"
       ],
-      "buzzScore": 63.1,
-      "confidence": 0.42,
-      "articleCount": 4,
-      "sourceCount": 2,
-      "uniqueDomainCount": 2,
+      "buzzScore": 52.5,
+      "confidence": 0.41,
+      "articleCount": 2,
+      "sourceCount": 1,
+      "uniqueDomainCount": 1,
       "whyRanked": [
-        "既存トレンド指標でも反応が強い",
+        "直近数時間で関連記事が増加",
+        "既存トレンド指標でも反応が強い"
+      ],
+      "scoreBreakdown": {
+        "coverage": 3.6,
+        "sourceDiversity": 2.3,
+        "trend": 16.3,
+        "internetNativeBoost": 0,
+        "search": 5.3,
+        "social": 5.6,
+        "velocity": 5.3,
+        "freshness": 8.5,
+        "authority": 1.5,
+        "categoryBias": 14,
+        "penalty": -10
+      },
+      "externalSignalStats": {
+        "searchScore": 0,
+        "socialScore": 0,
+        "searchAvailable": false,
+        "socialAvailable": false
+      },
+      "internalSignalStats": {
+        "browseMatchCount": 1,
+        "archiveMatchCount": 1,
+        "repeatedAppearanceScore": 24,
+        "crossCategoryScore": 60,
+        "archiveHeatScore": 74,
+        "internalSearchScore": 41.5,
+        "internalSocialScore": 43.8
+      },
+      "externalSignalErrors": [
+        "search:http 429 Too Many Requests",
+        "reddit:http 403 Blocked",
+        "bluesky:http 403 Forbidden"
+      ]
+    },
+    {
+      "clusterId": "today-cluster-106",
+      "title": "薬屋のひとりごと：初の劇場版で描く日向夏の世界　「愛情とドライさの表裏一体」　脚本・柿原優子インタビュー",
+      "category": "anime-features",
+      "categories": [
+        "anime-features",
+        "entertainment",
+        "manga",
+        "books",
+        "general",
+        "sns",
+        "net-culture"
+      ],
+      "buzzScore": 51.6,
+      "confidence": 0.32,
+      "articleCount": 2,
+      "sourceCount": 2,
+      "uniqueDomainCount": 1,
+      "whyRanked": [
         "海外SNSでも関連投稿が増加"
       ],
       "scoreBreakdown": {
-        "coverage": 7.2,
-        "sourceDiversity": 4.7,
-        "trend": 15.6,
+        "coverage": 3.6,
+        "sourceDiversity": 3.8,
+        "trend": 13,
         "internetNativeBoost": 0,
-        "search": 5.2,
-        "social": 8.4,
+        "search": 4.4,
+        "social": 8.3,
         "velocity": 0,
-        "freshness": 5.5,
-        "authority": 2.5,
+        "freshness": 3.5,
+        "authority": 1,
         "categoryBias": 14,
         "penalty": 0
       },
@@ -205,66 +258,11 @@
       "internalSignalStats": {
         "browseMatchCount": 1,
         "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 24,
+        "repeatedAppearanceScore": 21,
         "crossCategoryScore": 100,
-        "archiveHeatScore": 71,
-        "internalSearchScore": 40.5,
-        "internalSocialScore": 65.8
-      },
-      "externalSignalErrors": [
-        "search:http 429 Too Many Requests",
-        "reddit:http 403 Blocked",
-        "bluesky:http 403 Forbidden"
-      ]
-    },
-    {
-      "clusterId": "today-cluster-64",
-      "title": "「防衛費のGDP比5％、35年までに」　米国防総省が要求",
-      "category": "world",
-      "categories": [
-        "world",
-        "business",
-        "sns",
-        "net-culture",
-        "politics",
-        "general"
-      ],
-      "buzzScore": 61.3,
-      "confidence": 0.41,
-      "articleCount": 3,
-      "sourceCount": 2,
-      "uniqueDomainCount": 2,
-      "whyRanked": [
-        "既存トレンド指標でも反応が強い",
-        "海外SNSでも関連投稿が増加"
-      ],
-      "scoreBreakdown": {
-        "coverage": 5.4,
-        "sourceDiversity": 4.7,
-        "trend": 18.9,
-        "internetNativeBoost": 8,
-        "search": 5.8,
-        "social": 8.4,
-        "velocity": 0,
-        "freshness": 3.5,
-        "authority": 2.5,
-        "categoryBias": 4,
-        "penalty": 0
-      },
-      "externalSignalStats": {
-        "searchScore": 0,
-        "socialScore": 0,
-        "searchAvailable": false,
-        "socialAvailable": false
-      },
-      "internalSignalStats": {
-        "browseMatchCount": 1,
-        "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 24,
-        "crossCategoryScore": 100,
-        "archiveHeatScore": 86,
-        "internalSearchScore": 45.7,
-        "internalSocialScore": 65.8
+        "archiveHeatScore": 59,
+        "internalSearchScore": 34.3,
+        "internalSocialScore": 64.5
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",

@@ -1,29 +1,26 @@
 {
-  "generatedAt": "2026-12-13T15:04:44.865Z",
+  "generatedAt": "2026-12-14T05:37:42.689Z",
   "fallbackUsed": false,
-  "selectedClusterId": "today-cluster-33",
-  "selectedTitle": "同人誌即売会「コミティア」会場で刃物による自傷行為が発生　該当人物以外にケガ人なし",
+  "selectedClusterId": "today-cluster-28",
+  "selectedTitle": "堀井雄二氏原作の推理アドベンチャーゲーム『続ポートピア連続殺人事件:忘却の埋葬』新ムービーが公開！往年の作品をフルリメイクし新ストーリーを追加した完全新作",
   "candidates": [
     {
-      "clusterId": "today-cluster-33",
-      "title": "同人誌即売会「コミティア」会場で刃物による自傷行為が発生　該当人物以外にケガ人なし",
-      "category": "crime",
+      "clusterId": "today-cluster-28",
+      "title": "堀井雄二氏原作の推理アドベンチャーゲーム『続ポートピア連続殺人事件:忘却の埋葬』新ムービーが公開！往年の作品をフルリメイクし新ストーリーを追加した完全新作",
+      "category": "games",
       "categories": [
-        "crime",
-        "entertainment",
-        "manga",
-        "sns",
+        "games",
         "net-culture",
         "general"
       ],
-      "buzzScore": 59.8,
-      "confidence": 0.36,
+      "buzzScore": 68.8,
+      "confidence": 0.42,
       "articleCount": 2,
       "sourceCount": 1,
       "uniqueDomainCount": 1,
       "whyRanked": [
-        "既存トレンド指標でも反応が強い",
-        "海外SNSでも関連投稿が増加"
+        "直近数時間で関連記事が増加",
+        "既存トレンド指標でも反応が強い"
       ],
       "scoreBreakdown": {
         "coverage": 3.6,
@@ -31,11 +28,11 @@
         "trend": 17.4,
         "internetNativeBoost": 8,
         "search": 5.5,
-        "social": 8.4,
-        "velocity": 0,
-        "freshness": 7,
+        "social": 5.6,
+        "velocity": 5.3,
+        "freshness": 8.5,
         "authority": 1.5,
-        "categoryBias": 9,
+        "categoryBias": 14,
         "penalty": -3
       },
       "externalSignalStats": {
@@ -48,10 +45,10 @@
         "browseMatchCount": 1,
         "archiveMatchCount": 1,
         "repeatedAppearanceScore": 24,
-        "crossCategoryScore": 100,
+        "crossCategoryScore": 60,
         "archiveHeatScore": 79,
         "internalSearchScore": 43.3,
-        "internalSocialScore": 65.8
+        "internalSocialScore": 43.8
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",
@@ -60,16 +57,121 @@
       ]
     },
     {
-      "clusterId": "today-cluster-205",
-      "title": "久々に帰省した息子→母が“本気”で晩ご飯を作ったら……「母5人くらいいる？」　圧巻の食卓に「こんな幸せな動画ないよ」",
-      "category": "entertainment",
+      "clusterId": "today-cluster-157",
+      "title": "麻雀中に乱闘開始！牌を投げ場外でも戦う、作者自ら「治安極悪麻雀ゲーム」と評した『深夜雀荘』開発映像がバズる。Steamでリリースされるかも",
+      "category": "games",
       "categories": [
-        "entertainment",
-        "sns",
+        "games",
         "net-culture",
         "general"
       ],
-      "buzzScore": 59.3,
+      "buzzScore": 66.1,
+      "confidence": 0.38,
+      "articleCount": 1,
+      "sourceCount": 1,
+      "uniqueDomainCount": 1,
+      "whyRanked": [
+        "直近数時間で関連記事が増加",
+        "既存トレンド指標でも反応が強い"
+      ],
+      "scoreBreakdown": {
+        "coverage": 1.8,
+        "sourceDiversity": 2.3,
+        "trend": 18.5,
+        "internetNativeBoost": 8,
+        "search": 4.3,
+        "social": 4.6,
+        "velocity": 4.2,
+        "freshness": 10,
+        "authority": 1.5,
+        "categoryBias": 14,
+        "penalty": -3
+      },
+      "externalSignalStats": {
+        "searchScore": 0,
+        "socialScore": 0,
+        "searchAvailable": false,
+        "socialAvailable": false
+      },
+      "internalSignalStats": {
+        "browseMatchCount": 0,
+        "archiveMatchCount": 1,
+        "repeatedAppearanceScore": 6,
+        "crossCategoryScore": 60,
+        "archiveHeatScore": 84,
+        "internalSearchScore": 33.3,
+        "internalSocialScore": 35.7
+      },
+      "externalSignalErrors": [
+        "search:http 429 Too Many Requests",
+        "reddit:http 403 Blocked",
+        "bluesky:http 403 Forbidden"
+      ]
+    },
+    {
+      "clusterId": "today-cluster-24",
+      "title": "鬼滅の刃 × マクドナルド クルーセット 12月17日より抽選受付!",
+      "category": "tech",
+      "categories": [
+        "tech",
+        "entertainment",
+        "manga",
+        "general"
+      ],
+      "buzzScore": 63.3,
+      "confidence": 0.43,
+      "articleCount": 2,
+      "sourceCount": 1,
+      "uniqueDomainCount": 1,
+      "whyRanked": [
+        "直近数時間で関連記事が増加",
+        "既存トレンド指標でも反応が強い"
+      ],
+      "scoreBreakdown": {
+        "coverage": 3.6,
+        "sourceDiversity": 2.3,
+        "trend": 18.3,
+        "internetNativeBoost": 8,
+        "search": 5.7,
+        "social": 7,
+        "velocity": 5.3,
+        "freshness": 8.5,
+        "authority": 1.5,
+        "categoryBias": 6,
+        "penalty": -3
+      },
+      "externalSignalStats": {
+        "searchScore": 0,
+        "socialScore": 0,
+        "searchAvailable": false,
+        "socialAvailable": false
+      },
+      "internalSignalStats": {
+        "browseMatchCount": 1,
+        "archiveMatchCount": 1,
+        "repeatedAppearanceScore": 24,
+        "crossCategoryScore": 80,
+        "archiveHeatScore": 83,
+        "internalSearchScore": 44.7,
+        "internalSocialScore": 54.8
+      },
+      "externalSignalErrors": [
+        "search:http 429 Too Many Requests",
+        "reddit:http 403 Blocked",
+        "bluesky:http 403 Forbidden"
+      ]
+    },
+    {
+      "clusterId": "today-cluster-718",
+      "title": "海辺で拾った不思議な石→割ったら……　中身に騒然「これだけ大きいと億万長者」　あらためて聞いた",
+      "category": "sns",
+      "categories": [
+        "sns",
+        "entertainment",
+        "net-culture",
+        "general"
+      ],
+      "buzzScore": 59.8,
       "confidence": 0.31,
       "articleCount": 1,
       "sourceCount": 1,
@@ -80,9 +182,9 @@
       "scoreBreakdown": {
         "coverage": 1.8,
         "sourceDiversity": 2.3,
-        "trend": 17.6,
+        "trend": 18,
         "internetNativeBoost": 8,
-        "search": 4.1,
+        "search": 4.2,
         "social": 6,
         "velocity": 0,
         "freshness": 7,
@@ -101,8 +203,8 @@
         "archiveMatchCount": 1,
         "repeatedAppearanceScore": 6,
         "crossCategoryScore": 80,
-        "archiveHeatScore": 80,
-        "internalSearchScore": 31.9,
+        "archiveHeatScore": 82,
+        "internalSearchScore": 32.6,
         "internalSocialScore": 46.7
       },
       "externalSignalErrors": [
@@ -112,17 +214,17 @@
       ]
     },
     {
-      "clusterId": "today-cluster-473",
-      "title": "ソウルでも「うんこ！」と叫ぶ？　うんこミュージアム、海外初の常設店を前に日韓チームが大まじめに話し合ったこと",
-      "category": "entertainment",
+      "clusterId": "today-cluster-735",
+      "title": "高校生娘「やらかしました」→8800円の買ったばかりの制服が……　ママ絶句の”衝撃の姿”に「頭掻きむしりました」「ひぇぇ」投稿者に話を聞いた",
+      "category": "sns",
       "categories": [
-        "entertainment",
         "sns",
         "net-culture",
+        "entertainment",
         "general"
       ],
-      "buzzScore": 56.4,
-      "confidence": 0.3,
+      "buzzScore": 59.8,
+      "confidence": 0.31,
       "articleCount": 1,
       "sourceCount": 1,
       "uniqueDomainCount": 1,
@@ -132,12 +234,12 @@
       "scoreBreakdown": {
         "coverage": 1.8,
         "sourceDiversity": 2.3,
-        "trend": 18.5,
+        "trend": 18,
         "internetNativeBoost": 8,
-        "search": 4,
-        "social": 5.8,
+        "search": 4.2,
+        "social": 6,
         "velocity": 0,
-        "freshness": 3.5,
+        "freshness": 7,
         "authority": 1.5,
         "categoryBias": 14,
         "penalty": -3
@@ -151,118 +253,11 @@
       "internalSignalStats": {
         "browseMatchCount": 0,
         "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 3,
+        "repeatedAppearanceScore": 6,
         "crossCategoryScore": 80,
-        "archiveHeatScore": 84,
-        "internalSearchScore": 31.4,
-        "internalSocialScore": 45.4
-      },
-      "externalSignalErrors": [
-        "search:http 429 Too Many Requests",
-        "reddit:http 403 Blocked",
-        "bluesky:http 403 Forbidden"
-      ]
-    },
-    {
-      "clusterId": "today-cluster-3",
-      "title": "“自分だけのMMORPG”を運営するゲーム『MMOS: MMO Simulator』がSteamで“非常に好評”スタート。「カスタマイズの幅が驚くほど広い」「時間が溶けすぎる」など高評価",
-      "category": "games",
-      "categories": [
-        "games",
-        "net-culture",
-        "general"
-      ],
-      "buzzScore": 52.5,
-      "confidence": 0.41,
-      "articleCount": 2,
-      "sourceCount": 1,
-      "uniqueDomainCount": 1,
-      "whyRanked": [
-        "直近数時間で関連記事が増加",
-        "既存トレンド指標でも反応が強い"
-      ],
-      "scoreBreakdown": {
-        "coverage": 3.6,
-        "sourceDiversity": 2.3,
-        "trend": 16.3,
-        "internetNativeBoost": 0,
-        "search": 5.3,
-        "social": 5.6,
-        "velocity": 5.3,
-        "freshness": 8.5,
-        "authority": 1.5,
-        "categoryBias": 14,
-        "penalty": -10
-      },
-      "externalSignalStats": {
-        "searchScore": 0,
-        "socialScore": 0,
-        "searchAvailable": false,
-        "socialAvailable": false
-      },
-      "internalSignalStats": {
-        "browseMatchCount": 1,
-        "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 24,
-        "crossCategoryScore": 60,
-        "archiveHeatScore": 74,
-        "internalSearchScore": 41.5,
-        "internalSocialScore": 43.8
-      },
-      "externalSignalErrors": [
-        "search:http 429 Too Many Requests",
-        "reddit:http 403 Blocked",
-        "bluesky:http 403 Forbidden"
-      ]
-    },
-    {
-      "clusterId": "today-cluster-106",
-      "title": "薬屋のひとりごと：初の劇場版で描く日向夏の世界　「愛情とドライさの表裏一体」　脚本・柿原優子インタビュー",
-      "category": "anime-features",
-      "categories": [
-        "anime-features",
-        "entertainment",
-        "manga",
-        "books",
-        "general",
-        "sns",
-        "net-culture"
-      ],
-      "buzzScore": 51.6,
-      "confidence": 0.32,
-      "articleCount": 2,
-      "sourceCount": 2,
-      "uniqueDomainCount": 1,
-      "whyRanked": [
-        "海外SNSでも関連投稿が増加"
-      ],
-      "scoreBreakdown": {
-        "coverage": 3.6,
-        "sourceDiversity": 3.8,
-        "trend": 13,
-        "internetNativeBoost": 0,
-        "search": 4.4,
-        "social": 8.3,
-        "velocity": 0,
-        "freshness": 3.5,
-        "authority": 1,
-        "categoryBias": 14,
-        "penalty": 0
-      },
-      "externalSignalStats": {
-        "searchScore": 0,
-        "socialScore": 0,
-        "searchAvailable": false,
-        "socialAvailable": false
-      },
-      "internalSignalStats": {
-        "browseMatchCount": 1,
-        "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 21,
-        "crossCategoryScore": 100,
-        "archiveHeatScore": 59,
-        "internalSearchScore": 34.3,
-        "internalSocialScore": 64.5
+        "archiveHeatScore": 82,
+        "internalSearchScore": 32.6,
+        "internalSocialScore": 46.7
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",

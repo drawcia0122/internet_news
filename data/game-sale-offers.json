@@ -1,10 +1,74 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T05:47:38.558Z",
+  "generatedAt": "2026-12-14T23:27:36.445Z",
   "country": "JP",
   "currency": "JPY",
   "status": "ok",
   "items": [
+    {
+      "id": "steam:859570",
+      "appId": 859570,
+      "title": "Secret Neighbor: Hello Neighbor Multiplayer",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/859570/?cc=jp&l=japanese",
+      "regularPrice": 2300,
+      "salePrice": 230,
+      "discountPercent": 90,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-14T23:27:36.445Z",
+      "endsAt": null,
+      "deadlineSource": null,
+      "freshUntil": "2026-12-15T05:27:36.445Z",
+      "priceValidUntil": "2026-12-15T23:27:36.445Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=859570&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/859570/header.jpg?t=1784143260",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261214-484896",
+        "https://automaton-media.com/articles/newsjp/20261213-484735"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261214-484896",
+          "title": "不正アクセスで復旧待ちだった人気マルチホラー『Secret Neighbor』、Steam版が配信再開。今なら90%オフで買える",
+          "publishedAt": "2026-12-14T07:18:59.000Z",
+          "topicId": "auto-games-不正アクセスで復旧待ちだった人気マルチホラー-secret-neighbor-steam版が配信再開-今なら90-オフで買える-automaton-media.com/articles/newsjp/20261214-484896",
+          "gameTitle": "Secret Neighbor: Hello Neighbor Multiplayer"
+        },
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261213-484735",
+          "title": "人気デッキ構築ホラー『Inscryption』は75％オフで512円。新作発表『バイオショック』はリマスター3作おまとめで87％オフの747円とお安い。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-13T07:35:17.000Z",
+          "topicId": "auto-games-人気デッキ構築ホラー-inscryption-は75-オフで512円-新作発表-バイオショック-はリマスター3作おまとめで87-オフの747円とお安い-今週の高-automaton-media.com/articles/newsjp/20261213-484735",
+          "gameTitle": "Secret Neighbor: Hello Neighbor Multiplayer"
+        }
+      ],
+      "featuredInArticle": true,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 859570
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-14T23:27:36.445Z",
+          "freshUntil": "2026-12-15T05:27:36.445Z",
+          "date": "2019-10-24",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=859570&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
     {
       "id": "steam:1372280",
       "appId": 1372280,
@@ -18,7 +82,7 @@
       "discountPercent": 90,
       "currency": "JPY",
       "country": "JP",
-      "checkedAt": "2026-12-14T05:47:38.558Z",
+      "checkedAt": "2026-12-14T23:27:36.445Z",
       "endsAt": "2026-12-17T18:00:00.000Z",
       "deadlineSource": {
         "kind": "steam-storebrowse",
@@ -27,7 +91,7 @@
         "appId": 1372280,
         "packageId": 481351,
         "discountEndDate": 1797530400,
-        "checkedAt": "2026-12-14T05:47:38.558Z",
+        "checkedAt": "2026-12-14T23:27:36.445Z",
         "regularPrice": 7480,
         "salePrice": 748,
         "discountPercent": 90,
@@ -35,8 +99,8 @@
         "country": "JP",
         "edition": "base-game"
       },
-      "freshUntil": "2026-12-14T11:47:38.558Z",
-      "priceValidUntil": "2026-12-15T05:47:38.558Z",
+      "freshUntil": "2026-12-15T05:27:36.445Z",
+      "priceValidUntil": "2026-12-15T23:27:36.445Z",
       "status": "verified",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=1372280&cc=jp&l=japanese",
@@ -63,8 +127,8 @@
             "appId": 1372280
           },
           "kind": "release",
-          "checkedAt": "2026-12-14T05:47:38.558Z",
-          "freshUntil": "2026-12-14T11:47:38.558Z",
+          "checkedAt": "2026-12-14T23:27:36.445Z",
+          "freshUntil": "2026-12-15T05:27:36.445Z",
           "date": "2021-09-29",
           "status": "released",
           "source": {
@@ -79,8 +143,8 @@
             "appId": 1372280
           },
           "kind": "update",
-          "checkedAt": "2026-12-14T05:47:38.558Z",
-          "freshUntil": "2026-12-14T11:47:38.558Z",
+          "checkedAt": "2026-12-14T23:27:36.445Z",
+          "freshUntil": "2026-12-15T05:27:36.445Z",
           "eventId": "steam-announcement-715666559007195149",
           "date": "2026-10-07T01:47:01.000Z",
           "title": "[Notice] Fix for Issue Preventing Download of \"MELTY BLOOD ARCHIVES\"",
@@ -107,7 +171,7 @@
       "discountPercent": 75,
       "currency": "JPY",
       "country": "JP",
-      "checkedAt": "2026-12-14T05:47:38.558Z",
+      "checkedAt": "2026-12-14T23:27:36.445Z",
       "endsAt": "2026-12-17T18:00:00.000Z",
       "deadlineSource": {
         "kind": "steam-storebrowse",
@@ -116,7 +180,7 @@
         "appId": 1092790,
         "packageId": 368113,
         "discountEndDate": 1797530400,
-        "checkedAt": "2026-12-14T05:47:38.558Z",
+        "checkedAt": "2026-12-14T23:27:36.445Z",
         "regularPrice": 2050,
         "salePrice": 512,
         "discountPercent": 75,
@@ -124,8 +188,8 @@
         "country": "JP",
         "edition": "base-game"
       },
-      "freshUntil": "2026-12-14T11:47:38.558Z",
-      "priceValidUntil": "2026-12-15T05:47:38.558Z",
+      "freshUntil": "2026-12-15T05:27:36.445Z",
+      "priceValidUntil": "2026-12-15T23:27:36.445Z",
       "status": "verified",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=1092790&cc=jp&l=japanese",
@@ -152,8 +216,8 @@
             "appId": 1092790
           },
           "kind": "release",
-          "checkedAt": "2026-12-14T05:47:38.558Z",
-          "freshUntil": "2026-12-14T11:47:38.558Z",
+          "checkedAt": "2026-12-14T23:27:36.445Z",
+          "freshUntil": "2026-12-15T05:27:36.445Z",
           "date": "2021-10-19",
           "status": "released",
           "source": {
@@ -177,11 +241,11 @@
       "discountPercent": 90,
       "currency": "JPY",
       "country": "JP",
-      "checkedAt": "2026-12-14T05:47:38.558Z",
+      "checkedAt": "2026-12-14T23:27:36.445Z",
       "endsAt": null,
       "deadlineSource": null,
-      "freshUntil": "2026-12-14T11:47:38.558Z",
-      "priceValidUntil": "2026-12-15T05:47:38.558Z",
+      "freshUntil": "2026-12-15T05:27:36.445Z",
+      "priceValidUntil": "2026-12-15T23:27:36.445Z",
       "status": "verified",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=996580&cc=jp&l=japanese",
@@ -208,8 +272,8 @@
             "appId": 996580
           },
           "kind": "release",
-          "checkedAt": "2026-12-14T05:47:38.558Z",
-          "freshUntil": "2026-12-14T11:47:38.558Z",
+          "checkedAt": "2026-12-14T23:27:36.445Z",
+          "freshUntil": "2026-12-15T05:27:36.445Z",
           "date": "2019-09-03",
           "status": "released",
           "source": {
@@ -233,11 +297,11 @@
       "discountPercent": 75,
       "currency": "JPY",
       "country": "JP",
-      "checkedAt": "2026-12-14T05:47:38.558Z",
+      "checkedAt": "2026-12-14T23:27:36.445Z",
       "endsAt": null,
       "deadlineSource": null,
-      "freshUntil": "2026-12-14T11:47:38.558Z",
-      "priceValidUntil": "2026-12-15T05:47:38.558Z",
+      "freshUntil": "2026-12-15T05:27:36.445Z",
+      "priceValidUntil": "2026-12-15T23:27:36.445Z",
       "status": "verified",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=1321440&cc=jp&l=japanese",
@@ -264,8 +328,8 @@
             "appId": 1321440
           },
           "kind": "release",
-          "checkedAt": "2026-12-14T05:47:38.558Z",
-          "freshUntil": "2026-12-14T11:47:38.558Z",
+          "checkedAt": "2026-12-14T23:27:36.445Z",
+          "freshUntil": "2026-12-15T05:27:36.445Z",
           "date": "2023-04-26",
           "status": "released",
           "source": {
@@ -289,7 +353,7 @@
       "discountPercent": 75,
       "currency": "JPY",
       "country": "JP",
-      "checkedAt": "2026-12-14T05:47:38.558Z",
+      "checkedAt": "2026-12-14T23:27:36.445Z",
       "endsAt": "2026-12-17T18:00:00.000Z",
       "deadlineSource": {
         "kind": "steam-storebrowse",
@@ -298,7 +362,7 @@
         "appId": 1382070,
         "packageId": 484840,
         "discountEndDate": 1797530400,
-        "checkedAt": "2026-12-14T05:47:38.558Z",
+        "checkedAt": "2026-12-14T23:27:36.445Z",
         "regularPrice": 2800,
         "salePrice": 700,
         "discountPercent": 75,
@@ -306,8 +370,8 @@
         "country": "JP",
         "edition": "base-game"
       },
-      "freshUntil": "2026-12-14T11:47:38.558Z",
-      "priceValidUntil": "2026-12-15T05:47:38.558Z",
+      "freshUntil": "2026-12-15T05:27:36.445Z",
+      "priceValidUntil": "2026-12-15T23:27:36.445Z",
       "status": "verified",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=1382070&cc=jp&l=japanese",
@@ -334,8 +398,8 @@
             "appId": 1382070
           },
           "kind": "release",
-          "checkedAt": "2026-12-14T05:47:38.558Z",
-          "freshUntil": "2026-12-14T11:47:38.558Z",
+          "checkedAt": "2026-12-14T23:27:36.445Z",
+          "freshUntil": "2026-12-15T05:27:36.445Z",
           "date": "2023-07-18",
           "status": "released",
           "source": {
@@ -350,8 +414,8 @@
             "appId": 1382070
           },
           "kind": "update",
-          "checkedAt": "2026-12-14T05:47:38.558Z",
-          "freshUntil": "2026-12-14T11:47:38.558Z",
+          "checkedAt": "2026-12-14T23:27:36.445Z",
+          "freshUntil": "2026-12-15T05:27:36.445Z",
           "eventId": "steam-announcement-500591142199361717",
           "date": "2025-11-26T15:47:02.000Z",
           "title": "Minor hotfix for v1.1.4",
@@ -378,7 +442,7 @@
       "discountPercent": 92,
       "currency": "JPY",
       "country": "JP",
-      "checkedAt": "2026-12-14T05:47:38.558Z",
+      "checkedAt": "2026-12-14T23:27:36.445Z",
       "endsAt": "2026-12-17T18:00:00.000Z",
       "deadlineSource": {
         "kind": "steam-storebrowse",
@@ -387,7 +451,7 @@
         "appId": 914010,
         "packageId": 293264,
         "discountEndDate": 1797530400,
-        "checkedAt": "2026-12-14T05:47:38.558Z",
+        "checkedAt": "2026-12-14T23:27:36.445Z",
         "regularPrice": 2100,
         "salePrice": 168,
         "discountPercent": 92,
@@ -395,8 +459,8 @@
         "country": "JP",
         "edition": "base-game"
       },
-      "freshUntil": "2026-12-14T11:47:38.558Z",
-      "priceValidUntil": "2026-12-15T05:47:38.558Z",
+      "freshUntil": "2026-12-15T05:27:36.445Z",
+      "priceValidUntil": "2026-12-15T23:27:36.445Z",
       "status": "verified",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=914010&cc=jp&l=japanese",
@@ -423,8 +487,8 @@
             "appId": 914010
           },
           "kind": "release",
-          "checkedAt": "2026-12-14T05:47:38.558Z",
-          "freshUntil": "2026-12-14T11:47:38.558Z",
+          "checkedAt": "2026-12-14T23:27:36.445Z",
+          "freshUntil": "2026-12-15T05:27:36.445Z",
           "date": "2020-10-01",
           "status": "released",
           "source": {
@@ -448,11 +512,11 @@
       "discountPercent": 70,
       "currency": "JPY",
       "country": "JP",
-      "checkedAt": "2026-12-14T05:47:38.558Z",
+      "checkedAt": "2026-12-14T23:27:36.445Z",
       "endsAt": null,
       "deadlineSource": null,
-      "freshUntil": "2026-12-14T11:47:38.558Z",
-      "priceValidUntil": "2026-12-15T05:47:38.558Z",
+      "freshUntil": "2026-12-15T05:27:36.445Z",
+      "priceValidUntil": "2026-12-15T23:27:36.445Z",
       "status": "verified",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=911220&cc=jp&l=japanese",
@@ -479,8 +543,8 @@
             "appId": 911220
           },
           "kind": "release",
-          "checkedAt": "2026-12-14T05:47:38.558Z",
-          "freshUntil": "2026-12-14T11:47:38.558Z",
+          "checkedAt": "2026-12-14T23:27:36.445Z",
+          "freshUntil": "2026-12-15T05:27:36.445Z",
           "date": "2019-10-23",
           "status": "released",
           "source": {
@@ -495,8 +559,8 @@
             "appId": 911220
           },
           "kind": "update",
-          "checkedAt": "2026-12-14T05:47:38.558Z",
-          "freshUntil": "2026-12-14T11:47:38.558Z",
+          "checkedAt": "2026-12-14T23:27:36.445Z",
+          "freshUntil": "2026-12-15T05:27:36.445Z",
           "eventId": "steam-announcement-4622341472301627575",
           "date": "2020-10-22T06:09:10.000Z",
           "title": "10/22 | Update News",
@@ -523,11 +587,11 @@
       "discountPercent": 90,
       "currency": "JPY",
       "country": "JP",
-      "checkedAt": "2026-12-14T05:47:38.558Z",
+      "checkedAt": "2026-12-14T23:27:36.445Z",
       "endsAt": null,
       "deadlineSource": null,
-      "freshUntil": "2026-12-14T11:47:38.558Z",
-      "priceValidUntil": "2026-12-15T05:47:38.558Z",
+      "freshUntil": "2026-12-15T05:27:36.445Z",
+      "priceValidUntil": "2026-12-15T23:27:36.445Z",
       "status": "verified",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=1282100&cc=jp&l=japanese",
@@ -554,8 +618,8 @@
             "appId": 1282100
           },
           "kind": "release",
-          "checkedAt": "2026-12-14T05:47:38.558Z",
-          "freshUntil": "2026-12-14T11:47:38.558Z",
+          "checkedAt": "2026-12-14T23:27:36.445Z",
+          "freshUntil": "2026-12-15T05:27:36.445Z",
           "date": "2023-07-25",
           "status": "released",
           "source": {
@@ -570,8 +634,8 @@
             "appId": 1282100
           },
           "kind": "update",
-          "checkedAt": "2026-12-14T05:47:38.558Z",
-          "freshUntil": "2026-12-14T11:47:38.558Z",
+          "checkedAt": "2026-12-14T23:27:36.445Z",
+          "freshUntil": "2026-12-15T05:27:36.445Z",
           "eventId": "steam-announcement-4479486532875453030",
           "date": "2024-11-12T17:17:08.000Z",
           "title": "Remnant II Hotfix Notes: 453,438- 11/12/2024",
@@ -598,7 +662,7 @@
       "discountPercent": 90,
       "currency": "JPY",
       "country": "JP",
-      "checkedAt": "2026-12-14T05:47:38.558Z",
+      "checkedAt": "2026-12-14T23:27:36.445Z",
       "endsAt": "2026-12-17T18:00:00.000Z",
       "deadlineSource": {
         "kind": "steam-storebrowse",
@@ -607,7 +671,7 @@
         "appId": 361420,
         "packageId": 64704,
         "discountEndDate": 1797530400,
-        "checkedAt": "2026-12-14T05:47:38.558Z",
+        "checkedAt": "2026-12-14T23:27:36.445Z",
         "regularPrice": 3500,
         "salePrice": 350,
         "discountPercent": 90,
@@ -615,8 +679,8 @@
         "country": "JP",
         "edition": "base-game"
       },
-      "freshUntil": "2026-12-14T11:47:38.558Z",
-      "priceValidUntil": "2026-12-15T05:47:38.558Z",
+      "freshUntil": "2026-12-15T05:27:36.445Z",
+      "priceValidUntil": "2026-12-15T23:27:36.445Z",
       "status": "verified",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=361420&cc=jp&l=japanese",
@@ -643,8 +707,8 @@
             "appId": 361420
           },
           "kind": "release",
-          "checkedAt": "2026-12-14T05:47:38.558Z",
-          "freshUntil": "2026-12-14T11:47:38.558Z",
+          "checkedAt": "2026-12-14T23:27:36.445Z",
+          "freshUntil": "2026-12-15T05:27:36.445Z",
           "date": "2019-02-05",
           "status": "released",
           "source": {
@@ -659,8 +723,8 @@
             "appId": 361420
           },
           "kind": "update",
-          "checkedAt": "2026-12-14T05:47:38.558Z",
-          "freshUntil": "2026-12-14T11:47:38.558Z",
+          "checkedAt": "2026-12-14T23:27:36.445Z",
+          "freshUntil": "2026-12-15T05:27:36.445Z",
           "eventId": "steam-announcement-690896761055611940",
           "date": "2026-10-14T16:56:41.000Z",
           "title": "Patch 1.45.1",
@@ -687,7 +751,7 @@
       "discountPercent": 70,
       "currency": "JPY",
       "country": "JP",
-      "checkedAt": "2026-12-14T05:47:38.558Z",
+      "checkedAt": "2026-12-14T23:27:36.445Z",
       "endsAt": "2026-12-17T18:00:00.000Z",
       "deadlineSource": {
         "kind": "steam-storebrowse",
@@ -696,7 +760,7 @@
         "appId": 1046480,
         "packageId": 348854,
         "discountEndDate": 1797530400,
-        "checkedAt": "2026-12-14T05:47:38.558Z",
+        "checkedAt": "2026-12-14T23:27:36.445Z",
         "regularPrice": 9020,
         "salePrice": 2706,
         "discountPercent": 70,
@@ -704,8 +768,8 @@
         "country": "JP",
         "edition": "base-game"
       },
-      "freshUntil": "2026-12-14T11:47:38.558Z",
-      "priceValidUntil": "2026-12-15T05:47:38.558Z",
+      "freshUntil": "2026-12-15T05:27:36.445Z",
+      "priceValidUntil": "2026-12-15T23:27:36.445Z",
       "status": "verified",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=1046480&cc=jp&l=japanese",
@@ -732,8 +796,8 @@
             "appId": 1046480
           },
           "kind": "release",
-          "checkedAt": "2026-12-14T05:47:38.558Z",
-          "freshUntil": "2026-12-14T11:47:38.558Z",
+          "checkedAt": "2026-12-14T23:27:36.445Z",
+          "freshUntil": "2026-12-15T05:27:36.445Z",
           "date": "2021-10-13",
           "status": "released",
           "source": {
@@ -757,11 +821,11 @@
       "discountPercent": 90,
       "currency": "JPY",
       "country": "JP",
-      "checkedAt": "2026-12-14T05:47:38.558Z",
+      "checkedAt": "2026-12-14T23:27:36.445Z",
       "endsAt": null,
       "deadlineSource": null,
-      "freshUntil": "2026-12-14T11:47:38.558Z",
-      "priceValidUntil": "2026-12-15T05:47:38.558Z",
+      "freshUntil": "2026-12-15T05:27:36.445Z",
+      "priceValidUntil": "2026-12-15T23:27:36.445Z",
       "status": "verified",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=534380&cc=jp&l=japanese",
@@ -788,69 +852,13 @@
             "appId": 534380
           },
           "kind": "release",
-          "checkedAt": "2026-12-14T05:47:38.558Z",
-          "freshUntil": "2026-12-14T11:47:38.558Z",
+          "checkedAt": "2026-12-14T23:27:36.445Z",
+          "freshUntil": "2026-12-15T05:27:36.445Z",
           "date": "2022-02-03",
           "status": "released",
           "source": {
             "kind": "steam-appdetails",
             "url": "https://store.steampowered.com/api/appdetails?appids=534380&cc=jp&l=japanese",
-            "verified": true
-          }
-        }
-      ]
-    },
-    {
-      "id": "steam:859570",
-      "appId": 859570,
-      "title": "Secret Neighbor: Hello Neighbor Multiplayer",
-      "edition": "base-game",
-      "store": "Steam",
-      "platform": "PC",
-      "storeUrl": "https://store.steampowered.com/app/859570/?cc=jp&l=japanese",
-      "regularPrice": 2300,
-      "salePrice": 230,
-      "discountPercent": 90,
-      "currency": "JPY",
-      "country": "JP",
-      "checkedAt": "2026-12-14T05:47:38.558Z",
-      "endsAt": null,
-      "deadlineSource": null,
-      "freshUntil": "2026-12-14T11:47:38.558Z",
-      "priceValidUntil": "2026-12-15T05:47:38.558Z",
-      "status": "verified",
-      "priceSource": {
-        "url": "https://store.steampowered.com/api/appdetails?appids=859570&cc=jp&l=japanese",
-        "kind": "steam-appdetails"
-      },
-      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/859570/header.jpg?t=1784143260",
-      "articleUrls": [
-        "https://automaton-media.com/articles/newsjp/20261213-484735"
-      ],
-      "articles": [
-        {
-          "url": "https://automaton-media.com/articles/newsjp/20261213-484735",
-          "title": "人気デッキ構築ホラー『Inscryption』は75％オフで512円。新作発表『バイオショック』はリマスター3作おまとめで87％オフの747円とお安い。今週の高割引率PCゲーム",
-          "publishedAt": "2026-12-13T07:35:17.000Z",
-          "topicId": "auto-games-人気デッキ構築ホラー-inscryption-は75-オフで512円-新作発表-バイオショック-はリマスター3作おまとめで87-オフの747円とお安い-今週の高-automaton-media.com/articles/newsjp/20261213-484735",
-          "gameTitle": "Secret Neighbor: Hello Neighbor Multiplayer"
-        }
-      ],
-      "featuredInArticle": false,
-      "followObservations": [
-        {
-          "identity": {
-            "kind": "steam",
-            "appId": 859570
-          },
-          "kind": "release",
-          "checkedAt": "2026-12-14T05:47:38.558Z",
-          "freshUntil": "2026-12-14T11:47:38.558Z",
-          "date": "2019-10-24",
-          "status": "released",
-          "source": {
-            "kind": "steam-appdetails",
-            "url": "https://store.steampowered.com/api/appdetails?appids=859570&cc=jp&l=japanese",
             "verified": true
           }
         }
@@ -869,7 +877,7 @@
       "discountPercent": 20,
       "currency": "JPY",
       "country": "JP",
-      "checkedAt": "2026-12-14T05:47:38.558Z",
+      "checkedAt": "2026-12-14T23:27:36.445Z",
       "endsAt": "2026-12-23T18:00:31.000Z",
       "deadlineSource": {
         "kind": "steam-storebrowse",
@@ -878,7 +886,7 @@
         "appId": 4484810,
         "packageId": 1565039,
         "discountEndDate": 1798048831,
-        "checkedAt": "2026-12-14T05:47:38.558Z",
+        "checkedAt": "2026-12-14T23:27:36.445Z",
         "regularPrice": 845,
         "salePrice": 676,
         "discountPercent": 20,
@@ -886,8 +894,8 @@
         "country": "JP",
         "edition": "base-game"
       },
-      "freshUntil": "2026-12-14T11:47:38.558Z",
-      "priceValidUntil": "2026-12-15T05:47:38.558Z",
+      "freshUntil": "2026-12-15T05:27:36.445Z",
+      "priceValidUntil": "2026-12-15T23:27:36.445Z",
       "status": "verified",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=4484810&cc=jp&l=japanese",
@@ -914,8 +922,8 @@
             "appId": 4484810
           },
           "kind": "release",
-          "checkedAt": "2026-12-14T05:47:38.558Z",
-          "freshUntil": "2026-12-14T11:47:38.558Z",
+          "checkedAt": "2026-12-14T23:27:36.445Z",
+          "freshUntil": "2026-12-15T05:27:36.445Z",
           "date": "2026-12-09",
           "status": "released",
           "source": {
@@ -930,8 +938,8 @@
             "appId": 4484810
           },
           "kind": "update",
-          "checkedAt": "2026-12-14T05:47:38.558Z",
-          "freshUntil": "2026-12-14T11:47:38.558Z",
+          "checkedAt": "2026-12-14T23:27:36.445Z",
+          "freshUntil": "2026-12-15T05:27:36.445Z",
           "eventId": "steam-announcement-693154271938480052",
           "date": "2026-12-14T02:43:53.000Z",
           "title": "Mac Only Update - v1.0.6 (Mac Specific)",
@@ -958,7 +966,7 @@
       "discountPercent": 20,
       "currency": "JPY",
       "country": "JP",
-      "checkedAt": "2026-12-14T05:47:38.558Z",
+      "checkedAt": "2026-12-14T23:27:36.445Z",
       "endsAt": "2026-12-20T18:00:26.000Z",
       "deadlineSource": {
         "kind": "steam-storebrowse",
@@ -967,7 +975,7 @@
         "appId": 4314170,
         "packageId": 1508483,
         "discountEndDate": 1797789626,
-        "checkedAt": "2026-12-14T05:47:38.558Z",
+        "checkedAt": "2026-12-14T23:27:36.445Z",
         "regularPrice": 3500,
         "salePrice": 2800,
         "discountPercent": 20,
@@ -975,8 +983,8 @@
         "country": "JP",
         "edition": "base-game"
       },
-      "freshUntil": "2026-12-14T11:47:38.558Z",
-      "priceValidUntil": "2026-12-15T05:47:38.558Z",
+      "freshUntil": "2026-12-15T05:27:36.445Z",
+      "priceValidUntil": "2026-12-15T23:27:36.445Z",
       "status": "verified",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=4314170&cc=jp&l=japanese",
@@ -1003,8 +1011,8 @@
             "appId": 4314170
           },
           "kind": "release",
-          "checkedAt": "2026-12-14T05:47:38.558Z",
-          "freshUntil": "2026-12-14T11:47:38.558Z",
+          "checkedAt": "2026-12-14T23:27:36.445Z",
+          "freshUntil": "2026-12-15T05:27:36.445Z",
           "date": "2026-12-06",
           "status": "released",
           "source": {
@@ -1028,7 +1036,7 @@
       "discountPercent": 25,
       "currency": "JPY",
       "country": "JP",
-      "checkedAt": "2026-12-14T05:47:38.558Z",
+      "checkedAt": "2026-12-14T23:27:36.445Z",
       "endsAt": "2026-12-21T18:00:21.000Z",
       "deadlineSource": {
         "kind": "steam-storebrowse",
@@ -1037,7 +1045,7 @@
         "appId": 3749760,
         "packageId": 1319713,
         "discountEndDate": 1797876021,
-        "checkedAt": "2026-12-14T05:47:38.558Z",
+        "checkedAt": "2026-12-14T23:27:36.445Z",
         "regularPrice": 1700,
         "salePrice": 1275,
         "discountPercent": 25,
@@ -1045,14 +1053,14 @@
         "country": "JP",
         "edition": "base-game"
       },
-      "freshUntil": "2026-12-14T11:47:38.558Z",
-      "priceValidUntil": "2026-12-15T05:47:38.558Z",
+      "freshUntil": "2026-12-15T05:27:36.445Z",
+      "priceValidUntil": "2026-12-15T23:27:36.445Z",
       "status": "verified",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=3749760&cc=jp&l=japanese",
         "kind": "steam-appdetails"
       },
-      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3749760/007fec8a81817f39c7fef3cef4a135ab71ebf355/header_japanese.jpg?t=1796748222",
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3749760/007fec8a81817f39c7fef3cef4a135ab71ebf355/header_japanese.jpg?t=1797256451",
       "articleUrls": [
         "https://automaton-media.com/articles/newsjp/20261213-484735"
       ],
@@ -1073,8 +1081,8 @@
             "appId": 3749760
           },
           "kind": "release",
-          "checkedAt": "2026-12-14T05:47:38.558Z",
-          "freshUntil": "2026-12-14T11:47:38.558Z",
+          "checkedAt": "2026-12-14T23:27:36.445Z",
+          "freshUntil": "2026-12-15T05:27:36.445Z",
           "date": "2026-12-07",
           "status": "released",
           "source": {
@@ -1098,7 +1106,7 @@
       "discountPercent": 15,
       "currency": "JPY",
       "country": "JP",
-      "checkedAt": "2026-12-14T05:47:38.558Z",
+      "checkedAt": "2026-12-14T23:27:36.445Z",
       "endsAt": "2026-12-21T18:00:16.000Z",
       "deadlineSource": {
         "kind": "steam-storebrowse",
@@ -1107,7 +1115,7 @@
         "appId": 5117550,
         "packageId": 1772588,
         "discountEndDate": 1797876016,
-        "checkedAt": "2026-12-14T05:47:38.558Z",
+        "checkedAt": "2026-12-14T23:27:36.445Z",
         "regularPrice": 705,
         "salePrice": 599,
         "discountPercent": 15,
@@ -1115,8 +1123,8 @@
         "country": "JP",
         "edition": "base-game"
       },
-      "freshUntil": "2026-12-14T11:47:38.558Z",
-      "priceValidUntil": "2026-12-15T05:47:38.558Z",
+      "freshUntil": "2026-12-15T05:27:36.445Z",
+      "priceValidUntil": "2026-12-15T23:27:36.445Z",
       "status": "verified",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=5117550&cc=jp&l=japanese",
@@ -1143,8 +1151,8 @@
             "appId": 5117550
           },
           "kind": "release",
-          "checkedAt": "2026-12-14T05:47:38.558Z",
-          "freshUntil": "2026-12-14T11:47:38.558Z",
+          "checkedAt": "2026-12-14T23:27:36.445Z",
+          "freshUntil": "2026-12-15T05:27:36.445Z",
           "date": "2026-12-07",
           "status": "released",
           "source": {
@@ -1159,8 +1167,8 @@
             "appId": 5117550
           },
           "kind": "update",
-          "checkedAt": "2026-12-14T05:47:38.558Z",
-          "freshUntil": "2026-12-14T11:47:38.558Z",
+          "checkedAt": "2026-12-14T23:27:36.445Z",
+          "freshUntil": "2026-12-15T05:27:36.445Z",
           "eventId": "steam-announcement-655999718150636538",
           "date": "2026-12-12T15:10:11.000Z",
           "title": "Building Fart Together With You: Fixes and What's Next!",
@@ -1178,8 +1186,27 @@
   "sources": [
     {
       "kind": "article",
+      "url": "https://automaton-media.com/articles/newsjp/20261214-484896",
+      "checkedAt": "2026-12-14T23:27:36.445Z",
+      "status": "ok",
+      "candidates": [
+        {
+          "appId": 859570,
+          "articleGameTitle": "Secret Neighbor: Hello Neighbor Multiplayer"
+        }
+      ]
+    },
+    {
+      "kind": "article",
+      "url": "https://news.denfaminicogamer.jp/news/261214o",
+      "checkedAt": "2026-12-14T23:27:36.445Z",
+      "status": "ok",
+      "candidates": []
+    },
+    {
+      "kind": "article",
       "url": "https://news.denfaminicogamer.jp/news/261214h",
-      "checkedAt": "2026-12-14T05:47:38.558Z",
+      "checkedAt": "2026-12-14T23:27:36.445Z",
       "status": "ok",
       "candidates": [
         {
@@ -1191,7 +1218,7 @@
     {
       "kind": "article",
       "url": "https://automaton-media.com/articles/newsjp/20261213-484735",
-      "checkedAt": "2026-12-14T05:47:38.558Z",
+      "checkedAt": "2026-12-14T23:27:36.445Z",
       "status": "ok",
       "candidates": [
         {
@@ -1258,9 +1285,23 @@
     },
     {
       "kind": "steam",
+      "appId": 859570,
+      "url": "https://store.steampowered.com/api/appdetails?appids=859570&cc=jp&l=japanese",
+      "checkedAt": "2026-12-14T23:27:36.445Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261214-484896",
+        "https://automaton-media.com/articles/newsjp/20261213-484735"
+      ],
+      "deadlineStatus": "unknown",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
       "appId": 1372280,
       "url": "https://store.steampowered.com/api/appdetails?appids=1372280&cc=jp&l=japanese",
-      "checkedAt": "2026-12-14T05:47:38.558Z",
+      "checkedAt": "2026-12-14T23:27:36.445Z",
       "status": "ok",
       "discounted": true,
       "articleUrls": [
@@ -1273,7 +1314,7 @@
       "kind": "steam",
       "appId": 1092790,
       "url": "https://store.steampowered.com/api/appdetails?appids=1092790&cc=jp&l=japanese",
-      "checkedAt": "2026-12-14T05:47:38.558Z",
+      "checkedAt": "2026-12-14T23:27:36.445Z",
       "status": "ok",
       "discounted": true,
       "articleUrls": [
@@ -1286,7 +1327,7 @@
       "kind": "steam",
       "appId": 996580,
       "url": "https://store.steampowered.com/api/appdetails?appids=996580&cc=jp&l=japanese",
-      "checkedAt": "2026-12-14T05:47:38.558Z",
+      "checkedAt": "2026-12-14T23:27:36.445Z",
       "status": "ok",
       "discounted": true,
       "articleUrls": [
@@ -1299,7 +1340,7 @@
       "kind": "steam",
       "appId": 1321440,
       "url": "https://store.steampowered.com/api/appdetails?appids=1321440&cc=jp&l=japanese",
-      "checkedAt": "2026-12-14T05:47:38.558Z",
+      "checkedAt": "2026-12-14T23:27:36.445Z",
       "status": "ok",
       "discounted": true,
       "articleUrls": [
@@ -1312,7 +1353,7 @@
       "kind": "steam",
       "appId": 1382070,
       "url": "https://store.steampowered.com/api/appdetails?appids=1382070&cc=jp&l=japanese",
-      "checkedAt": "2026-12-14T05:47:38.558Z",
+      "checkedAt": "2026-12-14T23:27:36.445Z",
       "status": "ok",
       "discounted": true,
       "articleUrls": [
@@ -1325,7 +1366,7 @@
       "kind": "steam",
       "appId": 914010,
       "url": "https://store.steampowered.com/api/appdetails?appids=914010&cc=jp&l=japanese",
-      "checkedAt": "2026-12-14T05:47:38.558Z",
+      "checkedAt": "2026-12-14T23:27:36.445Z",
       "status": "ok",
       "discounted": true,
       "articleUrls": [
@@ -1338,7 +1379,7 @@
       "kind": "steam",
       "appId": 911220,
       "url": "https://store.steampowered.com/api/appdetails?appids=911220&cc=jp&l=japanese",
-      "checkedAt": "2026-12-14T05:47:38.558Z",
+      "checkedAt": "2026-12-14T23:27:36.445Z",
       "status": "ok",
       "discounted": true,
       "articleUrls": [
@@ -1351,7 +1392,7 @@
       "kind": "steam",
       "appId": 1282100,
       "url": "https://store.steampowered.com/api/appdetails?appids=1282100&cc=jp&l=japanese",
-      "checkedAt": "2026-12-14T05:47:38.558Z",
+      "checkedAt": "2026-12-14T23:27:36.445Z",
       "status": "ok",
       "discounted": true,
       "articleUrls": [
@@ -1364,7 +1405,7 @@
       "kind": "steam",
       "appId": 361420,
       "url": "https://store.steampowered.com/api/appdetails?appids=361420&cc=jp&l=japanese",
-      "checkedAt": "2026-12-14T05:47:38.558Z",
+      "checkedAt": "2026-12-14T23:27:36.445Z",
       "status": "ok",
       "discounted": true,
       "articleUrls": [
@@ -1377,7 +1418,7 @@
       "kind": "steam",
       "appId": 1046480,
       "url": "https://store.steampowered.com/api/appdetails?appids=1046480&cc=jp&l=japanese",
-      "checkedAt": "2026-12-14T05:47:38.558Z",
+      "checkedAt": "2026-12-14T23:27:36.445Z",
       "status": "ok",
       "discounted": true,
       "articleUrls": [
@@ -1390,20 +1431,7 @@
       "kind": "steam",
       "appId": 534380,
       "url": "https://store.steampowered.com/api/appdetails?appids=534380&cc=jp&l=japanese",
-      "checkedAt": "2026-12-14T05:47:38.558Z",
-      "status": "ok",
-      "discounted": true,
-      "articleUrls": [
-        "https://automaton-media.com/articles/newsjp/20261213-484735"
-      ],
-      "deadlineStatus": "unknown",
-      "followUpdateStatus": "none"
-    },
-    {
-      "kind": "steam",
-      "appId": 859570,
-      "url": "https://store.steampowered.com/api/appdetails?appids=859570&cc=jp&l=japanese",
-      "checkedAt": "2026-12-14T05:47:38.558Z",
+      "checkedAt": "2026-12-14T23:27:36.445Z",
       "status": "ok",
       "discounted": true,
       "articleUrls": [
@@ -1416,7 +1444,7 @@
       "kind": "steam",
       "appId": 4484810,
       "url": "https://store.steampowered.com/api/appdetails?appids=4484810&cc=jp&l=japanese",
-      "checkedAt": "2026-12-14T05:47:38.558Z",
+      "checkedAt": "2026-12-14T23:27:36.445Z",
       "status": "ok",
       "discounted": true,
       "articleUrls": [
@@ -1429,7 +1457,7 @@
       "kind": "steam",
       "appId": 4314170,
       "url": "https://store.steampowered.com/api/appdetails?appids=4314170&cc=jp&l=japanese",
-      "checkedAt": "2026-12-14T05:47:38.558Z",
+      "checkedAt": "2026-12-14T23:27:36.445Z",
       "status": "ok",
       "discounted": true,
       "articleUrls": [
@@ -1442,7 +1470,7 @@
       "kind": "steam",
       "appId": 3749760,
       "url": "https://store.steampowered.com/api/appdetails?appids=3749760&cc=jp&l=japanese",
-      "checkedAt": "2026-12-14T05:47:38.558Z",
+      "checkedAt": "2026-12-14T23:27:36.445Z",
       "status": "ok",
       "discounted": true,
       "articleUrls": [
@@ -1455,7 +1483,7 @@
       "kind": "steam",
       "appId": 5117550,
       "url": "https://store.steampowered.com/api/appdetails?appids=5117550&cc=jp&l=japanese",
-      "checkedAt": "2026-12-14T05:47:38.558Z",
+      "checkedAt": "2026-12-14T23:27:36.445Z",
       "status": "ok",
       "discounted": true,
       "articleUrls": [

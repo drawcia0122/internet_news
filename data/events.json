@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T07:08:58.580Z",
+  "generatedAt": "2026-12-17T14:16:59.345Z",
   "sourceCandidates": [
     {
       "name": "PARCO ART",
@@ -173,9 +173,8 @@
     },
     {
       "name": "日本科学未来館",
-      "status": "failed",
-      "preserved": 0,
-      "error": "Failed to fetch https://www.miraikan.jst.go.jp/events/_assets/json/2027/ja.json: 404"
+      "status": "ok",
+      "collected": 1
     }
   ],
   "items": [
@@ -206,7 +205,7 @@
         "コラボカフェ好き向け",
         "アニメ・漫画好き向け"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "id": "realdgame-jp-s-crazyraccoon",
@@ -236,7 +235,7 @@
         "コラボ系",
         "東京開催"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "id": "www-animate-co-jp-onlyshop-55081",
@@ -246,7 +245,7 @@
       "venue": "アニメイトアニメイト福岡ANNEX",
       "location": "東京都ほか",
       "category": "アニメ / オンリーショップ",
-      "description": "アニメイトアニメイト福岡ANNEX を中心に展開される BEYBLADE X POP UP SHOP in アニメイト のポップアップ系イベントです。開催中を確認しやすい一覧から取得しています。",
+      "description": "アニメイトアニメイト福岡ANNEX を中心に展開される BEYBLADE X POP UP SHOP in アニメイト のポップアップ系イベントです。開催情報を確認しやすい一覧から取得しています。",
       "detailUrl": "https://www.animate.co.jp/onlyshop/55081/",
       "officialUrl": "https://www.animate.co.jp/onlyshop/",
       "sourceName": "アニメイト オンリーショップ",
@@ -256,14 +255,12 @@
         "tokyo",
         "popup",
         "onlyshop",
-        "ongoing",
         "anime"
       ],
       "recommendationReasons": [
-        "開催中",
         "アニメ・漫画好き向け"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "id": "www-yomiuriland-com-event-domoto2026",
@@ -287,7 +284,7 @@
         "東京開催",
         "開催中"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "title": "POPEYE 50th Anniversary Exhibition",
@@ -315,6 +312,41 @@
       "sourceCheckedAt": "2026-11-30T02:15:41.575Z"
     },
     {
+      "title": "【中高生対象】 AIとロボットが働く無人実験室をのぞきに行こう！",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "venue": "東京科学大学 ロボット未来創造センター（東京都文京区）",
+      "location": "東京都文京区",
+      "category": "体験型 / 科学・ワークショップ",
+      "detailUrl": "https://www.miraikan.jst.go.jp/events/202612194793.html",
+      "officialUrl": "https://www.miraikan.jst.go.jp/events/202612194793.html",
+      "sourceName": "日本科学未来館",
+      "sourceUrl": "https://www.miraikan.jst.go.jp/events/",
+      "thumbnailUrl": "https://www.miraikan.jst.go.jp/events/assets_c/2026/11/20261219_robot_list-thumb-655x430-23282.jpg",
+      "description": "科学コミュニケーターと探検する研究の現場 開催日程：2026年12月19日（土）。 事前申込が必要です。 対象・参加条件・各回の申込状況は公式ページでご確認ください。",
+      "tags": [
+        "experience",
+        "science",
+        "reservation-required",
+        "tokyo"
+      ],
+      "recommendationReasons": [
+        "体験型 / 科学・ワークショップ",
+        "東京開催",
+        "公式開催情報"
+      ],
+      "attendance": {
+        "sourceUrl": "https://www.miraikan.jst.go.jp/events/202612194793.html",
+        "feeText": "無料（※交通費は各自ご負担ください）",
+        "isFree": false,
+        "reservationRequired": true,
+        "reservationClosed": false,
+        "deadlineAt": "2026-12-08T23:59:59+09:00"
+      },
+      "id": "www-miraikan-jst-go-jp-events-202612194793-html",
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
+    },
+    {
       "id": "www-pokepark-kanto-co-jp-ppark-event-5-detail-index",
       "title": "Pikachu and Eevee Playroom",
       "startDate": null,
@@ -340,7 +372,7 @@
         "東京開催",
         "現地体験が強い"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "id": "isshoniholiday-pokemon-co-jp-utm-source-referral-utm-medium-official-utm-campaign-wintercp2026-1127",
@@ -366,7 +398,7 @@
         "開催中",
         "限定ショップ系"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "title": "BLEACH 千年血戦篇-禍進譚- THE COLLABORATION CAFE｜名古屋PARCO",
@@ -420,7 +452,7 @@
         "コラボカフェ好き向け",
         "アニメ・漫画好き向け"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "id": "realdgame-jp-s-kisaragi",
@@ -450,7 +482,7 @@
         "コラボ系",
         "東京開催"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "id": "www-animate-co-jp-onlyshop-53863",
@@ -477,7 +509,7 @@
         "開催中",
         "アニメ・漫画好き向け"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "id": "www-yomiuriland-com-event-christmas2026",
@@ -501,7 +533,7 @@
         "東京開催",
         "開催中"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "title": "髙石あかり 写真展「MELT IN AKARI TAKAISHI」",
@@ -552,7 +584,7 @@
         "開催中",
         "限定ショップ系"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "title": "ZO&FRIENDS CAFE HOME&DREAM｜心斎橋PARCO",
@@ -603,7 +635,7 @@
         "コラボカフェ好き向け",
         "アニメ・漫画好き向け"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "id": "realdgame-jp-shop-kichijoji-events-rekangoku",
@@ -633,7 +665,7 @@
         "コラボ系",
         "東京開催"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "id": "www-animate-co-jp-onlyshop-55028",
@@ -661,7 +693,7 @@
         "開催予定",
         "アニメ・漫画好き向け"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "id": "www-yomiuriland-com-event-xmas26-auroraspace",
@@ -686,7 +718,7 @@
         "東京開催",
         "開催中"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "title": "Queer Art Lessons クィアな生とアートの星座",
@@ -736,7 +768,7 @@
         "開催中",
         "SNSで話題"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "id": "www-animate-co-jp-gratte-55739",
@@ -766,7 +798,7 @@
         "SNSで話題",
         "コラボカフェ好き向け"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "id": "realdgame-jp-s-deepocean",
@@ -796,7 +828,7 @@
         "コラボ系",
         "東京開催"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "id": "www-animate-co-jp-onlyshop-54700",
@@ -826,7 +858,7 @@
         "SNSで話題",
         "アニメ・漫画好き向け"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "id": "www-pokepark-kanto-co-jp",
@@ -851,7 +883,7 @@
         "東京開催",
         "ポケモン好き向け"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "title": "賀喜遥香 初個展「Heartrium」",
@@ -900,7 +932,7 @@
         "公式一次情報",
         "今月開催"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "id": "www-animate-co-jp-gratte-55235",
@@ -930,7 +962,7 @@
         "SNSで話題",
         "コラボカフェ好き向け"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "id": "realdgame-jp-s-item",
@@ -960,7 +992,7 @@
         "コラボ系",
         "東京開催"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "id": "www-animate-co-jp-onlyshop-51961",
@@ -987,7 +1019,7 @@
         "開催予定",
         "アニメ・漫画好き向け"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "id": "www-yomiuriland-com-event-car-renewal",
@@ -1010,7 +1042,7 @@
       "recommendationReasons": [
         "東京開催"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "title": "周遊型謎解きゲーム「PLAY THE PARCO」",
@@ -1058,7 +1090,7 @@
         "公式一次情報",
         "今月開催"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "id": "www-animate-co-jp-gratte-54429",
@@ -1088,7 +1120,7 @@
         "SNSで話題",
         "コラボカフェ好き向け"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "id": "realdgame-jp-s-conan2026",
@@ -1118,7 +1150,7 @@
         "コラボ系",
         "東京開催"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "id": "www-animate-co-jp-onlyshop-55608",
@@ -1143,7 +1175,7 @@
       "recommendationReasons": [
         "アニメ・漫画好き向け"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "id": "www-yomiuriland-com-event-food-renewal",
@@ -1166,7 +1198,7 @@
       "recommendationReasons": [
         "東京開催"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "title": "「僕のヒーローアカデミア」10周年 × bones store POP UP",
@@ -1213,7 +1245,7 @@
         "ポケモン好き向け",
         "公式一次情報"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "id": "www-animate-co-jp-gratte-55398",
@@ -1242,7 +1274,7 @@
         "コラボカフェ好き向け",
         "アニメ・漫画好き向け"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "id": "realdgame-jp-s-cthulhu2",
@@ -1272,7 +1304,7 @@
         "コラボ系",
         "東京開催"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "id": "www-animate-co-jp-onlyshop-55587",
@@ -1300,7 +1332,7 @@
         "開催予定",
         "アニメ・漫画好き向け"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "id": "www-yomiuriland-com-event-utme3",
@@ -1325,7 +1357,7 @@
         "東京開催",
         "IPコラボ"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "title": "PARCO Wall Gallery SHINSAIBASHI第28弾",
@@ -1378,7 +1410,7 @@
         "SNSで話題",
         "コラボカフェ好き向け"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "id": "realdgame-jp-s-retry-maoujo",
@@ -1408,7 +1440,7 @@
         "コラボ系",
         "東京開催"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "id": "www-animate-co-jp-onlyshop-54072",
@@ -1436,7 +1468,7 @@
         "開催予定",
         "ゲーム好き向け"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "id": "www-animate-co-jp-gratte-51430",
@@ -1466,7 +1498,7 @@
         "SNSで話題",
         "コラボカフェ好き向け"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "id": "realdgame-jp-s-blueroom",
@@ -1496,34 +1528,35 @@
         "コラボ系",
         "東京開催"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
-      "id": "www-animate-co-jp-onlyshop-53514",
-      "title": "TVアニメ『多聞くん今どっち！？』 2027 Spring Fair オンリーショップ",
-      "startDate": "2027-02-06",
-      "endDate": "2027-02-21",
-      "venue": "アニメイトアニメイト新宿",
+      "id": "www-animate-co-jp-onlyshop-56683",
+      "title": "『ただいま、おかえり』10th Anniversary オンリーショップ",
+      "startDate": "2027-01-23",
+      "endDate": "2027-02-07",
+      "venue": "アニメイトアニメイト池袋本店",
       "location": "東京都",
       "category": "アニメ / オンリーショップ",
-      "description": "アニメイトアニメイト新宿 を中心に展開される TVアニメ『多聞くん今どっち！？』 2027 Spring Fair オンリーショップ のポップアップ系イベントです。開催中を確認しやすい一覧から取得しています。",
-      "detailUrl": "https://www.animate.co.jp/onlyshop/53514/",
+      "description": "アニメイトアニメイト池袋本店 を中心に展開される 『ただいま、おかえり』10th Anniversary オンリーショップ のポップアップ系イベントです。開催予定を確認しやすい一覧から取得しています。",
+      "detailUrl": "https://www.animate.co.jp/onlyshop/56683/",
       "officialUrl": "https://www.animate.co.jp/onlyshop/",
       "sourceName": "アニメイト オンリーショップ",
       "sourceUrl": "https://www.animate.co.jp/onlyshop/",
-      "thumbnailUrl": "https://www.animate.co.jp/assets/uploads/2026/11/1794804660-36ab9272a7e884aac02e3f4ae44d032e.jpg",
+      "thumbnailUrl": "https://www.animate.co.jp/assets/uploads/2026/12/1797305466-768bd68bee0503986a693a6a6e087de0.jpg",
       "tags": [
         "tokyo",
         "popup",
         "onlyshop",
-        "ongoing",
+        "upcoming",
         "anime"
       ],
       "recommendationReasons": [
-        "開催中",
+        "東京開催",
+        "開催予定",
         "アニメ・漫画好き向け"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "id": "www-animate-co-jp-gratte-55890",
@@ -1552,7 +1585,7 @@
         "コラボカフェ好き向け",
         "アニメ・漫画好き向け"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "id": "mysterycircus-jp-s-kumakeynazo",
@@ -1582,34 +1615,34 @@
         "コラボ系",
         "東京開催"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
-      "id": "www-animate-co-jp-onlyshop-53731",
-      "title": "『ホロライブ",
-      "startDate": "2026-12-19",
-      "endDate": "2027-01-17",
-      "venue": "アニメイトアニメイト横浜ビブレ",
-      "location": "神奈川県",
+      "id": "www-animate-co-jp-onlyshop-53514",
+      "title": "TVアニメ『多聞くん今どっち！？』 2027 Spring Fair オンリーショップ",
+      "startDate": "2027-02-06",
+      "endDate": "2027-02-21",
+      "venue": "アニメイトアニメイト新宿",
+      "location": "東京都",
       "category": "アニメ / オンリーショップ",
-      "description": "アニメイトアニメイト横浜ビブレ を中心に展開される 『ホロライブ のポップアップ系イベントです。開催予定を確認しやすい一覧から取得しています。",
-      "detailUrl": "https://www.animate.co.jp/onlyshop/53731/",
+      "description": "アニメイトアニメイト新宿 を中心に展開される TVアニメ『多聞くん今どっち！？』 2027 Spring Fair オンリーショップ のポップアップ系イベントです。開催中を確認しやすい一覧から取得しています。",
+      "detailUrl": "https://www.animate.co.jp/onlyshop/53514/",
       "officialUrl": "https://www.animate.co.jp/onlyshop/",
       "sourceName": "アニメイト オンリーショップ",
       "sourceUrl": "https://www.animate.co.jp/onlyshop/",
-      "thumbnailUrl": "https://www.animate.co.jp/assets/uploads/2026/11/1794318187-e94b410b73d7225a7fb3abd4c87f590c-1920x1356.jpg",
+      "thumbnailUrl": "https://www.animate.co.jp/assets/uploads/2026/11/1794804660-36ab9272a7e884aac02e3f4ae44d032e.jpg",
       "tags": [
         "tokyo",
         "popup",
         "onlyshop",
-        "upcoming",
+        "ongoing",
         "anime"
       ],
       "recommendationReasons": [
-        "開催予定",
+        "開催中",
         "アニメ・漫画好き向け"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "id": "www-animate-co-jp-gratte-54495",
@@ -1638,7 +1671,7 @@
         "コラボカフェ好き向け",
         "アニメ・漫画好き向け"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "id": "mysterycircus-jp-events-9298",
@@ -1668,7 +1701,34 @@
         "コラボ系",
         "東京開催"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
+    },
+    {
+      "id": "www-animate-co-jp-onlyshop-53731",
+      "title": "『ホロライブ",
+      "startDate": "2026-12-19",
+      "endDate": "2027-01-17",
+      "venue": "アニメイトアニメイト横浜ビブレ",
+      "location": "神奈川県",
+      "category": "アニメ / オンリーショップ",
+      "description": "アニメイトアニメイト横浜ビブレ を中心に展開される 『ホロライブ のポップアップ系イベントです。開催予定を確認しやすい一覧から取得しています。",
+      "detailUrl": "https://www.animate.co.jp/onlyshop/53731/",
+      "officialUrl": "https://www.animate.co.jp/onlyshop/",
+      "sourceName": "アニメイト オンリーショップ",
+      "sourceUrl": "https://www.animate.co.jp/onlyshop/",
+      "thumbnailUrl": "https://www.animate.co.jp/assets/uploads/2026/11/1794318187-e94b410b73d7225a7fb3abd4c87f590c-1920x1356.jpg",
+      "tags": [
+        "tokyo",
+        "popup",
+        "onlyshop",
+        "upcoming",
+        "anime"
+      ],
+      "recommendationReasons": [
+        "開催予定",
+        "アニメ・漫画好き向け"
+      ],
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "id": "www-animate-co-jp-gratte-55934",
@@ -1697,7 +1757,7 @@
         "コラボカフェ好き向け",
         "アニメ・漫画好き向け"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "id": "mysterycircus-jp-tokyo-events-13722",
@@ -1727,7 +1787,7 @@
         "コラボ系",
         "東京開催"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "id": "mysterycircus-jp-s-dynamitejacket",
@@ -1757,7 +1817,7 @@
         "コラボ系",
         "東京開催"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "id": "realdgame-jp-s-secretcafe",
@@ -1787,7 +1847,7 @@
         "コラボ系",
         "東京開催"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "id": "mysterycircus-jp-events-12107",
@@ -1817,7 +1877,7 @@
         "コラボ系",
         "東京開催"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "id": "mysterycircus-jp-tokyo-events-14039",
@@ -1847,7 +1907,7 @@
         "コラボ系",
         "東京開催"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     },
     {
       "id": "realdgame-jp-s-tensura",
@@ -1877,67 +1937,7 @@
         "コラボ系",
         "東京開催"
       ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
-    },
-    {
-      "id": "realdgame-jp-s-dollmansion",
-      "title": "リアル脱出ゲーム『傀儡師わらう人形館からの脱出』",
-      "startDate": "2026-11-12",
-      "endDate": "2027-02-14",
-      "venue": "東京ミステリーサーカス",
-      "location": "東京都",
-      "category": "体験型 / リアル脱出ゲーム",
-      "description": "東京都 の 東京ミステリーサーカス を中心に展開される リアル脱出ゲーム『傀儡師わらう人形館からの脱出』。SCRAP公式の公開イベントAPIから取得しています。",
-      "detailUrl": "https://realdgame.jp/s/dollmansion/",
-      "officialUrl": "https://realdgame.jp/",
-      "sourceName": "SCRAP / リアル脱出ゲーム",
-      "sourceUrl": "https://api.scrapmagazine.com/public/api/2/events",
-      "sourceEventId": "1023",
-      "sourceVenueUrl": "https://mysterycircus.jp/",
-      "thumbnailUrl": "https://dttj1kl1hn9zl.cloudfront.net/images/detailed/2/doll_mv_tate_660_934__1_.png",
-      "tags": [
-        "escape",
-        "scrap",
-        "collaboration",
-        "game",
-        "tokyo"
-      ],
-      "recommendationReasons": [
-        "脱出ゲーム好き向け",
-        "コラボ系",
-        "東京開催"
-      ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
-    },
-    {
-      "id": "realdgame-jp-s-star-detective-precure",
-      "title": "リアル脱出ゲーム×名探偵プリキュア！『宝箱が消えちゃった!? 怪盗団ファントムからのナゾ』",
-      "startDate": "2026-11-27",
-      "endDate": "2027-01-31",
-      "venue": "リアル脱出ゲーム吉祥寺店",
-      "location": "東京都",
-      "category": "体験型 / リアル脱出ゲーム",
-      "description": "東京都 の リアル脱出ゲーム吉祥寺店 を中心に展開される リアル脱出ゲーム×名探偵プリキュア！『宝箱が消えちゃった!? 怪盗団ファントムからのナゾ』。SCRAP公式の公開イベントAPIから取得しています。",
-      "detailUrl": "https://realdgame.jp/s/star-detective-precure/",
-      "officialUrl": "https://realdgame.jp/",
-      "sourceName": "SCRAP / リアル脱出ゲーム",
-      "sourceUrl": "https://api.scrapmagazine.com/public/api/2/events",
-      "sourceEventId": "124-detpre",
-      "sourceVenueUrl": "https://realdgame.jp/shop/kichijoji/access/",
-      "thumbnailUrl": "https://scrapticket.jp/content_logo/c1cf42d7ee79d87e8fc8b14b3d47a3b6.jpg",
-      "tags": [
-        "escape",
-        "scrap",
-        "collaboration",
-        "game",
-        "tokyo"
-      ],
-      "recommendationReasons": [
-        "脱出ゲーム好き向け",
-        "コラボ系",
-        "東京開催"
-      ],
-      "sourceCheckedAt": "2026-12-17T07:08:58.580Z"
+      "sourceCheckedAt": "2026-12-17T14:16:59.345Z"
     }
   ]
 }

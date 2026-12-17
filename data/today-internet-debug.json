@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-17T07:09:22.417Z",
+  "generatedAt": "2026-12-17T14:17:31.431Z",
   "fallbackUsed": false,
-  "selectedClusterId": "today-cluster-27",
+  "selectedClusterId": "today-cluster-134",
   "selectedTitle": "軌跡シリーズ最新作『英雄伝説 界の軌跡II -Welcome to NO WORLD-』発表！『黎の軌跡』から続く「カルバード共和国編」の完結作が2027年発売",
   "candidates": [
     {
-      "clusterId": "today-cluster-27",
+      "clusterId": "today-cluster-134",
       "title": "軌跡シリーズ最新作『英雄伝説 界の軌跡II -Welcome to NO WORLD-』発表！『黎の軌跡』から続く「カルバード共和国編」の完結作が2027年発売",
       "category": "games",
       "categories": [
@@ -13,28 +13,26 @@
         "net-culture",
         "general"
       ],
-      "buzzScore": 100,
-      "confidence": 0.78,
+      "buzzScore": 80.7,
+      "confidence": 0.65,
       "articleCount": 9,
       "sourceCount": 5,
       "uniqueDomainCount": 5,
       "whyRanked": [
         "主要5媒体で同一話題を確認",
-        "直近数時間で関連記事が増加",
         "既存トレンド指標でも反応が強い",
-        "検索面でも関連話題の広がりを確認",
         "内部ブラウズ候補でも繰り返し浮上",
         "アーカイブ上でも近い話題が連続出現"
       ],
       "scoreBreakdown": {
         "coverage": 16.2,
         "sourceDiversity": 11.7,
-        "trend": 18.5,
-        "internetNativeBoost": 8,
-        "search": 8.3,
-        "social": 7.3,
-        "velocity": 8,
-        "freshness": 8.5,
+        "trend": 15.6,
+        "internetNativeBoost": 0,
+        "search": 7.2,
+        "social": 7,
+        "velocity": 0,
+        "freshness": 5.5,
         "authority": 3.5,
         "categoryBias": 14,
         "penalty": 0
@@ -48,11 +46,11 @@
       "internalSignalStats": {
         "browseMatchCount": 2,
         "archiveMatchCount": 3,
-        "repeatedAppearanceScore": 54,
+        "repeatedAppearanceScore": 48.6,
         "crossCategoryScore": 60,
-        "archiveHeatScore": 84,
-        "internalSearchScore": 64.5,
-        "internalSocialScore": 57.3
+        "archiveHeatScore": 71,
+        "internalSearchScore": 56.4,
+        "internalSocialScore": 54.9
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",
@@ -61,37 +59,141 @@
       ]
     },
     {
-      "clusterId": "today-cluster-175",
-      "title": "『みどりのマキバオー』新作アニメ制作決定　原作者 つの丸も「ていうか新作って何？」と困惑",
+      "clusterId": "today-cluster-43",
+      "title": "いろはの恋は時代をかける：菊池風磨がサプライズ出演！　向井康二との共演にSNS沸く",
+      "category": "net-culture",
+      "categories": [
+        "net-culture",
+        "entertainment",
+        "manga",
+        "sns",
+        "general"
+      ],
+      "buzzScore": 70.3,
+      "confidence": 0.4,
+      "articleCount": 2,
+      "sourceCount": 1,
+      "uniqueDomainCount": 1,
+      "whyRanked": [
+        "既存トレンド指標でも反応が強い",
+        "海外SNSでも関連投稿が増加"
+      ],
+      "scoreBreakdown": {
+        "coverage": 3.6,
+        "sourceDiversity": 2.3,
+        "trend": 22,
+        "internetNativeBoost": 8,
+        "search": 6.5,
+        "social": 8.4,
+        "velocity": 0,
+        "freshness": 7,
+        "authority": 1.5,
+        "categoryBias": 14,
+        "penalty": -3
+      },
+      "externalSignalStats": {
+        "searchScore": 0,
+        "socialScore": 0,
+        "searchAvailable": false,
+        "socialAvailable": false
+      },
+      "internalSignalStats": {
+        "browseMatchCount": 1,
+        "archiveMatchCount": 1,
+        "repeatedAppearanceScore": 24,
+        "crossCategoryScore": 100,
+        "archiveHeatScore": 100,
+        "internalSearchScore": 50.6,
+        "internalSocialScore": 65.8
+      },
+      "externalSignalErrors": [
+        "search:http 429 Too Many Requests",
+        "reddit:http 403 Blocked",
+        "bluesky:http 403 Forbidden"
+      ]
+    },
+    {
+      "clusterId": "today-cluster-30",
+      "title": "新海誠監督の新作アニメ『窓』の制作発表会見が公開。「これまでの新海作品の中でもっとも壮大なストーリーになる」とコメント。また、自身と近い年齢であるヒロインの父は甘やかしがちだとして、「ひどいめにあう」と予告",
       "category": "anime",
       "categories": [
         "anime",
-        "entertainment",
-        "general",
-        "manga",
-        "sns",
-        "net-culture"
+        "games",
+        "net-culture",
+        "general"
       ],
-      "buzzScore": 78.1,
-      "confidence": 0.62,
-      "articleCount": 10,
-      "sourceCount": 4,
-      "uniqueDomainCount": 4,
+      "buzzScore": 70.2,
+      "confidence": 0.42,
+      "articleCount": 2,
+      "sourceCount": 1,
+      "uniqueDomainCount": 1,
       "whyRanked": [
-        "主要4媒体で同一話題を確認",
+        "直近数時間で関連記事が増加",
         "既存トレンド指標でも反応が強い"
       ],
       "scoreBreakdown": {
-        "coverage": 18,
-        "sourceDiversity": 9.3,
-        "trend": 15.6,
-        "internetNativeBoost": 0,
-        "search": 3.4,
-        "social": 7.2,
+        "coverage": 3.6,
+        "sourceDiversity": 2.3,
+        "trend": 17.4,
+        "internetNativeBoost": 8,
+        "search": 5.5,
+        "social": 7,
+        "velocity": 5.3,
+        "freshness": 8.5,
+        "authority": 1.5,
+        "categoryBias": 14,
+        "penalty": -3
+      },
+      "externalSignalStats": {
+        "searchScore": 0,
+        "socialScore": 0,
+        "searchAvailable": false,
+        "socialAvailable": false
+      },
+      "internalSignalStats": {
+        "browseMatchCount": 1,
+        "archiveMatchCount": 1,
+        "repeatedAppearanceScore": 24,
+        "crossCategoryScore": 80,
+        "archiveHeatScore": 79,
+        "internalSearchScore": 43.3,
+        "internalSocialScore": 54.8
+      },
+      "externalSignalErrors": [
+        "search:http 429 Too Many Requests",
+        "reddit:http 403 Blocked",
+        "bluesky:http 403 Forbidden"
+      ]
+    },
+    {
+      "clusterId": "today-cluster-528",
+      "title": "【警察会見速報中】“私的訓練”死亡事件 5人を傷害容疑で逮捕",
+      "category": "crime",
+      "categories": [
+        "crime",
+        "general",
+        "sns",
+        "net-culture"
+      ],
+      "buzzScore": 70.1,
+      "confidence": 0.55,
+      "articleCount": 9,
+      "sourceCount": 2,
+      "uniqueDomainCount": 2,
+      "whyRanked": [
+        "既存トレンド指標でも反応が強い"
+      ],
+      "scoreBreakdown": {
+        "coverage": 16.2,
+        "sourceDiversity": 4.7,
+        "trend": 18,
+        "internetNativeBoost": 8,
+        "search": 3.9,
+        "social": 5.8,
         "velocity": 0,
         "freshness": 7,
-        "authority": 3.5,
-        "categoryBias": 14,
+        "authority": 2.5,
+        "categoryBias": 4,
         "penalty": 0
       },
       "externalSignalStats": {
@@ -104,10 +206,10 @@
         "browseMatchCount": 0,
         "archiveMatchCount": 1,
         "repeatedAppearanceScore": 3,
-        "crossCategoryScore": 100,
-        "archiveHeatScore": 71,
-        "internalSearchScore": 26.8,
-        "internalSocialScore": 56.4
+        "crossCategoryScore": 80,
+        "archiveHeatScore": 82,
+        "internalSearchScore": 30.7,
+        "internalSocialScore": 45.4
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",
@@ -116,144 +218,36 @@
       ]
     },
     {
-      "clusterId": "today-cluster-12",
-      "title": "【人気】AI兵士を指揮して戦うミリタリーRTS『Defilade』がSteam同接「1万6000人」超えを記録し注目集める。レビューも“非常に好評”",
-      "category": "games",
-      "categories": [
-        "games",
-        "game-features",
-        "net-culture",
-        "entertainment",
-        "general"
-      ],
-      "buzzScore": 78,
-      "confidence": 0.48,
-      "articleCount": 2,
-      "sourceCount": 1,
-      "uniqueDomainCount": 1,
-      "whyRanked": [
-        "直近数時間で関連記事が増加",
-        "既存トレンド指標でも反応が強い",
-        "海外SNSでも関連投稿が増加"
-      ],
-      "scoreBreakdown": {
-        "coverage": 3.6,
-        "sourceDiversity": 2.3,
-        "trend": 18.9,
-        "internetNativeBoost": 8,
-        "search": 5.8,
-        "social": 8.4,
-        "velocity": 8.3,
-        "freshness": 10,
-        "authority": 1.5,
-        "categoryBias": 14,
-        "penalty": -3
-      },
-      "externalSignalStats": {
-        "searchScore": 0,
-        "socialScore": 0,
-        "searchAvailable": false,
-        "socialAvailable": false
-      },
-      "internalSignalStats": {
-        "browseMatchCount": 1,
-        "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 24,
-        "crossCategoryScore": 100,
-        "archiveHeatScore": 86,
-        "internalSearchScore": 45.7,
-        "internalSocialScore": 65.8
-      },
-      "externalSignalErrors": [
-        "search:http 429 Too Many Requests",
-        "reddit:http 403 Blocked",
-        "bluesky:http 403 Forbidden"
-      ]
-    },
-    {
-      "clusterId": "today-cluster-14",
-      "title": "新海誠監督の新作映画『窓』2027年公開　数億キロ、数千年にわたる少女たちの物語",
+      "clusterId": "today-cluster-1105",
+      "title": "『みどりのマキバオー』新作アニメ制作決定　原作者 つの丸も「ていうか新作って何？」と困惑",
       "category": "anime",
       "categories": [
         "anime",
         "entertainment",
-        "sns",
-        "net-culture",
-        "general"
-      ],
-      "buzzScore": 76.4,
-      "confidence": 0.46,
-      "articleCount": 2,
-      "sourceCount": 1,
-      "uniqueDomainCount": 1,
-      "whyRanked": [
-        "直近数時間で関連記事が増加",
-        "既存トレンド指標でも反応が強い",
-        "海外SNSでも関連投稿が増加"
-      ],
-      "scoreBreakdown": {
-        "coverage": 3.6,
-        "sourceDiversity": 2.3,
-        "trend": 17.6,
-        "internetNativeBoost": 8,
-        "search": 5.6,
-        "social": 8.4,
-        "velocity": 8.3,
-        "freshness": 10,
-        "authority": 1.5,
-        "categoryBias": 14,
-        "penalty": -3
-      },
-      "externalSignalStats": {
-        "searchScore": 0,
-        "socialScore": 0,
-        "searchAvailable": false,
-        "socialAvailable": false
-      },
-      "internalSignalStats": {
-        "browseMatchCount": 1,
-        "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 24,
-        "crossCategoryScore": 100,
-        "archiveHeatScore": 80,
-        "internalSearchScore": 43.6,
-        "internalSocialScore": 65.8
-      },
-      "externalSignalErrors": [
-        "search:http 429 Too Many Requests",
-        "reddit:http 403 Blocked",
-        "bluesky:http 403 Forbidden"
-      ]
-    },
-    {
-      "clusterId": "today-cluster-760",
-      "title": "【公式】水曜日のダウンタウン「名探偵津田」× SCRAP『名探偵〇〇』-友達を津田にするドッキリキット-",
-      "category": "entertainment",
-      "categories": [
-        "entertainment",
         "general",
+        "manga",
         "sns",
         "net-culture"
       ],
-      "buzzScore": 68.4,
-      "confidence": 0.37,
-      "articleCount": 2,
-      "sourceCount": 2,
-      "uniqueDomainCount": 2,
+      "buzzScore": 66.7,
+      "confidence": 0.51,
+      "articleCount": 6,
+      "sourceCount": 4,
+      "uniqueDomainCount": 4,
       "whyRanked": [
-        "既存トレンド指標でも反応が強い",
-        "アーカイブ上でも近い話題が連続出現"
+        "主要4媒体で同一話題を確認",
+        "既存トレンド指標でも反応が強い"
       ],
       "scoreBreakdown": {
-        "coverage": 3.6,
-        "sourceDiversity": 4.7,
-        "trend": 18,
-        "internetNativeBoost": 8,
-        "search": 4.4,
-        "social": 6.2,
+        "coverage": 10.8,
+        "sourceDiversity": 9.3,
+        "trend": 14.7,
+        "internetNativeBoost": 0,
+        "search": 3.1,
+        "social": 7.1,
         "velocity": 0,
-        "freshness": 7,
-        "authority": 2.5,
+        "freshness": 5.5,
+        "authority": 2,
         "categoryBias": 14,
         "penalty": 0
       },
@@ -265,12 +259,12 @@
       },
       "internalSignalStats": {
         "browseMatchCount": 0,
-        "archiveMatchCount": 2,
-        "repeatedAppearanceScore": 9,
-        "crossCategoryScore": 80,
-        "archiveHeatScore": 82,
-        "internalSearchScore": 34.6,
-        "internalSocialScore": 48.1
+        "archiveMatchCount": 1,
+        "repeatedAppearanceScore": 1.8,
+        "crossCategoryScore": 100,
+        "archiveHeatScore": 67,
+        "internalSearchScore": 24.6,
+        "internalSocialScore": 55.8
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",

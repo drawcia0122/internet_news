@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-16T18:55:23.058Z",
+  "generatedAt": "2026-12-17T00:56:55.784Z",
   "fallbackUsed": false,
-  "selectedClusterId": "today-cluster-20",
+  "selectedClusterId": "today-cluster-63",
   "selectedTitle": "『みどりのマキバオー』新作アニメ制作決定　原作者 つの丸も「ていうか新作って何？」と困惑",
   "candidates": [
     {
-      "clusterId": "today-cluster-20",
+      "clusterId": "today-cluster-63",
       "title": "『みどりのマキバオー』新作アニメ制作決定　原作者 つの丸も「ていうか新作って何？」と困惑",
       "category": "anime",
       "categories": [
@@ -16,9 +16,9 @@
         "sns",
         "net-culture"
       ],
-      "buzzScore": 78.5,
-      "confidence": 0.61,
-      "articleCount": 8,
+      "buzzScore": 77.3,
+      "confidence": 0.62,
+      "articleCount": 9,
       "sourceCount": 4,
       "uniqueDomainCount": 4,
       "whyRanked": [
@@ -27,14 +27,14 @@
         "海外SNSでも関連投稿が増加"
       ],
       "scoreBreakdown": {
-        "coverage": 14.4,
+        "coverage": 16.2,
         "sourceDiversity": 9.3,
-        "trend": 16.5,
+        "trend": 15.6,
         "internetNativeBoost": 0,
-        "search": 5.4,
-        "social": 8.4,
+        "search": 4.9,
+        "social": 8.3,
         "velocity": 0,
-        "freshness": 7,
+        "freshness": 5.5,
         "authority": 3.5,
         "categoryBias": 14,
         "penalty": 0
@@ -48,11 +48,11 @@
       "internalSignalStats": {
         "browseMatchCount": 1,
         "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 24,
+        "repeatedAppearanceScore": 21,
         "crossCategoryScore": 100,
-        "archiveHeatScore": 75,
-        "internalSearchScore": 41.9,
-        "internalSocialScore": 65.8
+        "archiveHeatScore": 71,
+        "internalSearchScore": 38.5,
+        "internalSocialScore": 64.5
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",
@@ -61,35 +61,34 @@
       ]
     },
     {
-      "clusterId": "today-cluster-4",
-      "title": "あの「名探偵津田」を再現できるSCRAPのミステリーキット『名探偵○○』が登場！何も知らないあいつを“名探偵”に仕立て上げろ",
+      "clusterId": "today-cluster-11",
+      "title": "『ロックマン: デュアル オーバーライド』2027年4月23月発売決定！！ロックマンとブルース、2人の主人公で挑むシリーズ40周年記念作",
       "category": "games",
       "categories": [
         "games",
-        "entertainment",
         "net-culture",
         "general"
       ],
-      "buzzScore": 65.5,
-      "confidence": 0.37,
-      "articleCount": 2,
-      "sourceCount": 1,
-      "uniqueDomainCount": 1,
+      "buzzScore": 65.3,
+      "confidence": 0.48,
+      "articleCount": 3,
+      "sourceCount": 2,
+      "uniqueDomainCount": 2,
       "whyRanked": [
-        "既存トレンド指標でも反応が強い"
+        "直近数時間で関連記事が増加"
       ],
       "scoreBreakdown": {
-        "coverage": 3.6,
-        "sourceDiversity": 2.3,
-        "trend": 19.1,
-        "internetNativeBoost": 8,
-        "search": 5.9,
-        "social": 7,
-        "velocity": 0,
-        "freshness": 7,
-        "authority": 1.5,
+        "coverage": 5.4,
+        "sourceDiversity": 4.7,
+        "trend": 13.4,
+        "internetNativeBoost": 0,
+        "search": 4.7,
+        "social": 5.6,
+        "velocity": 8,
+        "freshness": 8.5,
+        "authority": 1,
         "categoryBias": 14,
-        "penalty": -3
+        "penalty": 0
       },
       "externalSignalStats": {
         "searchScore": 0,
@@ -101,10 +100,62 @@
         "browseMatchCount": 1,
         "archiveMatchCount": 1,
         "repeatedAppearanceScore": 24,
+        "crossCategoryScore": 60,
+        "archiveHeatScore": 61,
+        "internalSearchScore": 37,
+        "internalSocialScore": 43.8
+      },
+      "externalSignalErrors": [
+        "search:http 429 Too Many Requests",
+        "reddit:http 403 Blocked",
+        "bluesky:http 403 Forbidden"
+      ]
+    },
+    {
+      "clusterId": "today-cluster-1235",
+      "title": "ネットミーム「ラーメン三銃士を連れてきたよ」の元ネタに迫る",
+      "category": "net-culture",
+      "categories": [
+        "net-culture",
+        "sns",
+        "manga",
+        "general"
+      ],
+      "buzzScore": 64.7,
+      "confidence": 0.36,
+      "articleCount": 2,
+      "sourceCount": 2,
+      "uniqueDomainCount": 2,
+      "whyRanked": [
+        "既存トレンド指標でも反応が強い"
+      ],
+      "scoreBreakdown": {
+        "coverage": 3.6,
+        "sourceDiversity": 4.7,
+        "trend": 18.5,
+        "internetNativeBoost": 8,
+        "search": 4.1,
+        "social": 5.9,
+        "velocity": 0,
+        "freshness": 3.5,
+        "authority": 2.5,
+        "categoryBias": 14,
+        "penalty": 0
+      },
+      "externalSignalStats": {
+        "searchScore": 0,
+        "socialScore": 0,
+        "searchAvailable": false,
+        "socialAvailable": false
+      },
+      "internalSignalStats": {
+        "browseMatchCount": 0,
+        "archiveMatchCount": 1,
+        "repeatedAppearanceScore": 4.2,
         "crossCategoryScore": 80,
-        "archiveHeatScore": 87,
-        "internalSearchScore": 46.1,
-        "internalSocialScore": 54.8
+        "archiveHeatScore": 84,
+        "internalSearchScore": 32.1,
+        "internalSocialScore": 45.9
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",
@@ -113,87 +164,33 @@
       ]
     },
     {
-      "clusterId": "today-cluster-54",
-      "title": "TVアニメ『みどりのマキバオー』新作アニメーションの制作が決定。TVアニメ30周年を記念して、2027年春に公開予定",
-      "category": "anime",
+      "clusterId": "today-cluster-428",
+      "title": "火災報知器の点検業者に「置物かと思った」と言われた猫→120万表示の姿に「これは仕方ない」「疲れが吹き飛びました」",
+      "category": "sns",
       "categories": [
-        "anime",
-        "games",
-        "entertainment",
-        "net-culture",
         "sns",
-        "general"
-      ],
-      "buzzScore": 64.3,
-      "confidence": 0.36,
-      "articleCount": 2,
-      "sourceCount": 1,
-      "uniqueDomainCount": 1,
-      "whyRanked": [
-        "既存トレンド指標でも反応が強い",
-        "海外SNSでも関連投稿が増加"
-      ],
-      "scoreBreakdown": {
-        "coverage": 3.6,
-        "sourceDiversity": 2.3,
-        "trend": 18.3,
-        "internetNativeBoost": 8,
-        "search": 5.7,
-        "social": 8.4,
-        "velocity": 0,
-        "freshness": 5.5,
-        "authority": 1.5,
-        "categoryBias": 14,
-        "penalty": -3
-      },
-      "externalSignalStats": {
-        "searchScore": 0,
-        "socialScore": 0,
-        "searchAvailable": false,
-        "socialAvailable": false
-      },
-      "internalSignalStats": {
-        "browseMatchCount": 1,
-        "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 24,
-        "crossCategoryScore": 100,
-        "archiveHeatScore": 83,
-        "internalSearchScore": 44.7,
-        "internalSocialScore": 65.8
-      },
-      "externalSignalErrors": [
-        "search:http 429 Too Many Requests",
-        "reddit:http 403 Blocked",
-        "bluesky:http 403 Forbidden"
-      ]
-    },
-    {
-      "clusterId": "today-cluster-41",
-      "title": "【公式】水曜日のダウンタウン「名探偵津田」× SCRAP『名探偵〇〇』-友達を津田にするドッキリキット-",
-      "category": "entertainment",
-      "categories": [
         "entertainment",
-        "sns",
         "net-culture",
         "general"
       ],
-      "buzzScore": 64.2,
-      "confidence": 0.36,
-      "articleCount": 2,
+      "buzzScore": 64,
+      "confidence": 0.35,
+      "articleCount": 1,
       "sourceCount": 1,
       "uniqueDomainCount": 1,
       "whyRanked": [
+        "直近数時間で関連記事が増加",
         "既存トレンド指標でも反応が強い"
       ],
       "scoreBreakdown": {
-        "coverage": 3.6,
+        "coverage": 1.8,
         "sourceDiversity": 2.3,
         "trend": 18,
         "internetNativeBoost": 8,
-        "search": 5.7,
-        "social": 7,
-        "velocity": 0,
-        "freshness": 7,
+        "search": 4.2,
+        "social": 6,
+        "velocity": 2.7,
+        "freshness": 8.5,
         "authority": 1.5,
         "categoryBias": 14,
         "penalty": -3
@@ -205,13 +202,13 @@
         "socialAvailable": false
       },
       "internalSignalStats": {
-        "browseMatchCount": 1,
+        "browseMatchCount": 0,
         "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 24,
+        "repeatedAppearanceScore": 6,
         "crossCategoryScore": 80,
         "archiveHeatScore": 82,
-        "internalSearchScore": 44.3,
-        "internalSocialScore": 54.8
+        "internalSearchScore": 32.6,
+        "internalSocialScore": 46.7
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",
@@ -220,8 +217,8 @@
       ]
     },
     {
-      "clusterId": "today-cluster-69",
-      "title": "あおぎり高校とSuperGroupiesがコラボ発表　千代浦蝶美、ぷわぷわぽぷら、月赴ゐぶきの解釈一致なアイテムに注目",
+      "clusterId": "today-cluster-325",
+      "title": "息子「母の手芸が趣味レベルではないと思うのですが」→圧巻の光景が610万表示「いや、あの、売って??」「うわわ」　投稿者に聞いた",
       "category": "entertainment",
       "categories": [
         "entertainment",
@@ -229,23 +226,24 @@
         "net-culture",
         "general"
       ],
-      "buzzScore": 63.4,
-      "confidence": 0.36,
-      "articleCount": 2,
+      "buzzScore": 63.2,
+      "confidence": 0.34,
+      "articleCount": 1,
       "sourceCount": 1,
       "uniqueDomainCount": 1,
       "whyRanked": [
+        "直近数時間で関連記事が増加",
         "既存トレンド指標でも反応が強い"
       ],
       "scoreBreakdown": {
-        "coverage": 3.6,
+        "coverage": 1.8,
         "sourceDiversity": 2.3,
-        "trend": 18.7,
+        "trend": 17.4,
         "internetNativeBoost": 8,
-        "search": 5.8,
-        "social": 7,
-        "velocity": 0,
-        "freshness": 5.5,
+        "search": 4,
+        "social": 6,
+        "velocity": 2.7,
+        "freshness": 8.5,
         "authority": 1.5,
         "categoryBias": 14,
         "penalty": -3
@@ -257,13 +255,13 @@
         "socialAvailable": false
       },
       "internalSignalStats": {
-        "browseMatchCount": 1,
+        "browseMatchCount": 0,
         "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 24,
+        "repeatedAppearanceScore": 6,
         "crossCategoryScore": 80,
-        "archiveHeatScore": 85,
-        "internalSearchScore": 45.3,
-        "internalSocialScore": 54.8
+        "archiveHeatScore": 79,
+        "internalSearchScore": 31.6,
+        "internalSocialScore": 46.7
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-17T14:27:02.645Z",
+  "checkedAt": "2026-12-17T19:28:46.022Z",
   "status": "warning",
   "thresholds": {
     "staleHours": 3,
@@ -14,57 +14,57 @@
     {
       "name": "trend",
       "status": "ok",
-      "startedAt": "2026-12-17T14:14:33.558Z",
-      "completedAt": "2026-12-17T14:16:59.341Z"
+      "startedAt": "2026-12-17T19:17:20.961Z",
+      "completedAt": "2026-12-17T19:19:47.551Z"
     },
     {
       "name": "events",
       "status": "ok",
-      "startedAt": "2026-12-17T14:16:59.342Z",
-      "completedAt": "2026-12-17T14:17:10.957Z"
+      "startedAt": "2026-12-17T19:19:47.552Z",
+      "completedAt": "2026-12-17T19:19:59.715Z"
     },
     {
       "name": "adult",
-      "status": "ok",
-      "startedAt": "2026-12-17T14:17:10.982Z",
-      "completedAt": "2026-12-17T14:17:31.191Z"
+      "status": "retained",
+      "startedAt": "2026-12-17T19:19:59.741Z",
+      "completedAt": "2026-12-17T19:20:16.803Z"
     },
     {
       "name": "today-internet",
       "status": "ok",
-      "startedAt": "2026-12-17T14:17:31.209Z",
-      "completedAt": "2026-12-17T14:22:45.868Z"
+      "startedAt": "2026-12-17T19:20:16.830Z",
+      "completedAt": "2026-12-17T19:25:13.097Z"
     },
     {
       "name": "thumbnail-repair",
       "status": "ok",
-      "startedAt": "2026-12-17T14:22:46.055Z",
-      "completedAt": "2026-12-17T14:26:59.646Z"
+      "startedAt": "2026-12-17T19:25:13.260Z",
+      "completedAt": "2026-12-17T19:28:42.938Z"
     },
     {
       "name": "game-sale-offers",
       "status": "ok",
-      "startedAt": "2026-12-17T14:26:59.647Z",
-      "completedAt": "2026-12-17T14:26:59.663Z"
+      "startedAt": "2026-12-17T19:28:42.939Z",
+      "completedAt": "2026-12-17T19:28:42.953Z"
     },
     {
       "name": "matome",
       "status": "ok",
-      "startedAt": "2026-12-17T14:26:59.663Z",
-      "completedAt": "2026-12-17T14:27:02.321Z"
+      "startedAt": "2026-12-17T19:28:42.954Z",
+      "completedAt": "2026-12-17T19:28:45.683Z"
     }
   ],
   "datasets": {
     "trend-topics.json": {
       "file": "trend-topics.json",
       "valid": true,
-      "generatedAt": "2026-12-17T14:14:33.607Z",
+      "generatedAt": "2026-12-17T19:17:21.009Z",
       "itemCount": 180,
       "thumbnailCount": 177,
       "thumbnailCoverage": 0.9833333333333333,
       "activeItemCount": 180,
       "activeThumbnailCoverage": 0.9833333333333333,
-      "fetchedCount": 2498,
+      "fetchedCount": 2497,
       "stale": false,
       "issues": [
         {
@@ -79,12 +79,12 @@
     "trend-topics-archive.json": {
       "file": "trend-topics-archive.json",
       "valid": true,
-      "generatedAt": "2026-12-17T14:14:33.607Z",
+      "generatedAt": "2026-12-17T19:17:21.009Z",
       "itemCount": 5200,
-      "thumbnailCount": 1487,
-      "thumbnailCoverage": 0.2859615384615385,
+      "thumbnailCount": 1512,
+      "thumbnailCoverage": 0.2907692307692308,
       "activeItemCount": 5200,
-      "activeThumbnailCoverage": 0.2859615384615385,
+      "activeThumbnailCoverage": 0.2907692307692308,
       "fetchedCount": null,
       "stale": false,
       "issues": [],
@@ -93,12 +93,12 @@
     "trend-topics-browse.json": {
       "file": "trend-topics-browse.json",
       "valid": true,
-      "generatedAt": "2026-12-17T14:14:33.607Z",
-      "itemCount": 494,
-      "thumbnailCount": 483,
-      "thumbnailCoverage": 0.9777327935222672,
-      "activeItemCount": 494,
-      "activeThumbnailCoverage": 0.9777327935222672,
+      "generatedAt": "2026-12-17T19:17:21.009Z",
+      "itemCount": 496,
+      "thumbnailCount": 433,
+      "thumbnailCoverage": 0.8729838709677419,
+      "activeItemCount": 496,
+      "activeThumbnailCoverage": 0.8729838709677419,
       "fetchedCount": null,
       "stale": false,
       "issues": [],
@@ -107,12 +107,12 @@
     "news-archive.json": {
       "file": "news-archive.json",
       "valid": true,
-      "generatedAt": "2026-12-17T14:14:33.607Z",
+      "generatedAt": "2026-12-17T19:17:21.009Z",
       "itemCount": 1500,
-      "thumbnailCount": 1074,
-      "thumbnailCoverage": 0.716,
+      "thumbnailCount": 1080,
+      "thumbnailCoverage": 0.72,
       "activeItemCount": 1500,
-      "activeThumbnailCoverage": 0.716,
+      "activeThumbnailCoverage": 0.72,
       "fetchedCount": null,
       "stale": false,
       "issues": [],
@@ -121,12 +121,12 @@
     "home-news.json": {
       "file": "home-news.json",
       "valid": true,
-      "generatedAt": "2026-12-17T14:14:33.607Z",
+      "generatedAt": "2026-12-17T19:17:21.009Z",
       "itemCount": 20,
-      "thumbnailCount": 18,
-      "thumbnailCoverage": 0.9,
+      "thumbnailCount": 19,
+      "thumbnailCoverage": 0.95,
       "activeItemCount": 20,
-      "activeThumbnailCoverage": 0.9,
+      "activeThumbnailCoverage": 0.95,
       "fetchedCount": null,
       "stale": false,
       "issues": [],
@@ -135,12 +135,12 @@
     "home-topics.json": {
       "file": "home-topics.json",
       "valid": true,
-      "generatedAt": "2026-12-17T14:14:33.607Z",
+      "generatedAt": "2026-12-17T19:17:21.009Z",
       "itemCount": 30,
-      "thumbnailCount": 16,
-      "thumbnailCoverage": 0.5333333333333333,
+      "thumbnailCount": 17,
+      "thumbnailCoverage": 0.5666666666666667,
       "activeItemCount": 30,
-      "activeThumbnailCoverage": 0.5333333333333333,
+      "activeThumbnailCoverage": 0.5666666666666667,
       "fetchedCount": null,
       "stale": false,
       "issues": [],
@@ -149,7 +149,7 @@
     "daily-brief.json": {
       "file": "daily-brief.json",
       "valid": true,
-      "generatedAt": "2026-12-17T14:14:33.607Z",
+      "generatedAt": "2026-12-17T19:17:21.009Z",
       "itemCount": 10,
       "thumbnailCount": 9,
       "thumbnailCoverage": 0.9,
@@ -163,11 +163,11 @@
     "adult-news.json": {
       "file": "adult-news.json",
       "valid": true,
-      "generatedAt": "2026-12-17T14:14:33.607Z",
-      "itemCount": 4,
-      "thumbnailCount": 4,
+      "generatedAt": "2026-12-17T19:17:21.009Z",
+      "itemCount": 3,
+      "thumbnailCount": 3,
       "thumbnailCoverage": 1,
-      "activeItemCount": 4,
+      "activeItemCount": 3,
       "activeThumbnailCoverage": 1,
       "fetchedCount": null,
       "stale": false,
@@ -177,12 +177,12 @@
     "home-news-page-10.json": {
       "file": "home-news-page-10.json",
       "valid": true,
-      "generatedAt": "2026-12-17T14:14:33.607Z",
+      "generatedAt": "2026-12-17T19:17:21.009Z",
       "itemCount": 100,
-      "thumbnailCount": 82,
-      "thumbnailCoverage": 0.82,
+      "thumbnailCount": 78,
+      "thumbnailCoverage": 0.78,
       "activeItemCount": 100,
-      "activeThumbnailCoverage": 0.82,
+      "activeThumbnailCoverage": 0.78,
       "fetchedCount": null,
       "stale": false,
       "issues": [],
@@ -191,12 +191,12 @@
     "home-news-page-11.json": {
       "file": "home-news-page-11.json",
       "valid": true,
-      "generatedAt": "2026-12-17T14:14:33.607Z",
+      "generatedAt": "2026-12-17T19:17:21.009Z",
       "itemCount": 100,
-      "thumbnailCount": 75,
-      "thumbnailCoverage": 0.75,
+      "thumbnailCount": 80,
+      "thumbnailCoverage": 0.8,
       "activeItemCount": 100,
-      "activeThumbnailCoverage": 0.75,
+      "activeThumbnailCoverage": 0.8,
       "fetchedCount": null,
       "stale": false,
       "issues": [],
@@ -205,12 +205,12 @@
     "home-news-page-12.json": {
       "file": "home-news-page-12.json",
       "valid": true,
-      "generatedAt": "2026-12-17T14:14:33.607Z",
+      "generatedAt": "2026-12-17T19:17:21.009Z",
       "itemCount": 100,
-      "thumbnailCount": 86,
-      "thumbnailCoverage": 0.86,
+      "thumbnailCount": 88,
+      "thumbnailCoverage": 0.88,
       "activeItemCount": 100,
-      "activeThumbnailCoverage": 0.86,
+      "activeThumbnailCoverage": 0.88,
       "fetchedCount": null,
       "stale": false,
       "issues": [],
@@ -219,7 +219,7 @@
     "home-news-page-13.json": {
       "file": "home-news-page-13.json",
       "valid": true,
-      "generatedAt": "2026-12-17T14:14:33.607Z",
+      "generatedAt": "2026-12-17T19:17:21.009Z",
       "itemCount": 100,
       "thumbnailCount": 99,
       "thumbnailCoverage": 0.99,
@@ -233,12 +233,12 @@
     "home-news-page-14.json": {
       "file": "home-news-page-14.json",
       "valid": true,
-      "generatedAt": "2026-12-17T14:14:33.607Z",
+      "generatedAt": "2026-12-17T19:17:21.009Z",
       "itemCount": 100,
-      "thumbnailCount": 94,
-      "thumbnailCoverage": 0.94,
+      "thumbnailCount": 98,
+      "thumbnailCoverage": 0.98,
       "activeItemCount": 100,
-      "activeThumbnailCoverage": 0.94,
+      "activeThumbnailCoverage": 0.98,
       "fetchedCount": null,
       "stale": false,
       "issues": [],
@@ -247,12 +247,12 @@
     "home-news-page-15.json": {
       "file": "home-news-page-15.json",
       "valid": true,
-      "generatedAt": "2026-12-17T14:14:33.607Z",
+      "generatedAt": "2026-12-17T19:17:21.009Z",
       "itemCount": 100,
-      "thumbnailCount": 87,
-      "thumbnailCoverage": 0.87,
+      "thumbnailCount": 95,
+      "thumbnailCoverage": 0.95,
       "activeItemCount": 100,
-      "activeThumbnailCoverage": 0.87,
+      "activeThumbnailCoverage": 0.95,
       "fetchedCount": null,
       "stale": false,
       "issues": [],
@@ -261,12 +261,12 @@
     "home-news-page-16.json": {
       "file": "home-news-page-16.json",
       "valid": true,
-      "generatedAt": "2026-12-17T14:14:33.607Z",
+      "generatedAt": "2026-12-17T19:17:21.009Z",
       "itemCount": 51,
-      "thumbnailCount": 37,
-      "thumbnailCoverage": 0.7254901960784313,
+      "thumbnailCount": 49,
+      "thumbnailCoverage": 0.9607843137254902,
       "activeItemCount": 51,
-      "activeThumbnailCoverage": 0.7254901960784313,
+      "activeThumbnailCoverage": 0.9607843137254902,
       "fetchedCount": null,
       "stale": false,
       "issues": [],
@@ -275,12 +275,12 @@
     "home-news-page-2.json": {
       "file": "home-news-page-2.json",
       "valid": true,
-      "generatedAt": "2026-12-17T14:14:33.607Z",
+      "generatedAt": "2026-12-17T19:17:21.009Z",
       "itemCount": 100,
-      "thumbnailCount": 65,
-      "thumbnailCoverage": 0.65,
+      "thumbnailCount": 77,
+      "thumbnailCoverage": 0.77,
       "activeItemCount": 100,
-      "activeThumbnailCoverage": 0.65,
+      "activeThumbnailCoverage": 0.77,
       "fetchedCount": null,
       "stale": false,
       "issues": [],
@@ -289,12 +289,12 @@
     "home-news-page-3.json": {
       "file": "home-news-page-3.json",
       "valid": true,
-      "generatedAt": "2026-12-17T14:14:33.607Z",
+      "generatedAt": "2026-12-17T19:17:21.009Z",
       "itemCount": 100,
-      "thumbnailCount": 78,
-      "thumbnailCoverage": 0.78,
+      "thumbnailCount": 79,
+      "thumbnailCoverage": 0.79,
       "activeItemCount": 100,
-      "activeThumbnailCoverage": 0.78,
+      "activeThumbnailCoverage": 0.79,
       "fetchedCount": null,
       "stale": false,
       "issues": [],
@@ -303,12 +303,12 @@
     "home-news-page-4.json": {
       "file": "home-news-page-4.json",
       "valid": true,
-      "generatedAt": "2026-12-17T14:14:33.607Z",
+      "generatedAt": "2026-12-17T19:17:21.009Z",
       "itemCount": 100,
-      "thumbnailCount": 87,
-      "thumbnailCoverage": 0.87,
+      "thumbnailCount": 82,
+      "thumbnailCoverage": 0.82,
       "activeItemCount": 100,
-      "activeThumbnailCoverage": 0.87,
+      "activeThumbnailCoverage": 0.82,
       "fetchedCount": null,
       "stale": false,
       "issues": [],
@@ -317,12 +317,12 @@
     "home-news-page-5.json": {
       "file": "home-news-page-5.json",
       "valid": true,
-      "generatedAt": "2026-12-17T14:14:33.607Z",
+      "generatedAt": "2026-12-17T19:17:21.009Z",
       "itemCount": 100,
-      "thumbnailCount": 97,
-      "thumbnailCoverage": 0.97,
+      "thumbnailCount": 93,
+      "thumbnailCoverage": 0.93,
       "activeItemCount": 100,
-      "activeThumbnailCoverage": 0.97,
+      "activeThumbnailCoverage": 0.93,
       "fetchedCount": null,
       "stale": false,
       "issues": [],
@@ -331,7 +331,7 @@
     "home-news-page-6.json": {
       "file": "home-news-page-6.json",
       "valid": true,
-      "generatedAt": "2026-12-17T14:14:33.607Z",
+      "generatedAt": "2026-12-17T19:17:21.009Z",
       "itemCount": 100,
       "thumbnailCount": 100,
       "thumbnailCoverage": 1,
@@ -345,7 +345,7 @@
     "home-news-page-7.json": {
       "file": "home-news-page-7.json",
       "valid": true,
-      "generatedAt": "2026-12-17T14:14:33.607Z",
+      "generatedAt": "2026-12-17T19:17:21.009Z",
       "itemCount": 100,
       "thumbnailCount": 98,
       "thumbnailCoverage": 0.98,
@@ -359,12 +359,12 @@
     "home-news-page-8.json": {
       "file": "home-news-page-8.json",
       "valid": true,
-      "generatedAt": "2026-12-17T14:14:33.607Z",
+      "generatedAt": "2026-12-17T19:17:21.009Z",
       "itemCount": 100,
-      "thumbnailCount": 94,
-      "thumbnailCoverage": 0.94,
+      "thumbnailCount": 96,
+      "thumbnailCoverage": 0.96,
       "activeItemCount": 100,
-      "activeThumbnailCoverage": 0.94,
+      "activeThumbnailCoverage": 0.96,
       "fetchedCount": null,
       "stale": false,
       "issues": [],
@@ -373,12 +373,12 @@
     "home-news-page-9.json": {
       "file": "home-news-page-9.json",
       "valid": true,
-      "generatedAt": "2026-12-17T14:14:33.607Z",
+      "generatedAt": "2026-12-17T19:17:21.009Z",
       "itemCount": 100,
-      "thumbnailCount": 78,
-      "thumbnailCoverage": 0.78,
+      "thumbnailCount": 85,
+      "thumbnailCoverage": 0.85,
       "activeItemCount": 100,
-      "activeThumbnailCoverage": 0.78,
+      "activeThumbnailCoverage": 0.85,
       "fetchedCount": null,
       "stale": false,
       "issues": [],
@@ -387,7 +387,7 @@
     "events.json": {
       "file": "events.json",
       "valid": true,
-      "generatedAt": "2026-12-17T14:16:59.345Z",
+      "generatedAt": "2026-12-17T19:19:47.554Z",
       "itemCount": 64,
       "thumbnailCount": 56,
       "thumbnailCoverage": 0.875,
@@ -415,9 +415,9 @@
       "activeItemCount": 42,
       "activeThumbnailCoverage": 1,
       "fetchedCount": null,
-      "stale": false,
+      "stale": true,
       "issues": [],
-      "retained": false
+      "retained": true
     },
     "adult-trends-archive.json": {
       "file": "adult-trends-archive.json",
@@ -429,9 +429,9 @@
       "activeItemCount": 3796,
       "activeThumbnailCoverage": 1,
       "fetchedCount": null,
-      "stale": false,
+      "stale": true,
       "issues": [],
-      "retained": false
+      "retained": true
     },
     "adult-features.json": {
       "file": "adult-features.json",
@@ -443,14 +443,21 @@
       "activeItemCount": 4,
       "activeThumbnailCoverage": 1,
       "fetchedCount": null,
-      "stale": false,
-      "issues": [],
-      "retained": false
+      "stale": true,
+      "issues": [
+        {
+          "code": "invalid_timestamp",
+          "file": "adult-features.json",
+          "severity": "error",
+          "message": "adult-features.json: missing, invalid or future generation timestamp"
+        }
+      ],
+      "retained": true
     },
     "today-internet.json": {
       "file": "today-internet.json",
       "valid": true,
-      "generatedAt": "2026-12-17T14:17:31.431Z",
+      "generatedAt": "2026-12-17T19:20:17.045Z",
       "itemCount": 1,
       "thumbnailCount": 1,
       "thumbnailCoverage": 1,
@@ -464,7 +471,7 @@
     "game-sale-offers.json": {
       "file": "game-sale-offers.json",
       "valid": true,
-      "generatedAt": "2026-12-17T14:26:59.659Z",
+      "generatedAt": "2026-12-17T19:28:42.950Z",
       "itemCount": 0,
       "thumbnailCount": 0,
       "thumbnailCoverage": 0,
@@ -478,7 +485,7 @@
     "matome-threads.json": {
       "file": "matome-threads.json",
       "valid": true,
-      "generatedAt": "2026-12-17T14:26:59.667Z",
+      "generatedAt": "2026-12-17T19:28:42.958Z",
       "itemCount": 128,
       "thumbnailCount": 0,
       "thumbnailCoverage": 0,
@@ -495,7 +502,7 @@
       "code": "thumbnails_restored",
       "file": null,
       "severity": "warning",
-      "message": "trend: restored 365 usable thumbnail(s) for the exact same article"
+      "message": "trend: restored 381 usable thumbnail(s) for the exact same article"
     },
     {
       "code": "source_failures",
@@ -504,16 +511,22 @@
       "message": "trend-topics.json: 5/51 RSS sources failed"
     },
     {
-      "code": "thumbnail_loss",
-      "file": "home-news.json",
-      "severity": "warning",
-      "message": "home-news.json: usable thumbnail coverage fell 100% -> 45%"
-    },
-    {
       "code": "source_failures",
       "file": "events.json",
       "severity": "warning",
       "message": "events.json: 2 source(s) failed; source-level fallback may be in use"
+    },
+    {
+      "code": "invalid_timestamp",
+      "file": "adult-features.json",
+      "severity": "error",
+      "message": "adult-features.json: missing, invalid or future generation timestamp"
+    },
+    {
+      "code": "previous_data_retained",
+      "file": null,
+      "severity": "warning",
+      "message": "adult: previous usable data preserved; original timestamps retained"
     }
   ]
 }

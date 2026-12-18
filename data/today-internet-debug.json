@@ -1,38 +1,34 @@
 {
-  "generatedAt": "2026-12-18T02:10:05.038Z",
+  "generatedAt": "2026-12-18T08:08:02.672Z",
   "fallbackUsed": false,
-  "selectedClusterId": "today-cluster-8",
-  "selectedTitle": "ゲーム実況者もこう、ホラーゲームで無気力な怪異役に「普段の自分がまさにそんな感じ」",
+  "selectedClusterId": "today-cluster-15",
+  "selectedTitle": "『トリッカル』に新たな謎ネットミーム「ホバッチ、グー！」爆誕。“カボチャ友達”と“バッチグー”の偶然の出会い、公式もすかさず反応",
   "candidates": [
     {
-      "clusterId": "today-cluster-8",
-      "title": "ゲーム実況者もこう、ホラーゲームで無気力な怪異役に「普段の自分がまさにそんな感じ」",
-      "category": "sns",
+      "clusterId": "today-cluster-15",
+      "title": "『トリッカル』に新たな謎ネットミーム「ホバッチ、グー！」爆誕。“カボチャ友達”と“バッチグー”の偶然の出会い、公式もすかさず反応",
+      "category": "games",
       "categories": [
-        "sns",
-        "anime",
-        "entertainment",
-        "net-culture",
         "games",
+        "net-culture",
         "general"
       ],
-      "buzzScore": 81.7,
-      "confidence": 0.5,
+      "buzzScore": 74.1,
+      "confidence": 0.47,
       "articleCount": 2,
       "sourceCount": 1,
       "uniqueDomainCount": 1,
       "whyRanked": [
         "直近数時間で関連記事が増加",
-        "既存トレンド指標でも反応が強い",
-        "海外SNSでも関連投稿が増加"
+        "既存トレンド指標でも反応が強い"
       ],
       "scoreBreakdown": {
         "coverage": 3.6,
         "sourceDiversity": 2.3,
-        "trend": 22,
+        "trend": 18,
         "internetNativeBoost": 8,
-        "search": 6.5,
-        "social": 8.4,
+        "search": 5.7,
+        "social": 5.6,
         "velocity": 8.3,
         "freshness": 10,
         "authority": 1.5,
@@ -49,10 +45,10 @@
         "browseMatchCount": 1,
         "archiveMatchCount": 1,
         "repeatedAppearanceScore": 24,
-        "crossCategoryScore": 100,
-        "archiveHeatScore": 100,
-        "internalSearchScore": 50.6,
-        "internalSocialScore": 65.8
+        "crossCategoryScore": 60,
+        "archiveHeatScore": 82,
+        "internalSearchScore": 44.3,
+        "internalSocialScore": 43.8
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",
@@ -61,87 +57,37 @@
       ]
     },
     {
-      "clusterId": "today-cluster-48",
-      "title": "『Fate/EXTRA Record』体験版が配信開始！“月の土地”が抽選で5名に当たる感想投稿キャンペーンも",
-      "category": "games",
+      "clusterId": "today-cluster-232",
+      "title": "「ゴジラ」新宿に襲来!? 短編特撮「新宿炎上」×アルペン「TIGORA」コラボランニングTシャツ登場",
+      "category": "net-culture",
       "categories": [
-        "games",
-        "entertainment",
         "net-culture",
+        "anime",
+        "entertainment",
+        "sns",
         "general"
       ],
-      "buzzScore": 69.7,
+      "buzzScore": 73.2,
       "confidence": 0.41,
-      "articleCount": 3,
-      "sourceCount": 2,
-      "uniqueDomainCount": 2,
+      "articleCount": 1,
+      "sourceCount": 1,
+      "uniqueDomainCount": 1,
       "whyRanked": [
+        "直近数時間で関連記事が増加",
         "既存トレンド指標でも反応が強い"
       ],
       "scoreBreakdown": {
-        "coverage": 5.4,
-        "sourceDiversity": 4.7,
-        "trend": 17.4,
+        "coverage": 1.8,
+        "sourceDiversity": 2.3,
+        "trend": 22,
         "internetNativeBoost": 8,
-        "search": 5.4,
-        "social": 6.9,
-        "velocity": 0,
-        "freshness": 5.5,
-        "authority": 2.5,
+        "search": 5,
+        "social": 7.4,
+        "velocity": 4.2,
+        "freshness": 10,
+        "authority": 1.5,
         "categoryBias": 14,
-        "penalty": 0
-      },
-      "externalSignalStats": {
-        "searchScore": 0,
-        "socialScore": 0,
-        "searchAvailable": false,
-        "socialAvailable": false
-      },
-      "internalSignalStats": {
-        "browseMatchCount": 1,
-        "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 22.2,
-        "crossCategoryScore": 80,
-        "archiveHeatScore": 79,
-        "internalSearchScore": 42.1,
-        "internalSocialScore": 54
-      },
-      "externalSignalErrors": [
-        "search:http 429 Too Many Requests",
-        "reddit:http 403 Blocked",
-        "bluesky:http 403 Forbidden"
-      ]
-    },
-    {
-      "clusterId": "today-cluster-313",
-      "title": "Steamウィンターセール開幕！TGA2026で新作発表『アーマード・コアVI』50%オフ、『逆転裁判123』747円で過去最安。記事では最安値更新タイトルもピックアップ",
-      "category": "games",
-      "categories": [
-        "games",
-        "general"
-      ],
-      "buzzScore": 67.5,
-      "confidence": 0.45,
-      "articleCount": 2,
-      "sourceCount": 2,
-      "uniqueDomainCount": 2,
-      "whyRanked": [
-        "直近数時間で関連記事が増加",
-        "既存トレンド指標でも反応が強い",
-        "アーカイブ上でも近い話題が連続出現"
-      ],
-      "scoreBreakdown": {
-        "coverage": 3.6,
-        "sourceDiversity": 4.7,
-        "trend": 20.2,
-        "internetNativeBoost": 8,
-        "search": 5.1,
-        "social": 3.5,
-        "velocity": 5.3,
-        "freshness": 8.5,
-        "authority": 2.5,
-        "categoryBias": 6,
-        "penalty": 0
+        "penalty": -3
       },
       "externalSignalStats": {
         "searchScore": 0,
@@ -151,12 +97,12 @@
       },
       "internalSignalStats": {
         "browseMatchCount": 0,
-        "archiveMatchCount": 2,
-        "repeatedAppearanceScore": 12,
-        "crossCategoryScore": 40,
-        "archiveHeatScore": 92,
-        "internalSearchScore": 40,
-        "internalSocialScore": 27.4
+        "archiveMatchCount": 1,
+        "repeatedAppearanceScore": 6,
+        "crossCategoryScore": 100,
+        "archiveHeatScore": 100,
+        "internalSearchScore": 38.9,
+        "internalSocialScore": 57.7
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",
@@ -165,16 +111,70 @@
       ]
     },
     {
-      "clusterId": "today-cluster-4",
-      "title": "「Steamウィンターセール」が始まったので注目タイトル120種類をピックアップして紹介してみた。全力おすすめリストを更新",
+      "clusterId": "today-cluster-362",
+      "title": "「もう色違い4枚目です」　ユニクロの“バズりセーター”がセール中！　「下腹ポッコリもちゃんと隠せます」「気づけば週末毎回着ちゃってるかも」",
+      "category": "sns",
+      "categories": [
+        "sns",
+        "net-culture",
+        "entertainment",
+        "general"
+      ],
+      "buzzScore": 68.8,
+      "confidence": 0.38,
+      "articleCount": 1,
+      "sourceCount": 1,
+      "uniqueDomainCount": 1,
+      "whyRanked": [
+        "直近数時間で関連記事が増加",
+        "既存トレンド指標でも反応が強い"
+      ],
+      "scoreBreakdown": {
+        "coverage": 1.8,
+        "sourceDiversity": 2.3,
+        "trend": 22,
+        "internetNativeBoost": 8,
+        "search": 5,
+        "social": 6,
+        "velocity": 2.7,
+        "freshness": 8.5,
+        "authority": 1.5,
+        "categoryBias": 14,
+        "penalty": -3
+      },
+      "externalSignalStats": {
+        "searchScore": 0,
+        "socialScore": 0,
+        "searchAvailable": false,
+        "socialAvailable": false
+      },
+      "internalSignalStats": {
+        "browseMatchCount": 0,
+        "archiveMatchCount": 1,
+        "repeatedAppearanceScore": 6,
+        "crossCategoryScore": 80,
+        "archiveHeatScore": 100,
+        "internalSearchScore": 38.9,
+        "internalSocialScore": 46.7
+      },
+      "externalSignalErrors": [
+        "search:http 429 Too Many Requests",
+        "reddit:http 403 Blocked",
+        "bluesky:http 403 Forbidden"
+      ]
+    },
+    {
+      "clusterId": "today-cluster-9",
+      "title": "『ヴェリタステイルズ：暗黒城の魔女』と『ほらふき山の魔理沙』のSteamバンドルが配信開始。セール価格からさらに10％オフに",
       "category": "games",
       "categories": [
         "games",
+        "entertainment",
         "net-culture",
         "general"
       ],
-      "buzzScore": 67.4,
-      "confidence": 0.4,
+      "buzzScore": 68.1,
+      "confidence": 0.39,
       "articleCount": 2,
       "sourceCount": 1,
       "uniqueDomainCount": 1,
@@ -184,10 +184,10 @@
       "scoreBreakdown": {
         "coverage": 3.6,
         "sourceDiversity": 2.3,
-        "trend": 22,
+        "trend": 21.3,
         "internetNativeBoost": 8,
-        "search": 6.4,
-        "social": 5.6,
+        "search": 6.3,
+        "social": 7,
         "velocity": 0,
         "freshness": 7,
         "authority": 1.5,
@@ -203,11 +203,11 @@
       "internalSignalStats": {
         "browseMatchCount": 1,
         "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 23.1,
-        "crossCategoryScore": 60,
-        "archiveHeatScore": 100,
-        "internalSearchScore": 50,
-        "internalSocialScore": 43.4
+        "repeatedAppearanceScore": 24,
+        "crossCategoryScore": 80,
+        "archiveHeatScore": 97,
+        "internalSearchScore": 49.6,
+        "internalSocialScore": 54.8
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",
@@ -216,35 +216,39 @@
       ]
     },
     {
-      "clusterId": "today-cluster-1369",
-      "title": "【警察会見速報中】“私的訓練”死亡事件 5人を傷害容疑で逮捕",
-      "category": "crime",
+      "clusterId": "today-cluster-20",
+      "title": "『進撃の巨人』ハリウッド実写化に8年ぶりの続報　『ジュラシック・ワールド』監督が就任か",
+      "category": "entertainment",
       "categories": [
-        "crime",
-        "general",
+        "entertainment",
         "sns",
-        "net-culture"
+        "net-culture",
+        "manga",
+        "world",
+        "general"
       ],
-      "buzzScore": 66.5,
-      "confidence": 0.54,
-      "articleCount": 9,
-      "sourceCount": 2,
-      "uniqueDomainCount": 2,
+      "buzzScore": 67.9,
+      "confidence": 0.43,
+      "articleCount": 2,
+      "sourceCount": 1,
+      "uniqueDomainCount": 1,
       "whyRanked": [
-        "既存トレンド指標でも反応が強い"
+        "直近数時間で関連記事が増加",
+        "既存トレンド指標でも反応が強い",
+        "海外SNSでも関連投稿が増加"
       ],
       "scoreBreakdown": {
-        "coverage": 16.2,
-        "sourceDiversity": 4.7,
-        "trend": 18,
+        "coverage": 3.6,
+        "sourceDiversity": 2.3,
+        "trend": 18.5,
         "internetNativeBoost": 8,
-        "search": 3.8,
-        "social": 5.7,
-        "velocity": 0,
-        "freshness": 3.5,
-        "authority": 2.5,
-        "categoryBias": 4,
-        "penalty": 0
+        "search": 5.8,
+        "social": 8.4,
+        "velocity": 5.3,
+        "freshness": 8.5,
+        "authority": 1.5,
+        "categoryBias": 9,
+        "penalty": -3
       },
       "externalSignalStats": {
         "searchScore": 0,
@@ -253,13 +257,13 @@
         "socialAvailable": false
       },
       "internalSignalStats": {
-        "browseMatchCount": 0,
+        "browseMatchCount": 1,
         "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 1.8,
-        "crossCategoryScore": 80,
-        "archiveHeatScore": 82,
-        "internalSearchScore": 29.9,
-        "internalSocialScore": 44.8
+        "repeatedAppearanceScore": 24,
+        "crossCategoryScore": 100,
+        "archiveHeatScore": 84,
+        "internalSearchScore": 45,
+        "internalSocialScore": 65.8
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",

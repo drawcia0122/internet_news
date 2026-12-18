@@ -1,36 +1,89 @@
 {
-  "generatedAt": "2026-12-18T08:08:02.672Z",
+  "generatedAt": "2026-12-18T14:58:43.855Z",
   "fallbackUsed": false,
-  "selectedClusterId": "today-cluster-15",
-  "selectedTitle": "『トリッカル』に新たな謎ネットミーム「ホバッチ、グー！」爆誕。“カボチャ友達”と“バッチグー”の偶然の出会い、公式もすかさず反応",
+  "selectedClusterId": "today-cluster-948",
+  "selectedTitle": "「もう色違い4枚目です」　ユニクロの“バズりセーター”がセール中！　「下腹ポッコリもちゃんと隠せます」「気づけば週末毎回着ちゃってるかも」",
   "candidates": [
     {
-      "clusterId": "today-cluster-15",
-      "title": "『トリッカル』に新たな謎ネットミーム「ホバッチ、グー！」爆誕。“カボチャ友達”と“バッチグー”の偶然の出会い、公式もすかさず反応",
-      "category": "games",
+      "clusterId": "today-cluster-948",
+      "title": "「もう色違い4枚目です」　ユニクロの“バズりセーター”がセール中！　「下腹ポッコリもちゃんと隠せます」「気づけば週末毎回着ちゃってるかも」",
+      "category": "sns",
       "categories": [
-        "games",
+        "sns",
         "net-culture",
+        "entertainment",
         "general"
       ],
-      "buzzScore": 74.1,
-      "confidence": 0.47,
+      "buzzScore": 71,
+      "confidence": 0.4,
       "articleCount": 2,
-      "sourceCount": 1,
-      "uniqueDomainCount": 1,
+      "sourceCount": 2,
+      "uniqueDomainCount": 2,
       "whyRanked": [
-        "直近数時間で関連記事が増加",
         "既存トレンド指標でも反応が強い"
       ],
       "scoreBreakdown": {
         "coverage": 3.6,
-        "sourceDiversity": 2.3,
-        "trend": 18,
+        "sourceDiversity": 4.7,
+        "trend": 22,
         "internetNativeBoost": 8,
-        "search": 5.7,
-        "social": 5.6,
-        "velocity": 8.3,
-        "freshness": 10,
+        "search": 4.8,
+        "social": 5.9,
+        "velocity": 0,
+        "freshness": 5.5,
+        "authority": 2.5,
+        "categoryBias": 14,
+        "penalty": 0
+      },
+      "externalSignalStats": {
+        "searchScore": 0,
+        "socialScore": 0,
+        "searchAvailable": false,
+        "socialAvailable": false
+      },
+      "internalSignalStats": {
+        "browseMatchCount": 0,
+        "archiveMatchCount": 1,
+        "repeatedAppearanceScore": 4.2,
+        "crossCategoryScore": 80,
+        "archiveHeatScore": 100,
+        "internalSearchScore": 37.7,
+        "internalSocialScore": 45.9
+      },
+      "externalSignalErrors": [
+        "search:http 429 Too Many Requests",
+        "reddit:http 403 Blocked",
+        "bluesky:http 403 Forbidden"
+      ]
+    },
+    {
+      "clusterId": "today-cluster-1305",
+      "title": "SNSの投稿を読み解き，超能力者が関わる怪事件の真相に迫る「ミカクテイ事件の観測者-Demons'Timeline-」，Switch版を12月24日配信",
+      "category": "games",
+      "categories": [
+        "games",
+        "entertainment",
+        "net-culture",
+        "sns",
+        "general"
+      ],
+      "buzzScore": 64.2,
+      "confidence": 0.34,
+      "articleCount": 1,
+      "sourceCount": 1,
+      "uniqueDomainCount": 1,
+      "whyRanked": [
+        "既存トレンド指標でも反応が強い"
+      ],
+      "scoreBreakdown": {
+        "coverage": 1.8,
+        "sourceDiversity": 2.3,
+        "trend": 22,
+        "internetNativeBoost": 8,
+        "search": 4.8,
+        "social": 7.3,
+        "velocity": 0,
+        "freshness": 5.5,
         "authority": 1.5,
         "categoryBias": 14,
         "penalty": -3
@@ -42,13 +95,13 @@
         "socialAvailable": false
       },
       "internalSignalStats": {
-        "browseMatchCount": 1,
+        "browseMatchCount": 0,
         "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 24,
-        "crossCategoryScore": 60,
-        "archiveHeatScore": 82,
-        "internalSearchScore": 44.3,
-        "internalSocialScore": 43.8
+        "repeatedAppearanceScore": 4.2,
+        "crossCategoryScore": 100,
+        "archiveHeatScore": 100,
+        "internalSearchScore": 37.7,
+        "internalSocialScore": 56.9
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",
@@ -57,7 +110,7 @@
       ]
     },
     {
-      "clusterId": "today-cluster-232",
+      "clusterId": "today-cluster-805",
       "title": "「ゴジラ」新宿に襲来!? 短編特撮「新宿炎上」×アルペン「TIGORA」コラボランニングTシャツ登場",
       "category": "net-culture",
       "categories": [
@@ -67,24 +120,23 @@
         "sns",
         "general"
       ],
-      "buzzScore": 73.2,
-      "confidence": 0.41,
+      "buzzScore": 64,
+      "confidence": 0.34,
       "articleCount": 1,
       "sourceCount": 1,
       "uniqueDomainCount": 1,
       "whyRanked": [
-        "直近数時間で関連記事が増加",
         "既存トレンド指標でも反応が強い"
       ],
       "scoreBreakdown": {
         "coverage": 1.8,
         "sourceDiversity": 2.3,
-        "trend": 22,
+        "trend": 21.8,
         "internetNativeBoost": 8,
-        "search": 5,
-        "social": 7.4,
-        "velocity": 4.2,
-        "freshness": 10,
+        "search": 4.8,
+        "social": 7.3,
+        "velocity": 0,
+        "freshness": 5.5,
         "authority": 1.5,
         "categoryBias": 14,
         "penalty": -3
@@ -98,11 +150,11 @@
       "internalSignalStats": {
         "browseMatchCount": 0,
         "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 6,
+        "repeatedAppearanceScore": 4.2,
         "crossCategoryScore": 100,
-        "archiveHeatScore": 100,
-        "internalSearchScore": 38.9,
-        "internalSocialScore": 57.7
+        "archiveHeatScore": 99,
+        "internalSearchScore": 37.4,
+        "internalSocialScore": 56.9
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",
@@ -111,70 +163,16 @@
       ]
     },
     {
-      "clusterId": "today-cluster-362",
-      "title": "「もう色違い4枚目です」　ユニクロの“バズりセーター”がセール中！　「下腹ポッコリもちゃんと隠せます」「気づけば週末毎回着ちゃってるかも」",
-      "category": "sns",
-      "categories": [
-        "sns",
-        "net-culture",
-        "entertainment",
-        "general"
-      ],
-      "buzzScore": 68.8,
-      "confidence": 0.38,
-      "articleCount": 1,
-      "sourceCount": 1,
-      "uniqueDomainCount": 1,
-      "whyRanked": [
-        "直近数時間で関連記事が増加",
-        "既存トレンド指標でも反応が強い"
-      ],
-      "scoreBreakdown": {
-        "coverage": 1.8,
-        "sourceDiversity": 2.3,
-        "trend": 22,
-        "internetNativeBoost": 8,
-        "search": 5,
-        "social": 6,
-        "velocity": 2.7,
-        "freshness": 8.5,
-        "authority": 1.5,
-        "categoryBias": 14,
-        "penalty": -3
-      },
-      "externalSignalStats": {
-        "searchScore": 0,
-        "socialScore": 0,
-        "searchAvailable": false,
-        "socialAvailable": false
-      },
-      "internalSignalStats": {
-        "browseMatchCount": 0,
-        "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 6,
-        "crossCategoryScore": 80,
-        "archiveHeatScore": 100,
-        "internalSearchScore": 38.9,
-        "internalSocialScore": 46.7
-      },
-      "externalSignalErrors": [
-        "search:http 429 Too Many Requests",
-        "reddit:http 403 Blocked",
-        "bluesky:http 403 Forbidden"
-      ]
-    },
-    {
-      "clusterId": "today-cluster-9",
-      "title": "『ヴェリタステイルズ：暗黒城の魔女』と『ほらふき山の魔理沙』のSteamバンドルが配信開始。セール価格からさらに10％オフに",
+      "clusterId": "today-cluster-81",
+      "title": "「Steamウィンターセール」が始まったので注目タイトル120種類をピックアップして紹介してみた。全力おすすめリストを更新",
       "category": "games",
       "categories": [
         "games",
-        "entertainment",
         "net-culture",
         "general"
       ],
-      "buzzScore": 68.1,
-      "confidence": 0.39,
+      "buzzScore": 63.6,
+      "confidence": 0.38,
       "articleCount": 2,
       "sourceCount": 1,
       "uniqueDomainCount": 1,
@@ -184,12 +182,12 @@
       "scoreBreakdown": {
         "coverage": 3.6,
         "sourceDiversity": 2.3,
-        "trend": 21.3,
+        "trend": 22,
         "internetNativeBoost": 8,
-        "search": 6.3,
-        "social": 7,
+        "search": 6.2,
+        "social": 5.4,
         "velocity": 0,
-        "freshness": 7,
+        "freshness": 3.5,
         "authority": 1.5,
         "categoryBias": 14,
         "penalty": -3
@@ -203,11 +201,11 @@
       "internalSignalStats": {
         "browseMatchCount": 1,
         "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 24,
-        "crossCategoryScore": 80,
-        "archiveHeatScore": 97,
-        "internalSearchScore": 49.6,
-        "internalSocialScore": 54.8
+        "repeatedAppearanceScore": 21,
+        "crossCategoryScore": 60,
+        "archiveHeatScore": 100,
+        "internalSearchScore": 48.7,
+        "internalSocialScore": 42.5
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",
@@ -216,38 +214,36 @@
       ]
     },
     {
-      "clusterId": "today-cluster-20",
-      "title": "『進撃の巨人』ハリウッド実写化に8年ぶりの続報　『ジュラシック・ワールド』監督が就任か",
-      "category": "entertainment",
+      "clusterId": "today-cluster-144",
+      "title": "ゲーム実況者もこう、ホラーゲームで無気力な怪異役に「普段の自分がまさにそんな感じ」",
+      "category": "sns",
       "categories": [
-        "entertainment",
         "sns",
+        "anime",
+        "entertainment",
         "net-culture",
-        "manga",
-        "world",
         "general"
       ],
-      "buzzScore": 67.9,
-      "confidence": 0.43,
+      "buzzScore": 63.5,
+      "confidence": 0.36,
       "articleCount": 2,
       "sourceCount": 1,
       "uniqueDomainCount": 1,
       "whyRanked": [
-        "直近数時間で関連記事が増加",
         "既存トレンド指標でも反応が強い",
         "海外SNSでも関連投稿が増加"
       ],
       "scoreBreakdown": {
         "coverage": 3.6,
         "sourceDiversity": 2.3,
-        "trend": 18.5,
+        "trend": 19.6,
         "internetNativeBoost": 8,
-        "search": 5.8,
-        "social": 8.4,
-        "velocity": 5.3,
-        "freshness": 8.5,
+        "search": 5.7,
+        "social": 8.3,
+        "velocity": 0,
+        "freshness": 3.5,
         "authority": 1.5,
-        "categoryBias": 9,
+        "categoryBias": 14,
         "penalty": -3
       },
       "externalSignalStats": {
@@ -259,11 +255,11 @@
       "internalSignalStats": {
         "browseMatchCount": 1,
         "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 24,
+        "repeatedAppearanceScore": 21,
         "crossCategoryScore": 100,
-        "archiveHeatScore": 84,
-        "internalSearchScore": 45,
-        "internalSocialScore": 65.8
+        "archiveHeatScore": 89,
+        "internalSearchScore": 44.8,
+        "internalSocialScore": 64.5
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",

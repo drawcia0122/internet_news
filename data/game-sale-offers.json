@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T23:42:07.229Z",
+  "generatedAt": "2026-12-19T02:42:30.806Z",
   "country": "JP",
   "currency": "JPY",
   "status": "ok",
@@ -23,7 +23,7 @@
       "deadlineSource": null,
       "freshUntil": "2026-12-19T05:42:07.229Z",
       "priceValidUntil": "2026-12-19T23:42:07.229Z",
-      "status": "verified",
+      "status": "cached",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=787480&cc=jp&l=japanese",
         "kind": "steam-appdetails"
@@ -93,7 +93,7 @@
       },
       "freshUntil": "2026-12-19T05:42:07.229Z",
       "priceValidUntil": "2026-12-19T23:42:07.229Z",
-      "status": "verified",
+      "status": "cached",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=2187220&cc=jp&l=japanese",
         "kind": "steam-appdetails"
@@ -163,7 +163,7 @@
       },
       "freshUntil": "2026-12-19T05:42:07.229Z",
       "priceValidUntil": "2026-12-19T23:42:07.229Z",
-      "status": "verified",
+      "status": "cached",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=1158850&cc=jp&l=japanese",
         "kind": "steam-appdetails"
@@ -233,7 +233,7 @@
       },
       "freshUntil": "2026-12-19T05:42:07.229Z",
       "priceValidUntil": "2026-12-19T23:42:07.229Z",
-      "status": "verified",
+      "status": "cached",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=2401970&cc=jp&l=japanese",
         "kind": "steam-appdetails"
@@ -303,7 +303,7 @@
       },
       "freshUntil": "2026-12-19T05:42:07.229Z",
       "priceValidUntil": "2026-12-19T23:42:07.229Z",
-      "status": "verified",
+      "status": "cached",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=2868840&cc=jp&l=japanese",
         "kind": "steam-appdetails"
@@ -347,8 +347,8 @@
           "kind": "update",
           "checkedAt": "2026-12-18T23:42:07.229Z",
           "freshUntil": "2026-12-19T05:42:07.229Z",
-          "eventId": "steam-announcement-737064457493021250",
           "date": "2026-12-11T00:58:19.000Z",
+          "eventId": "steam-announcement-737064457493021250",
           "title": "Beta Patch Notes - v0.115.0",
           "eventType": "release-notes",
           "source": {
@@ -392,7 +392,7 @@
       },
       "freshUntil": "2026-12-19T05:42:07.229Z",
       "priceValidUntil": "2026-12-19T23:42:07.229Z",
-      "status": "verified",
+      "status": "cached",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=2288340&cc=jp&l=japanese",
         "kind": "steam-appdetails"
@@ -462,7 +462,7 @@
       },
       "freshUntil": "2026-12-19T05:42:07.229Z",
       "priceValidUntil": "2026-12-19T23:42:07.229Z",
-      "status": "verified",
+      "status": "cached",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=2909400&cc=jp&l=japanese",
         "kind": "steam-appdetails"
@@ -506,8 +506,8 @@
           "kind": "update",
           "checkedAt": "2026-12-18T23:42:07.229Z",
           "freshUntil": "2026-12-19T05:42:07.229Z",
-          "eventId": "steam-announcement-675122112826966043",
           "date": "2026-06-03T00:22:19.000Z",
+          "eventId": "steam-announcement-675122112826966043",
           "title": "Version 1.005 Release Notice",
           "eventType": "release-notes",
           "source": {
@@ -551,7 +551,7 @@
       },
       "freshUntil": "2026-12-19T05:42:07.229Z",
       "priceValidUntil": "2026-12-19T23:42:07.229Z",
-      "status": "verified",
+      "status": "cached",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=3764200&cc=jp&l=japanese",
         "kind": "steam-appdetails"
@@ -621,7 +621,7 @@
       },
       "freshUntil": "2026-12-19T05:42:07.229Z",
       "priceValidUntil": "2026-12-19T23:42:07.229Z",
-      "status": "verified",
+      "status": "cached",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=3357650&cc=jp&l=japanese",
         "kind": "steam-appdetails"
@@ -691,7 +691,7 @@
       },
       "freshUntil": "2026-12-19T05:42:07.229Z",
       "priceValidUntil": "2026-12-19T23:42:07.229Z",
-      "status": "verified",
+      "status": "cached",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=5335510&cc=jp&l=japanese",
         "kind": "steam-appdetails"
@@ -735,8 +735,8 @@
           "kind": "update",
           "checkedAt": "2026-12-18T23:42:07.229Z",
           "freshUntil": "2026-12-19T05:42:07.229Z",
-          "eventId": "steam-announcement-448834719639929465",
           "date": "2026-12-18T20:39:48.000Z",
+          "eventId": "steam-announcement-448834719639929465",
           "title": "Moon Sweepers 1.1.1 Patch",
           "eventType": "release-notes",
           "source": {
@@ -766,7 +766,7 @@
       "deadlineSource": null,
       "freshUntil": "2026-12-19T05:42:07.229Z",
       "priceValidUntil": "2026-12-19T23:42:07.229Z",
-      "status": "verified",
+      "status": "cached",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=1808500&cc=jp&l=japanese",
         "kind": "steam-appdetails"
@@ -810,8 +810,8 @@
           "kind": "update",
           "checkedAt": "2026-12-18T23:42:07.229Z",
           "freshUntil": "2026-12-19T05:42:07.229Z",
-          "eventId": "steam-announcement-677391786182705227",
           "date": "2026-12-15T10:03:28.000Z",
+          "eventId": "steam-announcement-677391786182705227",
           "title": "Store Update 2.10.0",
           "eventType": "release-notes",
           "source": {
@@ -855,7 +855,7 @@
       },
       "freshUntil": "2026-12-19T05:42:07.229Z",
       "priceValidUntil": "2026-12-19T23:42:07.229Z",
-      "status": "verified",
+      "status": "cached",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=2161700&cc=jp&l=japanese",
         "kind": "steam-appdetails"
@@ -911,7 +911,7 @@
       "deadlineSource": null,
       "freshUntil": "2026-12-19T05:42:07.229Z",
       "priceValidUntil": "2026-12-19T23:42:07.229Z",
-      "status": "verified",
+      "status": "cached",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=4348910&cc=jp&l=japanese",
         "kind": "steam-appdetails"
@@ -981,7 +981,7 @@
       },
       "freshUntil": "2026-12-19T05:42:07.229Z",
       "priceValidUntil": "2026-12-19T23:42:07.229Z",
-      "status": "verified",
+      "status": "cached",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=3768760&cc=jp&l=japanese",
         "kind": "steam-appdetails"
@@ -1025,8 +1025,8 @@
           "kind": "update",
           "checkedAt": "2026-12-18T23:42:07.229Z",
           "freshUntil": "2026-12-19T05:42:07.229Z",
-          "eventId": "steam-announcement-668385108316651736",
           "date": "2026-12-16T10:13:47.000Z",
+          "eventId": "steam-announcement-668385108316651736",
           "title": "Game Update 1.4.1",
           "eventType": "release-notes",
           "source": {
@@ -1070,7 +1070,7 @@
       },
       "freshUntil": "2026-12-19T05:42:07.229Z",
       "priceValidUntil": "2026-12-19T23:42:07.229Z",
-      "status": "verified",
+      "status": "cached",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=3321460&cc=jp&l=japanese",
         "kind": "steam-appdetails"
@@ -1114,8 +1114,8 @@
           "kind": "update",
           "checkedAt": "2026-12-18T23:42:07.229Z",
           "freshUntil": "2026-12-19T05:42:07.229Z",
-          "eventId": "steam-announcement-562550611789217929",
           "date": "2026-12-17T11:36:29.000Z",
+          "eventId": "steam-announcement-562550611789217929",
           "title": "Patch Notes Version 2.07.03",
           "eventType": "release-notes",
           "source": {
@@ -1159,7 +1159,7 @@
       },
       "freshUntil": "2026-12-19T05:42:07.229Z",
       "priceValidUntil": "2026-12-19T23:42:07.229Z",
-      "status": "verified",
+      "status": "cached",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=2499860&cc=jp&l=japanese",
         "kind": "steam-appdetails"
@@ -1203,8 +1203,8 @@
           "kind": "update",
           "checkedAt": "2026-12-18T23:42:07.229Z",
           "freshUntil": "2026-12-19T05:42:07.229Z",
-          "eventId": "steam-announcement-517491052151572761",
           "date": "2026-04-08T02:16:55.000Z",
+          "eventId": "steam-announcement-517491052151572761",
           "title": "Notice of DRAGON QUEST VII: Reimagined Updates",
           "eventType": "release-notes",
           "source": {
@@ -1248,7 +1248,7 @@
       },
       "freshUntil": "2026-12-19T05:42:07.229Z",
       "priceValidUntil": "2026-12-19T23:42:07.229Z",
-      "status": "verified",
+      "status": "cached",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=3280350&cc=jp&l=japanese",
         "kind": "steam-appdetails"
@@ -1318,7 +1318,7 @@
       },
       "freshUntil": "2026-12-19T05:42:07.229Z",
       "priceValidUntil": "2026-12-19T23:42:07.229Z",
-      "status": "verified",
+      "status": "cached",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=2483190&cc=jp&l=japanese",
         "kind": "steam-appdetails"
@@ -1388,7 +1388,7 @@
       },
       "freshUntil": "2026-12-19T05:42:07.229Z",
       "priceValidUntil": "2026-12-19T23:42:07.229Z",
-      "status": "verified",
+      "status": "cached",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=2406770&cc=jp&l=japanese",
         "kind": "steam-appdetails"
@@ -1432,8 +1432,8 @@
           "kind": "update",
           "checkedAt": "2026-12-18T23:42:07.229Z",
           "freshUntil": "2026-12-19T05:42:07.229Z",
-          "eventId": "steam-announcement-381280725229371720",
           "date": "2026-12-17T17:59:17.000Z",
+          "eventId": "steam-announcement-381280725229371720",
           "title": "Bodycam PATCH NOTES · V0.9.3",
           "eventType": "release-notes",
           "source": {
@@ -1477,7 +1477,7 @@
       },
       "freshUntil": "2026-12-19T05:42:07.229Z",
       "priceValidUntil": "2026-12-19T23:42:07.229Z",
-      "status": "verified",
+      "status": "cached",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=3241660&cc=jp&l=japanese",
         "kind": "steam-appdetails"
@@ -1521,8 +1521,8 @@
           "kind": "update",
           "checkedAt": "2026-12-18T23:42:07.229Z",
           "freshUntil": "2026-12-19T05:42:07.229Z",
-          "eventId": "steam-announcement-672886805331181607",
           "date": "2026-11-25T10:26:33.000Z",
+          "eventId": "steam-announcement-672886805331181607",
           "title": "R.E.P.O. v0.5.4",
           "eventType": "release-notes",
           "source": {
@@ -1566,7 +1566,7 @@
       },
       "freshUntil": "2026-12-19T05:42:07.229Z",
       "priceValidUntil": "2026-12-19T23:42:07.229Z",
-      "status": "verified",
+      "status": "cached",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=3065800&cc=jp&l=japanese",
         "kind": "steam-appdetails"
@@ -1636,7 +1636,7 @@
       },
       "freshUntil": "2026-12-19T05:42:07.229Z",
       "priceValidUntil": "2026-12-19T23:42:07.229Z",
-      "status": "verified",
+      "status": "cached",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=4968640&cc=jp&l=japanese",
         "kind": "steam-appdetails"
@@ -1692,7 +1692,7 @@
       "deadlineSource": null,
       "freshUntil": "2026-12-19T05:42:07.229Z",
       "priceValidUntil": "2026-12-19T23:42:07.229Z",
-      "status": "verified",
+      "status": "cached",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=4704690&cc=jp&l=japanese",
         "kind": "steam-appdetails"
@@ -1762,7 +1762,7 @@
       },
       "freshUntil": "2026-12-19T05:42:07.229Z",
       "priceValidUntil": "2026-12-19T23:42:07.229Z",
-      "status": "verified",
+      "status": "cached",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=2929250&cc=jp&l=japanese",
         "kind": "steam-appdetails"
@@ -1832,7 +1832,7 @@
       },
       "freshUntil": "2026-12-19T05:42:07.229Z",
       "priceValidUntil": "2026-12-19T23:42:07.229Z",
-      "status": "verified",
+      "status": "cached",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=2129530&cc=jp&l=japanese",
         "kind": "steam-appdetails"
@@ -1888,7 +1888,7 @@
       "deadlineSource": null,
       "freshUntil": "2026-12-19T05:42:07.229Z",
       "priceValidUntil": "2026-12-19T23:42:07.229Z",
-      "status": "verified",
+      "status": "cached",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=3932890&cc=jp&l=japanese",
         "kind": "steam-appdetails"
@@ -1958,7 +1958,7 @@
       },
       "freshUntil": "2026-12-19T05:42:07.229Z",
       "priceValidUntil": "2026-12-19T23:42:07.229Z",
-      "status": "verified",
+      "status": "cached",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=1174180&cc=jp&l=japanese",
         "kind": "steam-appdetails"
@@ -2014,7 +2014,7 @@
       "deadlineSource": null,
       "freshUntil": "2026-12-19T05:42:07.229Z",
       "priceValidUntil": "2026-12-19T23:42:07.229Z",
-      "status": "verified",
+      "status": "cached",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=2246340&cc=jp&l=japanese",
         "kind": "steam-appdetails"
@@ -2058,8 +2058,8 @@
           "kind": "update",
           "checkedAt": "2026-12-18T23:42:07.229Z",
           "freshUntil": "2026-12-19T05:42:07.229Z",
-          "eventId": "steam-announcement-668380665149915563",
           "date": "2026-10-28T10:54:39.000Z",
+          "eventId": "steam-announcement-668380665149915563",
           "title": "Update Summary (Ver.1.042.00.03)",
           "eventType": "release-notes",
           "source": {
@@ -2103,7 +2103,7 @@
       },
       "freshUntil": "2026-12-19T05:42:07.229Z",
       "priceValidUntil": "2026-12-19T23:42:07.229Z",
-      "status": "verified",
+      "status": "cached",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=1478500&cc=jp&l=japanese",
         "kind": "steam-appdetails"
@@ -2147,8 +2147,8 @@
           "kind": "update",
           "checkedAt": "2026-12-18T23:42:07.229Z",
           "freshUntil": "2026-12-19T05:42:07.229Z",
-          "eventId": "steam-announcement-681888927386175604",
           "date": "2026-10-06T00:57:24.000Z",
+          "eventId": "steam-announcement-681888927386175604",
           "title": "1.6.0 Patch Notes",
           "eventType": "release-notes",
           "source": {
@@ -2192,7 +2192,7 @@
       },
       "freshUntil": "2026-12-19T05:42:07.229Z",
       "priceValidUntil": "2026-12-19T23:42:07.229Z",
-      "status": "verified",
+      "status": "cached",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=4001890&cc=jp&l=japanese",
         "kind": "steam-appdetails"
@@ -2236,8 +2236,8 @@
           "kind": "update",
           "checkedAt": "2026-12-18T23:42:07.229Z",
           "freshUntil": "2026-12-19T05:42:07.229Z",
-          "eventId": "steam-announcement-706658093186943213",
           "date": "2026-09-29T13:28:40.000Z",
+          "eventId": "steam-announcement-706658093186943213",
           "title": "TINY PATCH 1.1.3",
           "eventType": "release-notes",
           "source": {
@@ -2281,7 +2281,7 @@
       },
       "freshUntil": "2026-12-19T05:42:07.229Z",
       "priceValidUntil": "2026-12-19T23:42:07.229Z",
-      "status": "verified",
+      "status": "cached",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=1364780&cc=jp&l=japanese",
         "kind": "steam-appdetails"
@@ -2351,7 +2351,7 @@
       },
       "freshUntil": "2026-12-19T05:42:07.229Z",
       "priceValidUntil": "2026-12-19T23:42:07.229Z",
-      "status": "verified",
+      "status": "cached",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=2331020&cc=jp&l=japanese",
         "kind": "steam-appdetails"
@@ -2395,21 +2395,21 @@
       "kind": "article",
       "url": "https://news.denfaminicogamer.jp/news/261218a",
       "checkedAt": "2026-12-18T23:42:07.229Z",
-      "status": "ok",
+      "status": "cached",
       "candidates": []
     },
     {
       "kind": "article",
       "url": "https://news.denfaminicogamer.jp/news/2612182p",
       "checkedAt": "2026-12-18T23:42:07.229Z",
-      "status": "ok",
+      "status": "cached",
       "candidates": []
     },
     {
       "kind": "article",
       "url": "https://news.denfaminicogamer.jp/news/261218j",
       "checkedAt": "2026-12-18T23:42:07.229Z",
-      "status": "ok",
+      "status": "cached",
       "candidates": [
         {
           "appId": 787480,
@@ -2433,14 +2433,14 @@
       "kind": "article",
       "url": "https://news.denfaminicogamer.jp/news/261218i",
       "checkedAt": "2026-12-18T23:42:07.229Z",
-      "status": "ok",
+      "status": "cached",
       "candidates": []
     },
     {
       "kind": "article",
       "url": "https://automaton-media.com/articles/newsjp/20261218-485781",
       "checkedAt": "2026-12-18T23:42:07.229Z",
-      "status": "ok",
+      "status": "cached",
       "candidates": [
         {
           "appId": 2868840,
@@ -2649,416 +2649,224 @@
       "appId": 787480,
       "url": "https://store.steampowered.com/api/appdetails?appids=787480&cc=jp&l=japanese",
       "checkedAt": "2026-12-18T23:42:07.229Z",
-      "status": "ok",
-      "discounted": true,
-      "articleUrls": [
-        "https://news.denfaminicogamer.jp/news/261218j"
-      ],
-      "deadlineStatus": "unknown",
-      "followUpdateStatus": "none"
+      "status": "cached"
     },
     {
       "kind": "steam",
       "appId": 2187220,
       "url": "https://store.steampowered.com/api/appdetails?appids=2187220&cc=jp&l=japanese",
       "checkedAt": "2026-12-18T23:42:07.229Z",
-      "status": "ok",
-      "discounted": true,
-      "articleUrls": [
-        "https://news.denfaminicogamer.jp/news/261218j"
-      ],
-      "deadlineStatus": "verified",
-      "followUpdateStatus": "none"
+      "status": "cached"
     },
     {
       "kind": "steam",
       "appId": 1158850,
       "url": "https://store.steampowered.com/api/appdetails?appids=1158850&cc=jp&l=japanese",
       "checkedAt": "2026-12-18T23:42:07.229Z",
-      "status": "ok",
-      "discounted": true,
-      "articleUrls": [
-        "https://news.denfaminicogamer.jp/news/261218j"
-      ],
-      "deadlineStatus": "verified",
-      "followUpdateStatus": "none"
+      "status": "cached"
     },
     {
       "kind": "steam",
       "appId": 2401970,
       "url": "https://store.steampowered.com/api/appdetails?appids=2401970&cc=jp&l=japanese",
       "checkedAt": "2026-12-18T23:42:07.229Z",
-      "status": "ok",
-      "discounted": true,
-      "articleUrls": [
-        "https://news.denfaminicogamer.jp/news/261218j"
-      ],
-      "deadlineStatus": "verified",
-      "followUpdateStatus": "none"
+      "status": "cached"
     },
     {
       "kind": "steam",
       "appId": 2868840,
       "url": "https://store.steampowered.com/api/appdetails?appids=2868840&cc=jp&l=japanese",
       "checkedAt": "2026-12-18T23:42:07.229Z",
-      "status": "ok",
-      "discounted": true,
-      "articleUrls": [
-        "https://automaton-media.com/articles/newsjp/20261218-485781"
-      ],
-      "deadlineStatus": "verified",
-      "followUpdateStatus": "verified"
+      "status": "cached"
     },
     {
       "kind": "steam",
       "appId": 2288340,
       "url": "https://store.steampowered.com/api/appdetails?appids=2288340&cc=jp&l=japanese",
       "checkedAt": "2026-12-18T23:42:07.229Z",
-      "status": "ok",
-      "discounted": true,
-      "articleUrls": [
-        "https://automaton-media.com/articles/newsjp/20261218-485781"
-      ],
-      "deadlineStatus": "verified",
-      "followUpdateStatus": "none"
+      "status": "cached"
     },
     {
       "kind": "steam",
       "appId": 2909400,
       "url": "https://store.steampowered.com/api/appdetails?appids=2909400&cc=jp&l=japanese",
       "checkedAt": "2026-12-18T23:42:07.229Z",
-      "status": "ok",
-      "discounted": true,
-      "articleUrls": [
-        "https://automaton-media.com/articles/newsjp/20261218-485781"
-      ],
-      "deadlineStatus": "verified",
-      "followUpdateStatus": "verified"
+      "status": "cached"
     },
     {
       "kind": "steam",
       "appId": 3764200,
       "url": "https://store.steampowered.com/api/appdetails?appids=3764200&cc=jp&l=japanese",
       "checkedAt": "2026-12-18T23:42:07.229Z",
-      "status": "ok",
-      "discounted": true,
-      "articleUrls": [
-        "https://automaton-media.com/articles/newsjp/20261218-485781"
-      ],
-      "deadlineStatus": "verified",
-      "followUpdateStatus": "none"
+      "status": "cached"
     },
     {
       "kind": "steam",
       "appId": 3357650,
       "url": "https://store.steampowered.com/api/appdetails?appids=3357650&cc=jp&l=japanese",
       "checkedAt": "2026-12-18T23:42:07.229Z",
-      "status": "ok",
-      "discounted": true,
-      "articleUrls": [
-        "https://automaton-media.com/articles/newsjp/20261218-485781"
-      ],
-      "deadlineStatus": "verified",
-      "followUpdateStatus": "none"
+      "status": "cached"
     },
     {
       "kind": "steam",
       "appId": 5335510,
       "url": "https://store.steampowered.com/api/appdetails?appids=5335510&cc=jp&l=japanese",
       "checkedAt": "2026-12-18T23:42:07.229Z",
-      "status": "ok",
-      "discounted": true,
-      "articleUrls": [
-        "https://automaton-media.com/articles/newsjp/20261218-485781"
-      ],
-      "deadlineStatus": "verified",
-      "followUpdateStatus": "verified"
+      "status": "cached"
     },
     {
       "kind": "steam",
       "appId": 1808500,
       "url": "https://store.steampowered.com/api/appdetails?appids=1808500&cc=jp&l=japanese",
       "checkedAt": "2026-12-18T23:42:07.229Z",
-      "status": "ok",
-      "discounted": true,
-      "articleUrls": [
-        "https://automaton-media.com/articles/newsjp/20261218-485781"
-      ],
-      "deadlineStatus": "unknown",
-      "followUpdateStatus": "verified"
+      "status": "cached"
     },
     {
       "kind": "steam",
       "appId": 2161700,
       "url": "https://store.steampowered.com/api/appdetails?appids=2161700&cc=jp&l=japanese",
       "checkedAt": "2026-12-18T23:42:07.229Z",
-      "status": "ok",
-      "discounted": true,
-      "articleUrls": [
-        "https://automaton-media.com/articles/newsjp/20261218-485781"
-      ],
-      "deadlineStatus": "verified",
-      "followUpdateStatus": "none"
+      "status": "cached"
     },
     {
       "kind": "steam",
       "appId": 4348910,
       "url": "https://store.steampowered.com/api/appdetails?appids=4348910&cc=jp&l=japanese",
       "checkedAt": "2026-12-18T23:42:07.229Z",
-      "status": "ok",
-      "discounted": true,
-      "articleUrls": [
-        "https://automaton-media.com/articles/newsjp/20261218-485781"
-      ],
-      "deadlineStatus": "unknown",
-      "followUpdateStatus": "none"
+      "status": "cached"
     },
     {
       "kind": "steam",
       "appId": 3768760,
       "url": "https://store.steampowered.com/api/appdetails?appids=3768760&cc=jp&l=japanese",
       "checkedAt": "2026-12-18T23:42:07.229Z",
-      "status": "ok",
-      "discounted": true,
-      "articleUrls": [
-        "https://automaton-media.com/articles/newsjp/20261218-485781"
-      ],
-      "deadlineStatus": "verified",
-      "followUpdateStatus": "verified"
+      "status": "cached"
     },
     {
       "kind": "steam",
       "appId": 3321460,
       "url": "https://store.steampowered.com/api/appdetails?appids=3321460&cc=jp&l=japanese",
       "checkedAt": "2026-12-18T23:42:07.229Z",
-      "status": "ok",
-      "discounted": true,
-      "articleUrls": [
-        "https://automaton-media.com/articles/newsjp/20261218-485781"
-      ],
-      "deadlineStatus": "verified",
-      "followUpdateStatus": "verified"
+      "status": "cached"
     },
     {
       "kind": "steam",
       "appId": 2499860,
       "url": "https://store.steampowered.com/api/appdetails?appids=2499860&cc=jp&l=japanese",
       "checkedAt": "2026-12-18T23:42:07.229Z",
-      "status": "ok",
-      "discounted": true,
-      "articleUrls": [
-        "https://automaton-media.com/articles/newsjp/20261218-485781"
-      ],
-      "deadlineStatus": "verified",
-      "followUpdateStatus": "verified"
+      "status": "cached"
     },
     {
       "kind": "steam",
       "appId": 3280350,
       "url": "https://store.steampowered.com/api/appdetails?appids=3280350&cc=jp&l=japanese",
       "checkedAt": "2026-12-18T23:42:07.229Z",
-      "status": "ok",
-      "discounted": true,
-      "articleUrls": [
-        "https://automaton-media.com/articles/newsjp/20261218-485781"
-      ],
-      "deadlineStatus": "verified",
-      "followUpdateStatus": "none"
+      "status": "cached"
     },
     {
       "kind": "steam",
       "appId": 2483190,
       "url": "https://store.steampowered.com/api/appdetails?appids=2483190&cc=jp&l=japanese",
       "checkedAt": "2026-12-18T23:42:07.229Z",
-      "status": "ok",
-      "discounted": true,
-      "articleUrls": [
-        "https://automaton-media.com/articles/newsjp/20261218-485781"
-      ],
-      "deadlineStatus": "verified",
-      "followUpdateStatus": "none"
+      "status": "cached"
     },
     {
       "kind": "steam",
       "appId": 2406770,
       "url": "https://store.steampowered.com/api/appdetails?appids=2406770&cc=jp&l=japanese",
       "checkedAt": "2026-12-18T23:42:07.229Z",
-      "status": "ok",
-      "discounted": true,
-      "articleUrls": [
-        "https://automaton-media.com/articles/newsjp/20261218-485781"
-      ],
-      "deadlineStatus": "verified",
-      "followUpdateStatus": "verified"
+      "status": "cached"
     },
     {
       "kind": "steam",
       "appId": 3241660,
       "url": "https://store.steampowered.com/api/appdetails?appids=3241660&cc=jp&l=japanese",
       "checkedAt": "2026-12-18T23:42:07.229Z",
-      "status": "ok",
-      "discounted": true,
-      "articleUrls": [
-        "https://automaton-media.com/articles/newsjp/20261218-485781"
-      ],
-      "deadlineStatus": "verified",
-      "followUpdateStatus": "verified"
+      "status": "cached"
     },
     {
       "kind": "steam",
       "appId": 3065800,
       "url": "https://store.steampowered.com/api/appdetails?appids=3065800&cc=jp&l=japanese",
       "checkedAt": "2026-12-18T23:42:07.229Z",
-      "status": "ok",
-      "discounted": true,
-      "articleUrls": [
-        "https://automaton-media.com/articles/newsjp/20261218-485781"
-      ],
-      "deadlineStatus": "verified",
-      "followUpdateStatus": "none"
+      "status": "cached"
     },
     {
       "kind": "steam",
       "appId": 4968640,
       "url": "https://store.steampowered.com/api/appdetails?appids=4968640&cc=jp&l=japanese",
       "checkedAt": "2026-12-18T23:42:07.229Z",
-      "status": "ok",
-      "discounted": true,
-      "articleUrls": [
-        "https://automaton-media.com/articles/newsjp/20261218-485781"
-      ],
-      "deadlineStatus": "verified",
-      "followUpdateStatus": "none"
+      "status": "cached"
     },
     {
       "kind": "steam",
       "appId": 4704690,
       "url": "https://store.steampowered.com/api/appdetails?appids=4704690&cc=jp&l=japanese",
       "checkedAt": "2026-12-18T23:42:07.229Z",
-      "status": "ok",
-      "discounted": true,
-      "articleUrls": [
-        "https://automaton-media.com/articles/newsjp/20261218-485781"
-      ],
-      "deadlineStatus": "unknown",
-      "followUpdateStatus": "none"
+      "status": "cached"
     },
     {
       "kind": "steam",
       "appId": 2929250,
       "url": "https://store.steampowered.com/api/appdetails?appids=2929250&cc=jp&l=japanese",
       "checkedAt": "2026-12-18T23:42:07.229Z",
-      "status": "ok",
-      "discounted": true,
-      "articleUrls": [
-        "https://automaton-media.com/articles/newsjp/20261218-485781"
-      ],
-      "deadlineStatus": "verified",
-      "followUpdateStatus": "none"
+      "status": "cached"
     },
     {
       "kind": "steam",
       "appId": 2129530,
       "url": "https://store.steampowered.com/api/appdetails?appids=2129530&cc=jp&l=japanese",
       "checkedAt": "2026-12-18T23:42:07.229Z",
-      "status": "ok",
-      "discounted": true,
-      "articleUrls": [
-        "https://automaton-media.com/articles/newsjp/20261218-485781"
-      ],
-      "deadlineStatus": "verified",
-      "followUpdateStatus": "none"
+      "status": "cached"
     },
     {
       "kind": "steam",
       "appId": 3932890,
       "url": "https://store.steampowered.com/api/appdetails?appids=3932890&cc=jp&l=japanese",
       "checkedAt": "2026-12-18T23:42:07.229Z",
-      "status": "ok",
-      "discounted": true,
-      "articleUrls": [
-        "https://automaton-media.com/articles/newsjp/20261218-485781"
-      ],
-      "deadlineStatus": "unknown",
-      "followUpdateStatus": "none"
+      "status": "cached"
     },
     {
       "kind": "steam",
       "appId": 1174180,
       "url": "https://store.steampowered.com/api/appdetails?appids=1174180&cc=jp&l=japanese",
       "checkedAt": "2026-12-18T23:42:07.229Z",
-      "status": "ok",
-      "discounted": true,
-      "articleUrls": [
-        "https://automaton-media.com/articles/newsjp/20261218-485781"
-      ],
-      "deadlineStatus": "verified",
-      "followUpdateStatus": "none"
+      "status": "cached"
     },
     {
       "kind": "steam",
       "appId": 2246340,
       "url": "https://store.steampowered.com/api/appdetails?appids=2246340&cc=jp&l=japanese",
       "checkedAt": "2026-12-18T23:42:07.229Z",
-      "status": "ok",
-      "discounted": true,
-      "articleUrls": [
-        "https://automaton-media.com/articles/newsjp/20261218-485781"
-      ],
-      "deadlineStatus": "unknown",
-      "followUpdateStatus": "verified"
+      "status": "cached"
     },
     {
       "kind": "steam",
       "appId": 1478500,
       "url": "https://store.steampowered.com/api/appdetails?appids=1478500&cc=jp&l=japanese",
       "checkedAt": "2026-12-18T23:42:07.229Z",
-      "status": "ok",
-      "discounted": true,
-      "articleUrls": [
-        "https://automaton-media.com/articles/newsjp/20261218-485781"
-      ],
-      "deadlineStatus": "verified",
-      "followUpdateStatus": "verified"
+      "status": "cached"
     },
     {
       "kind": "steam",
       "appId": 4001890,
       "url": "https://store.steampowered.com/api/appdetails?appids=4001890&cc=jp&l=japanese",
       "checkedAt": "2026-12-18T23:42:07.229Z",
-      "status": "ok",
-      "discounted": true,
-      "articleUrls": [
-        "https://automaton-media.com/articles/newsjp/20261218-485781"
-      ],
-      "deadlineStatus": "verified",
-      "followUpdateStatus": "verified"
+      "status": "cached"
     },
     {
       "kind": "steam",
       "appId": 1364780,
       "url": "https://store.steampowered.com/api/appdetails?appids=1364780&cc=jp&l=japanese",
       "checkedAt": "2026-12-18T23:42:07.229Z",
-      "status": "ok",
-      "discounted": true,
-      "articleUrls": [
-        "https://automaton-media.com/articles/newsjp/20261218-485781"
-      ],
-      "deadlineStatus": "verified",
-      "followUpdateStatus": "none"
+      "status": "cached"
     },
     {
       "kind": "steam",
       "appId": 2331020,
       "url": "https://store.steampowered.com/api/appdetails?appids=2331020&cc=jp&l=japanese",
       "checkedAt": "2026-12-18T23:42:07.229Z",
-      "status": "ok",
-      "discounted": true,
-      "articleUrls": [
-        "https://automaton-media.com/articles/newsjp/20261218-485781"
-      ],
-      "deadlineStatus": "verified",
-      "followUpdateStatus": "none"
+      "status": "cached"
     }
   ]
 }

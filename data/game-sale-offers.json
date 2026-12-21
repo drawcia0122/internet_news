@@ -1,9 +1,3200 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T16:16:00.184Z",
+  "generatedAt": "2026-12-21T23:06:58.945Z",
   "country": "JP",
   "currency": "JPY",
   "status": "ok",
-  "items": [],
-  "sources": []
+  "items": [
+    {
+      "id": "steam:3061810",
+      "appId": 3061810,
+      "title": "龍が如く８外伝 Pirates in Hawaii",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/3061810/?cc=jp&l=japanese",
+      "regularPrice": 6930,
+      "salePrice": 1386,
+      "discountPercent": 80,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "endsAt": null,
+      "deadlineSource": null,
+      "freshUntil": "2026-12-22T05:06:58.945Z",
+      "priceValidUntil": "2026-12-22T23:06:58.945Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=3061810&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3061810/header_japanese.jpg?t=1797348869",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261220-486195",
+          "title": "『龍が如く８外伝』は80％オフで1386円。『ファイナルファンタジーVII リメイク インターグレード』は82％オフで1000円切り。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-20T07:35:24.000Z",
+          "topicId": "auto-games-龍が如く-外伝-は80-オフで1386円-ファイナルファンタジーvii-リメイク-インターグレード-は82-オフで1000円切り-今週の高割引率pcゲーム-automaton-media.com/articles/newsjp/20261220-486195",
+          "gameTitle": "龍が如く８外伝 Pirates in Hawaii"
+        }
+      ],
+      "featuredInArticle": true,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 3061810
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "date": "2025-02-20",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=3061810&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:629820",
+      "appId": 629820,
+      "title": "Maneater",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/629820/?cc=jp&l=japanese",
+      "regularPrice": 4180,
+      "salePrice": 418,
+      "discountPercent": 90,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A629820%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/629820/?cc=jp&l=japanese",
+        "appId": 629820,
+        "packageId": 171272,
+        "discountEndDate": 1799085600,
+        "checkedAt": "2026-12-21T23:06:58.945Z",
+        "regularPrice": 4180,
+        "salePrice": 418,
+        "discountPercent": 90,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-22T05:06:58.945Z",
+      "priceValidUntil": "2026-12-22T23:06:58.945Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=629820&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/629820/header.jpg?t=1789673023",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261220-486195",
+          "title": "『龍が如く８外伝』は80％オフで1386円。『ファイナルファンタジーVII リメイク インターグレード』は82％オフで1000円切り。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-20T07:35:24.000Z",
+          "topicId": "auto-games-龍が如く-外伝-は80-オフで1386円-ファイナルファンタジーvii-リメイク-インターグレード-は82-オフで1000円切り-今週の高割引率pcゲーム-automaton-media.com/articles/newsjp/20261220-486195",
+          "gameTitle": "Maneater"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 629820
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "date": "2021-05-25",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=629820&cc=jp&l=japanese",
+            "verified": true
+          }
+        },
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 629820
+          },
+          "kind": "update",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "eventId": "steam-announcement-3145198204744741835",
+          "date": "2021-12-08T16:05:01.000Z",
+          "title": "Maneater Truth Quest Hotfix 3 Is Now Live",
+          "eventType": "release-notes",
+          "source": {
+            "kind": "official-game",
+            "gameKey": "steam:629820",
+            "url": "https://steamcommunity.com/ogg/629820/announcements/detail/3145198204744741835",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:1545560",
+      "appId": 1545560,
+      "title": "Shadow Gambit: The Cursed Crew シャドウ・ガンビット：カリブの呪い",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/1545560/?cc=jp&l=japanese",
+      "regularPrice": 3980,
+      "salePrice": 796,
+      "discountPercent": 80,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A1545560%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/1545560/?cc=jp&l=japanese",
+        "appId": 1545560,
+        "packageId": 545820,
+        "discountEndDate": 1799085600,
+        "checkedAt": "2026-12-21T23:06:58.945Z",
+        "regularPrice": 3980,
+        "salePrice": 796,
+        "discountPercent": 80,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-22T05:06:58.945Z",
+      "priceValidUntil": "2026-12-22T23:06:58.945Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=1545560&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1545560/e73a52f7eafa4058dac5c43e79148b873ed2cd52/header_japanese.jpg?t=1797518024",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261220-486195",
+          "title": "『龍が如く８外伝』は80％オフで1386円。『ファイナルファンタジーVII リメイク インターグレード』は82％オフで1000円切り。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-20T07:35:24.000Z",
+          "topicId": "auto-games-龍が如く-外伝-は80-オフで1386円-ファイナルファンタジーvii-リメイク-インターグレード-は82-オフで1000円切り-今週の高割引率pcゲーム-automaton-media.com/articles/newsjp/20261220-486195",
+          "gameTitle": "Shadow Gambit: The Cursed Crew シャドウ・ガンビット：カリブの呪い"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 1545560
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "date": "2023-08-17",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=1545560&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:2134770",
+      "appId": 2134770,
+      "title": "SteamWorld Build",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/2134770/?cc=jp&l=japanese",
+      "regularPrice": 2800,
+      "salePrice": 420,
+      "discountPercent": 85,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A2134770%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/2134770/?cc=jp&l=japanese",
+        "appId": 2134770,
+        "packageId": 763640,
+        "discountEndDate": 1799085600,
+        "checkedAt": "2026-12-21T23:06:58.945Z",
+        "regularPrice": 2800,
+        "salePrice": 420,
+        "discountPercent": 85,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-22T05:06:58.945Z",
+      "priceValidUntil": "2026-12-22T23:06:58.945Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=2134770&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2134770/header.jpg?t=1759330706",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261220-486195",
+          "title": "『龍が如く８外伝』は80％オフで1386円。『ファイナルファンタジーVII リメイク インターグレード』は82％オフで1000円切り。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-20T07:35:24.000Z",
+          "topicId": "auto-games-龍が如く-外伝-は80-オフで1386円-ファイナルファンタジーvii-リメイク-インターグレード-は82-オフで1000円切り-今週の高割引率pcゲーム-automaton-media.com/articles/newsjp/20261220-486195",
+          "gameTitle": "SteamWorld Build"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 2134770
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "date": "2023-12-01",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=2134770&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:1336490",
+      "appId": 1336490,
+      "title": "Against the Storm アゲインスト・ザ・ストーム",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/1336490/?cc=jp&l=japanese",
+      "regularPrice": 2980,
+      "salePrice": 298,
+      "discountPercent": 90,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A1336490%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/1336490/?cc=jp&l=japanese",
+        "appId": 1336490,
+        "packageId": 467072,
+        "discountEndDate": 1799085600,
+        "checkedAt": "2026-12-21T23:06:58.945Z",
+        "regularPrice": 2980,
+        "salePrice": 298,
+        "discountPercent": 90,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-22T05:06:58.945Z",
+      "priceValidUntil": "2026-12-22T23:06:58.945Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=1336490&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1336490/55e6b9fefcbdf0e9a45b8f136889f97993eed75c/header_japanese.jpg?t=1797516394",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195",
+        "https://news.denfaminicogamer.jp/news/261220i"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261220-486195",
+          "title": "『龍が如く８外伝』は80％オフで1386円。『ファイナルファンタジーVII リメイク インターグレード』は82％オフで1000円切り。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-20T07:35:24.000Z",
+          "topicId": "auto-games-龍が如く-外伝-は80-オフで1386円-ファイナルファンタジーvii-リメイク-インターグレード-は82-オフで1000円切り-今週の高割引率pcゲーム-automaton-media.com/articles/newsjp/20261220-486195",
+          "gameTitle": "Against the Storm アゲインスト・ザ・ストーム"
+        },
+        {
+          "url": "https://news.denfaminicogamer.jp/news/261220i",
+          "title": "【2980円→298円】高評価街づくり×ローグライクゲーム『アゲインスト・ザ・ストーム』がSteamで“90％オフ”のお得すぎるセール中。街づくりの“一番楽しい立ち上げ期”だけを何度も楽しめる",
+          "publishedAt": "2026-12-20T04:28:25.000Z",
+          "topicId": "auto-games-2980円-298円-高評価街づくり-ローグライクゲーム-アゲインスト・ザ・ストーム-がsteamで-90-オフ-のお得すぎるセール中-街づくりの-一番楽しい立-news.denfaminicogamer.jp/news/261220i",
+          "gameTitle": "アゲインスト・ザ・ストーム"
+        }
+      ],
+      "featuredInArticle": true,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 1336490
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "date": "2023-12-08",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=1336490&cc=jp&l=japanese",
+            "verified": true
+          }
+        },
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 1336490
+          },
+          "kind": "update",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "eventId": "steam-announcement-703283562262039094",
+          "date": "2026-11-03T08:26:10.000Z",
+          "title": "Patch 1.11.5 (Rebel Hideout, Homesick)",
+          "eventType": "release-notes",
+          "source": {
+            "kind": "official-game",
+            "gameKey": "steam:1336490",
+            "url": "https://steamcommunity.com/ogg/1336490/announcements/detail/703283562262039094",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:2751000",
+      "appId": 2751000,
+      "title": "プリンス オブ ペルシャ 失われた王冠",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/2751000/?cc=jp&l=japanese",
+      "regularPrice": 4180,
+      "salePrice": 836,
+      "discountPercent": 80,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "endsAt": null,
+      "deadlineSource": null,
+      "freshUntil": "2026-12-22T05:06:58.945Z",
+      "priceValidUntil": "2026-12-22T23:06:58.945Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=2751000&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2751000/header.jpg?t=1777993930",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261220-486195",
+          "title": "『龍が如く８外伝』は80％オフで1386円。『ファイナルファンタジーVII リメイク インターグレード』は82％オフで1000円切り。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-20T07:35:24.000Z",
+          "topicId": "auto-games-龍が如く-外伝-は80-オフで1386円-ファイナルファンタジーvii-リメイク-インターグレード-は82-オフで1000円切り-今週の高割引率pcゲーム-automaton-media.com/articles/newsjp/20261220-486195",
+          "gameTitle": "プリンス オブ ペルシャ 失われた王冠"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 2751000
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "date": "2024-08-08",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=2751000&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:1681430",
+      "appId": 1681430,
+      "title": "RoboCop: Rogue City",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/1681430/?cc=jp&l=japanese",
+      "regularPrice": 4500,
+      "salePrice": 450,
+      "discountPercent": 90,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A1681430%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/1681430/?cc=jp&l=japanese",
+        "appId": 1681430,
+        "packageId": 934741,
+        "discountEndDate": 1799085600,
+        "checkedAt": "2026-12-21T23:06:58.945Z",
+        "regularPrice": 4500,
+        "salePrice": 450,
+        "discountPercent": 90,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-22T05:06:58.945Z",
+      "priceValidUntil": "2026-12-22T23:06:58.945Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=1681430&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1681430/header.jpg?t=1778174302",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261220-486195",
+          "title": "『龍が如く８外伝』は80％オフで1386円。『ファイナルファンタジーVII リメイク インターグレード』は82％オフで1000円切り。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-20T07:35:24.000Z",
+          "topicId": "auto-games-龍が如く-外伝-は80-オフで1386円-ファイナルファンタジーvii-リメイク-インターグレード-は82-オフで1000円切り-今週の高割引率pcゲーム-automaton-media.com/articles/newsjp/20261220-486195",
+          "gameTitle": "RoboCop: Rogue City"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 1681430
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "date": "2023-11-02",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=1681430&cc=jp&l=japanese",
+            "verified": true
+          }
+        },
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 1681430
+          },
+          "kind": "update",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "eventId": "steam-announcement-518593743825141845",
+          "date": "2025-07-20T16:29:23.000Z",
+          "title": "Patch Notes",
+          "eventType": "release-notes",
+          "source": {
+            "kind": "official-game",
+            "gameKey": "steam:1681430",
+            "url": "https://steamcommunity.com/ogg/1681430/announcements/detail/518593743825141845",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:2290180",
+      "appId": 2290180,
+      "title": "Riders Republic",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/2290180/?cc=jp&l=japanese",
+      "regularPrice": 5610,
+      "salePrice": 561,
+      "discountPercent": 90,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A2290180%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/2290180/?cc=jp&l=japanese",
+        "appId": 2290180,
+        "packageId": 821602,
+        "discountEndDate": 1799085600,
+        "checkedAt": "2026-12-21T23:06:58.945Z",
+        "regularPrice": 5610,
+        "salePrice": 561,
+        "discountPercent": 90,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-22T05:06:58.945Z",
+      "priceValidUntil": "2026-12-22T23:06:58.945Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=2290180&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2290180/5427bea5b9a92b69a446b70af45e52a0f6919826/header_alt_assets_6.jpg?t=1796892686",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261220-486195",
+          "title": "『龍が如く８外伝』は80％オフで1386円。『ファイナルファンタジーVII リメイク インターグレード』は82％オフで1000円切り。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-20T07:35:24.000Z",
+          "topicId": "auto-games-龍が如く-外伝-は80-オフで1386円-ファイナルファンタジーvii-リメイク-インターグレード-は82-オフで1000円切り-今週の高割引率pcゲーム-automaton-media.com/articles/newsjp/20261220-486195",
+          "gameTitle": "Riders Republic"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 2290180
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "date": "2023-06-08",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=2290180&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:686810",
+      "appId": 686810,
+      "title": "Hell Let Loose",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/686810/?cc=jp&l=japanese",
+      "regularPrice": 5500,
+      "salePrice": 1100,
+      "discountPercent": 80,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A686810%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/686810/?cc=jp&l=japanese",
+        "appId": 686810,
+        "packageId": 196643,
+        "discountEndDate": 1799085600,
+        "checkedAt": "2026-12-21T23:06:58.945Z",
+        "regularPrice": 5500,
+        "salePrice": 1100,
+        "discountPercent": 80,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-22T05:06:58.945Z",
+      "priceValidUntil": "2026-12-22T23:06:58.945Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=686810&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/686810/e6ed2c89de329524797fb1d7c6c711eb1a26f857/header_alt_assets_7.jpg?t=1797604699",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261220-486195",
+          "title": "『龍が如く８外伝』は80％オフで1386円。『ファイナルファンタジーVII リメイク インターグレード』は82％オフで1000円切り。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-20T07:35:24.000Z",
+          "topicId": "auto-games-龍が如く-外伝-は80-オフで1386円-ファイナルファンタジーvii-リメイク-インターグレード-は82-オフで1000円切り-今週の高割引率pcゲーム-automaton-media.com/articles/newsjp/20261220-486195",
+          "gameTitle": "Hell Let Loose"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 686810
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "date": "2021-07-27",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=686810&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:1462040",
+      "appId": 1462040,
+      "title": "FINAL FANTASY VII REMAKE INTERGRADE",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/1462040/?cc=jp&l=japanese",
+      "regularPrice": 5478,
+      "salePrice": 986,
+      "discountPercent": 82,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A1462040%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/1462040/?cc=jp&l=japanese",
+        "appId": 1462040,
+        "packageId": 698138,
+        "discountEndDate": 1799085600,
+        "checkedAt": "2026-12-21T23:06:58.945Z",
+        "regularPrice": 5478,
+        "salePrice": 986,
+        "discountPercent": 82,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-22T05:06:58.945Z",
+      "priceValidUntil": "2026-12-22T23:06:58.945Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=1462040&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1462040/67aebedbdfc261278fc5e3cd45b519212ac0555a/header.jpg?t=1796384219",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261220-486195",
+          "title": "『龍が如く８外伝』は80％オフで1386円。『ファイナルファンタジーVII リメイク インターグレード』は82％オフで1000円切り。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-20T07:35:24.000Z",
+          "topicId": "auto-games-龍が如く-外伝-は80-オフで1386円-ファイナルファンタジーvii-リメイク-インターグレード-は82-オフで1000円切り-今週の高割引率pcゲーム-automaton-media.com/articles/newsjp/20261220-486195",
+          "gameTitle": "FINAL FANTASY VII REMAKE INTERGRADE"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 1462040
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "date": "2022-06-17",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=1462040&cc=jp&l=japanese",
+            "verified": true
+          }
+        },
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 1462040
+          },
+          "kind": "update",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "eventId": "steam-announcement-540004715080974852",
+          "date": "2026-02-18T04:43:14.000Z",
+          "title": "Announcing the release of version 1.007",
+          "eventType": "release-notes",
+          "source": {
+            "kind": "official-game",
+            "gameKey": "steam:1462040",
+            "url": "https://steamcommunity.com/ogg/1462040/announcements/detail/540004715080974852",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:1030830",
+      "appId": 1030830,
+      "title": "マフィアII コンプリート・エディション",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/1030830/?cc=jp&l=japanese",
+      "regularPrice": 3300,
+      "salePrice": 660,
+      "discountPercent": 80,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "endsAt": null,
+      "deadlineSource": null,
+      "freshUntil": "2026-12-22T05:06:58.945Z",
+      "priceValidUntil": "2026-12-22T23:06:58.945Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=1030830&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030830/header.jpg?t=1795032851",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261220-486195",
+          "title": "『龍が如く８外伝』は80％オフで1386円。『ファイナルファンタジーVII リメイク インターグレード』は82％オフで1000円切り。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-20T07:35:24.000Z",
+          "topicId": "auto-games-龍が如く-外伝-は80-オフで1386円-ファイナルファンタジーvii-リメイク-インターグレード-は82-オフで1000円切り-今週の高割引率pcゲーム-automaton-media.com/articles/newsjp/20261220-486195",
+          "gameTitle": "マフィアII コンプリート・エディション"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 1030830
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "date": "2020-05-19",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=1030830&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:990080",
+      "appId": 990080,
+      "title": "ホグワーツ・レガシー",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/990080/?cc=jp&l=japanese",
+      "regularPrice": 8778,
+      "salePrice": 877,
+      "discountPercent": 90,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A990080%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/990080/?cc=jp&l=japanese",
+        "appId": 990080,
+        "packageId": 822363,
+        "discountEndDate": 1799085600,
+        "checkedAt": "2026-12-21T23:06:58.945Z",
+        "regularPrice": 8778,
+        "salePrice": 877,
+        "discountPercent": 90,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-22T05:06:58.945Z",
+      "priceValidUntil": "2026-12-22T23:06:58.945Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=990080&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/be2971b1023bccb04f993887d70ef4d2060262cf/header.jpg?t=1790708992",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261220-486195",
+          "title": "『龍が如く８外伝』は80％オフで1386円。『ファイナルファンタジーVII リメイク インターグレード』は82％オフで1000円切り。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-20T07:35:24.000Z",
+          "topicId": "auto-games-龍が如く-外伝-は80-オフで1386円-ファイナルファンタジーvii-リメイク-インターグレード-は82-オフで1000円切り-今週の高割引率pcゲーム-automaton-media.com/articles/newsjp/20261220-486195",
+          "gameTitle": "ホグワーツ・レガシー"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 990080
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "date": "2023-02-10",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=990080&cc=jp&l=japanese",
+            "verified": true
+          }
+        },
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 990080
+          },
+          "kind": "update",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "eventId": "steam-announcement-675138605143819381",
+          "date": "2026-12-01T16:07:49.000Z",
+          "title": "Hogwarts Legacy PC Patch – December 1st, 2026",
+          "eventType": "release-notes",
+          "source": {
+            "kind": "official-game",
+            "gameKey": "steam:990080",
+            "url": "https://steamcommunity.com/ogg/990080/announcements/detail/675138605143819381",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:2951440",
+      "appId": 2951440,
+      "title": "Retro Rail: Japan!",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/2951440/?cc=jp&l=japanese",
+      "regularPrice": 985,
+      "salePrice": 788,
+      "discountPercent": 20,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "endsAt": "2026-12-28T18:00:48.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A2951440%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/2951440/?cc=jp&l=japanese",
+        "appId": 2951440,
+        "packageId": 1050938,
+        "discountEndDate": 1798480848,
+        "checkedAt": "2026-12-21T23:06:58.945Z",
+        "regularPrice": 985,
+        "salePrice": 788,
+        "discountPercent": 20,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-22T05:06:58.945Z",
+      "priceValidUntil": "2026-12-22T23:06:58.945Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=2951440&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2951440/f0011618e81989014a9c30ca52c67c16adaff627/header.jpg?t=1797304550",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261220-486195",
+          "title": "『龍が如く８外伝』は80％オフで1386円。『ファイナルファンタジーVII リメイク インターグレード』は82％オフで1000円切り。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-20T07:35:24.000Z",
+          "topicId": "auto-games-龍が如く-外伝-は80-オフで1386円-ファイナルファンタジーvii-リメイク-インターグレード-は82-オフで1000円切り-今週の高割引率pcゲーム-automaton-media.com/articles/newsjp/20261220-486195",
+          "gameTitle": "Retro Rail: Japan!"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 2951440
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "date": "2026-12-14",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=2951440&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:5551820",
+      "appId": 5551820,
+      "title": "Pave The Universe",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/5551820/?cc=jp&l=japanese",
+      "regularPrice": 1250,
+      "salePrice": 937,
+      "discountPercent": 25,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "endsAt": "2026-12-29T18:00:38.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A5551820%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/5551820/?cc=jp&l=japanese",
+        "appId": 5551820,
+        "packageId": 1914512,
+        "discountEndDate": 1798567238,
+        "checkedAt": "2026-12-21T23:06:58.945Z",
+        "regularPrice": 1250,
+        "salePrice": 937,
+        "discountPercent": 25,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-22T05:06:58.945Z",
+      "priceValidUntil": "2026-12-22T23:06:58.945Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=5551820&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5551820/d7eac691429f8d8faae4fcf02f51d94665fa6b74/header.jpg?t=1797514951",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261220-486195",
+          "title": "『龍が如く８外伝』は80％オフで1386円。『ファイナルファンタジーVII リメイク インターグレード』は82％オフで1000円切り。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-20T07:35:24.000Z",
+          "topicId": "auto-games-龍が如く-外伝-は80-オフで1386円-ファイナルファンタジーvii-リメイク-インターグレード-は82-オフで1000円切り-今週の高割引率pcゲーム-automaton-media.com/articles/newsjp/20261220-486195",
+          "gameTitle": "Pave The Universe"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 5551820
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "date": "2026-12-15",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=5551820&cc=jp&l=japanese",
+            "verified": true
+          }
+        },
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 5551820
+          },
+          "kind": "update",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "eventId": "steam-announcement-761834895844574810",
+          "date": "2026-12-21T19:18:01.000Z",
+          "title": "Hotfix 1.0.3: Paver Painter & Lots of Fixes",
+          "eventType": "release-notes",
+          "source": {
+            "kind": "official-game",
+            "gameKey": "steam:5551820",
+            "url": "https://steamcommunity.com/ogg/5551820/announcements/detail/761834895844574810",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:3216520",
+      "appId": 3216520,
+      "title": "Sandcastle  |  サンドキャッスル",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/3216520/?cc=jp&l=japanese",
+      "regularPrice": 1400,
+      "salePrice": 980,
+      "discountPercent": 30,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "endsAt": null,
+      "deadlineSource": null,
+      "freshUntil": "2026-12-22T05:06:58.945Z",
+      "priceValidUntil": "2026-12-22T23:06:58.945Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=3216520&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/5180078bc357fcbc4398e5019c57c8f16a6b242f/header_japanese.jpg?t=1797358769",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261220-486195",
+          "title": "『龍が如く８外伝』は80％オフで1386円。『ファイナルファンタジーVII リメイク インターグレード』は82％オフで1000円切り。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-20T07:35:24.000Z",
+          "topicId": "auto-games-龍が如く-外伝-は80-オフで1386円-ファイナルファンタジーvii-リメイク-インターグレード-は82-オフで1000円切り-今週の高割引率pcゲーム-automaton-media.com/articles/newsjp/20261220-486195",
+          "gameTitle": "Sandcastle | サンドキャッスル"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 3216520
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "date": "2026-12-15",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=3216520&cc=jp&l=japanese",
+            "verified": true
+          }
+        },
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 3216520
+          },
+          "kind": "update",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "eventId": "steam-announcement-662755701940027726",
+          "date": "2026-12-17T12:21:51.000Z",
+          "title": "V1.0.2 - Toy objective rework",
+          "eventType": "release-notes",
+          "source": {
+            "kind": "official-game",
+            "gameKey": "steam:3216520",
+            "url": "https://steamcommunity.com/ogg/3216520/announcements/detail/662755701940027726",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:5395260",
+      "appId": 5395260,
+      "title": "JAPAN BUS SIMULATOR",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/5395260/?cc=jp&l=japanese",
+      "regularPrice": 3980,
+      "salePrice": 2985,
+      "discountPercent": 25,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "endsAt": "2026-12-31T18:00:01.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A5395260%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/5395260/?cc=jp&l=japanese",
+        "appId": 5395260,
+        "packageId": 1862961,
+        "discountEndDate": 1798740001,
+        "checkedAt": "2026-12-21T23:06:58.945Z",
+        "regularPrice": 3980,
+        "salePrice": 2985,
+        "discountPercent": 25,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-22T05:06:58.945Z",
+      "priceValidUntil": "2026-12-22T23:06:58.945Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=5395260&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5395260/d135b1cd13b690fa4b8582e10355143f05799906/header_japanese.jpg?t=1797570182",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261220-486195",
+          "title": "『龍が如く８外伝』は80％オフで1386円。『ファイナルファンタジーVII リメイク インターグレード』は82％オフで1000円切り。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-20T07:35:24.000Z",
+          "topicId": "auto-games-龍が如く-外伝-は80-オフで1386円-ファイナルファンタジーvii-リメイク-インターグレード-は82-オフで1000円切り-今週の高割引率pcゲーム-automaton-media.com/articles/newsjp/20261220-486195",
+          "gameTitle": "JAPAN BUS SIMULATOR"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 5395260
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "date": "2026-12-17",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=5395260&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:2302660",
+      "appId": 2302660,
+      "title": "文字化化：Homicipher",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/2302660/?cc=jp&l=japanese",
+      "regularPrice": 1600,
+      "salePrice": 1440,
+      "discountPercent": 10,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "endsAt": null,
+      "deadlineSource": null,
+      "freshUntil": "2026-12-22T05:06:58.945Z",
+      "priceValidUntil": "2026-12-22T23:06:58.945Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=2302660&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2302660/header_japanese.jpg?t=1754307794",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261219-486072"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261219-486072",
+          "title": "Steamウィンターセールで“ワケあり男”に堕ちるインディー恋愛ゲーム10選。言葉の通じない「ホラー男子」、勘で育てる「たぶん将来イケメン」、妙な恋に目覚めるチャンス",
+          "publishedAt": "2026-12-19T05:25:13.000Z",
+          "topicId": "auto-games-steamウィンターセールで-ワケあり男-に堕ちるインディー恋愛ゲーム10選-言葉の通じない-ホラー男子-勘で育てる-たぶん将来イケメン-妙な恋に目覚めるチャン-automaton-media.com/articles/newsjp/20261219-486072",
+          "gameTitle": "■『文字化化：Homicipher』"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 2302660
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "date": "2024-11-01",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=2302660&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:2734450",
+      "appId": 2734450,
+      "title": "FolieFatale ～病ンデレ男に堕とされる～",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/2734450/?cc=jp&l=japanese",
+      "regularPrice": 700,
+      "salePrice": 560,
+      "discountPercent": 20,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "endsAt": null,
+      "deadlineSource": null,
+      "freshUntil": "2026-12-22T05:06:58.945Z",
+      "priceValidUntil": "2026-12-22T23:06:58.945Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=2734450&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2734450/header_japanese.jpg?t=1797619714",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261219-486072"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261219-486072",
+          "title": "Steamウィンターセールで“ワケあり男”に堕ちるインディー恋愛ゲーム10選。言葉の通じない「ホラー男子」、勘で育てる「たぶん将来イケメン」、妙な恋に目覚めるチャンス",
+          "publishedAt": "2026-12-19T05:25:13.000Z",
+          "topicId": "auto-games-steamウィンターセールで-ワケあり男-に堕ちるインディー恋愛ゲーム10選-言葉の通じない-ホラー男子-勘で育てる-たぶん将来イケメン-妙な恋に目覚めるチャン-automaton-media.com/articles/newsjp/20261219-486072",
+          "gameTitle": "■『FolieFatale ～病ンデレ男に堕とされる～』"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 2734450
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "date": "2024-05-30",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=2734450&cc=jp&l=japanese",
+            "verified": true
+          }
+        },
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 2734450
+          },
+          "kind": "update",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "eventId": "steam-announcement-4190117569855207503",
+          "date": "2024-06-22T13:02:40.000Z",
+          "title": "hotfix 20240622",
+          "eventType": "release-notes",
+          "source": {
+            "kind": "official-game",
+            "gameKey": "steam:2734450",
+            "url": "https://steamcommunity.com/ogg/2734450/announcements/detail/4190117569855207503",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:4593380",
+      "appId": 4593380,
+      "title": "イケ勘 - イケメンになるかどうか勘で付き合うゲーム -",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/4593380/?cc=jp&l=japanese",
+      "regularPrice": 580,
+      "salePrice": 464,
+      "discountPercent": 20,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A4593380%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/4593380/?cc=jp&l=japanese",
+        "appId": 4593380,
+        "packageId": 1600848,
+        "discountEndDate": 1799085600,
+        "checkedAt": "2026-12-21T23:06:58.945Z",
+        "regularPrice": 580,
+        "salePrice": 464,
+        "discountPercent": 20,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-22T05:06:58.945Z",
+      "priceValidUntil": "2026-12-22T23:06:58.945Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=4593380&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4593380/7af8dbe3d856a577565a67505b2acce149f27ae5/header.jpg?t=1795173238",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261219-486072"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261219-486072",
+          "title": "Steamウィンターセールで“ワケあり男”に堕ちるインディー恋愛ゲーム10選。言葉の通じない「ホラー男子」、勘で育てる「たぶん将来イケメン」、妙な恋に目覚めるチャンス",
+          "publishedAt": "2026-12-19T05:25:13.000Z",
+          "topicId": "auto-games-steamウィンターセールで-ワケあり男-に堕ちるインディー恋愛ゲーム10選-言葉の通じない-ホラー男子-勘で育てる-たぶん将来イケメン-妙な恋に目覚めるチャン-automaton-media.com/articles/newsjp/20261219-486072",
+          "gameTitle": "■『イケ勘 – イケメンになるかどうか勘で付き合うゲーム -』"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 4593380
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "date": "2026-11-16",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=4593380&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:2101130",
+      "appId": 2101130,
+      "title": "狂気より愛をこめて",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/2101130/?cc=jp&l=japanese",
+      "regularPrice": 1680,
+      "salePrice": 840,
+      "discountPercent": 50,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A2101130%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/2101130/?cc=jp&l=japanese",
+        "appId": 2101130,
+        "packageId": 750924,
+        "discountEndDate": 1799085600,
+        "checkedAt": "2026-12-21T23:06:58.945Z",
+        "regularPrice": 1680,
+        "salePrice": 840,
+        "discountPercent": 50,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-22T05:06:58.945Z",
+      "priceValidUntil": "2026-12-22T23:06:58.945Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=2101130&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101130/header_japanese.jpg?t=1748829226",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261219-486072"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261219-486072",
+          "title": "Steamウィンターセールで“ワケあり男”に堕ちるインディー恋愛ゲーム10選。言葉の通じない「ホラー男子」、勘で育てる「たぶん将来イケメン」、妙な恋に目覚めるチャンス",
+          "publishedAt": "2026-12-19T05:25:13.000Z",
+          "topicId": "auto-games-steamウィンターセールで-ワケあり男-に堕ちるインディー恋愛ゲーム10選-言葉の通じない-ホラー男子-勘で育てる-たぶん将来イケメン-妙な恋に目覚めるチャン-automaton-media.com/articles/newsjp/20261219-486072",
+          "gameTitle": "■『狂気より愛をこめて』"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 2101130
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "date": "2023-07-17",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=2101130&cc=jp&l=japanese",
+            "verified": true
+          }
+        },
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 2101130
+          },
+          "kind": "update",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "eventId": "steam-announcement-607542212129981078",
+          "date": "2025-08-18T03:04:00.000Z",
+          "title": "Update 3.3.2",
+          "eventType": "release-notes",
+          "source": {
+            "kind": "official-game",
+            "gameKey": "steam:2101130",
+            "url": "https://steamcommunity.com/ogg/2101130/announcements/detail/607542212129981078",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:4635180",
+      "appId": 4635180,
+      "title": "座敷童カレシ ILOVEラーメン",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/4635180/?cc=jp&l=japanese",
+      "regularPrice": 1200,
+      "salePrice": 900,
+      "discountPercent": 25,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A4635180%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/4635180/?cc=jp&l=japanese",
+        "appId": 4635180,
+        "packageId": 1614340,
+        "discountEndDate": 1799085600,
+        "checkedAt": "2026-12-21T23:06:58.945Z",
+        "regularPrice": 1200,
+        "salePrice": 900,
+        "discountPercent": 25,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-22T05:06:58.945Z",
+      "priceValidUntil": "2026-12-22T23:06:58.945Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=4635180&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4635180/cd3cfb769017b933d6e529491420fc7075cca784/header.jpg?t=1793952179",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261219-486072"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261219-486072",
+          "title": "Steamウィンターセールで“ワケあり男”に堕ちるインディー恋愛ゲーム10選。言葉の通じない「ホラー男子」、勘で育てる「たぶん将来イケメン」、妙な恋に目覚めるチャンス",
+          "publishedAt": "2026-12-19T05:25:13.000Z",
+          "topicId": "auto-games-steamウィンターセールで-ワケあり男-に堕ちるインディー恋愛ゲーム10選-言葉の通じない-ホラー男子-勘で育てる-たぶん将来イケメン-妙な恋に目覚めるチャン-automaton-media.com/articles/newsjp/20261219-486072",
+          "gameTitle": "■『座敷童カレシ ILOVEラーメン』"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 4635180
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "date": "2026-11-06",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=4635180&cc=jp&l=japanese",
+            "verified": true
+          }
+        },
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 4635180
+          },
+          "kind": "update",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "eventId": "steam-announcement-704410734010826804",
+          "date": "2026-11-11T10:04:49.000Z",
+          "title": "11/11 Bug Fix Update",
+          "eventType": "release-notes",
+          "source": {
+            "kind": "official-game",
+            "gameKey": "steam:4635180",
+            "url": "https://steamcommunity.com/ogg/4635180/announcements/detail/704410734010826804",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:3012130",
+      "appId": 3012130,
+      "title": "黄昏のファントム",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/3012130/?cc=jp&l=japanese",
+      "regularPrice": 2100,
+      "salePrice": 840,
+      "discountPercent": 60,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A3012130%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/3012130/?cc=jp&l=japanese",
+        "appId": 3012130,
+        "packageId": 1071355,
+        "discountEndDate": 1799085600,
+        "checkedAt": "2026-12-21T23:06:58.945Z",
+        "regularPrice": 2100,
+        "salePrice": 840,
+        "discountPercent": 60,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-22T05:06:58.945Z",
+      "priceValidUntil": "2026-12-22T23:06:58.945Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=3012130&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3012130/header_japanese.jpg?t=1791447344",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261219-486072"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261219-486072",
+          "title": "Steamウィンターセールで“ワケあり男”に堕ちるインディー恋愛ゲーム10選。言葉の通じない「ホラー男子」、勘で育てる「たぶん将来イケメン」、妙な恋に目覚めるチャンス",
+          "publishedAt": "2026-12-19T05:25:13.000Z",
+          "topicId": "auto-games-steamウィンターセールで-ワケあり男-に堕ちるインディー恋愛ゲーム10選-言葉の通じない-ホラー男子-勘で育てる-たぶん将来イケメン-妙な恋に目覚めるチャン-automaton-media.com/articles/newsjp/20261219-486072",
+          "gameTitle": "■『黄昏のファントム』"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 3012130
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "date": "2024-12-16",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=3012130&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:2070220",
+      "appId": 2070220,
+      "title": "深淵のユカラ",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/2070220/?cc=jp&l=japanese",
+      "regularPrice": 2300,
+      "salePrice": 920,
+      "discountPercent": 60,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "endsAt": null,
+      "deadlineSource": null,
+      "freshUntil": "2026-12-22T05:06:58.945Z",
+      "priceValidUntil": "2026-12-22T23:06:58.945Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=2070220&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2070220/header.jpg?t=1739132424",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261219-486072"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261219-486072",
+          "title": "Steamウィンターセールで“ワケあり男”に堕ちるインディー恋愛ゲーム10選。言葉の通じない「ホラー男子」、勘で育てる「たぶん将来イケメン」、妙な恋に目覚めるチャンス",
+          "publishedAt": "2026-12-19T05:25:13.000Z",
+          "topicId": "auto-games-steamウィンターセールで-ワケあり男-に堕ちるインディー恋愛ゲーム10選-言葉の通じない-ホラー男子-勘で育てる-たぶん将来イケメン-妙な恋に目覚めるチャン-automaton-media.com/articles/newsjp/20261219-486072",
+          "gameTitle": "■『深淵のユカラ』"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 2070220
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "date": "2023-08-21",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=2070220&cc=jp&l=japanese",
+            "verified": true
+          }
+        },
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 2070220
+          },
+          "kind": "update",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "eventId": "steam-announcement-3728475144625268611",
+          "date": "2023-10-04T09:30:02.000Z",
+          "title": "v2.2 Update Released!",
+          "eventType": "release-notes",
+          "source": {
+            "kind": "official-game",
+            "gameKey": "steam:2070220",
+            "url": "https://steamcommunity.com/ogg/2070220/announcements/detail/3728475144625268611",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:3123540",
+      "appId": 3123540,
+      "title": "Lover's Enigma",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/3123540/?cc=jp&l=japanese",
+      "regularPrice": 1500,
+      "salePrice": 1275,
+      "discountPercent": 15,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A3123540%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/3123540/?cc=jp&l=japanese",
+        "appId": 3123540,
+        "packageId": 1109211,
+        "discountEndDate": 1799085600,
+        "checkedAt": "2026-12-21T23:06:58.945Z",
+        "regularPrice": 1500,
+        "salePrice": 1275,
+        "discountPercent": 15,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-22T05:06:58.945Z",
+      "priceValidUntil": "2026-12-22T23:06:58.945Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=3123540&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3123540/header.jpg?t=1781509980",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261219-486072"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261219-486072",
+          "title": "Steamウィンターセールで“ワケあり男”に堕ちるインディー恋愛ゲーム10選。言葉の通じない「ホラー男子」、勘で育てる「たぶん将来イケメン」、妙な恋に目覚めるチャンス",
+          "publishedAt": "2026-12-19T05:25:13.000Z",
+          "topicId": "auto-games-steamウィンターセールで-ワケあり男-に堕ちるインディー恋愛ゲーム10選-言葉の通じない-ホラー男子-勘で育てる-たぶん将来イケメン-妙な恋に目覚めるチャン-automaton-media.com/articles/newsjp/20261219-486072",
+          "gameTitle": "■『Lover’s Enigma』（日本語未対応）"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 3123540
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "date": "2026-05-20",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=3123540&cc=jp&l=japanese",
+            "verified": true
+          }
+        },
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 3123540
+          },
+          "kind": "update",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "eventId": "steam-announcement-716780409378049302",
+          "date": "2026-06-02T10:45:06.000Z",
+          "title": "Patch 1.04",
+          "eventType": "release-notes",
+          "source": {
+            "kind": "official-game",
+            "gameKey": "steam:3123540",
+            "url": "https://steamcommunity.com/ogg/3123540/announcements/detail/716780409378049302",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:2868840",
+      "appId": 2868840,
+      "title": "Slay the Spire 2",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/2868840/?cc=jp&l=japanese",
+      "regularPrice": 2800,
+      "salePrice": 2240,
+      "discountPercent": 20,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A2868840%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/2868840/?cc=jp&l=japanese",
+        "appId": 2868840,
+        "packageId": 1023134,
+        "discountEndDate": 1799085600,
+        "checkedAt": "2026-12-21T23:06:58.945Z",
+        "regularPrice": 2800,
+        "salePrice": 2240,
+        "discountPercent": 20,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-22T05:06:58.945Z",
+      "priceValidUntil": "2026-12-22T23:06:58.945Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=2868840&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/b0958d387dc366211e0f353443710cfcf9fdb020/header.jpg?t=1797608977",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261218-485781"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261218-485781",
+          "title": "「Steamウィンターセール 2026」開幕、厳選おすすめ50作品紹介。『FF7リバース』85％オフ、『エースコンバット8』『Slay the Spire 2』など最安値、90％オフも大量",
+          "publishedAt": "2026-12-17T21:12:53.000Z",
+          "topicId": "auto-games-steamウィンターセール-2026-開幕-厳選おすすめ50作品紹介-ff7リバース-85-オフ-エースコンバット8-slay-the-spire-2-など最安-automaton-media.com/articles/newsjp/20261218-485781",
+          "gameTitle": "Slay the Spire 2"
+        }
+      ],
+      "featuredInArticle": true,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 2868840
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "date": "2026-03-05",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=2868840&cc=jp&l=japanese",
+            "verified": true
+          }
+        },
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 2868840
+          },
+          "kind": "update",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "eventId": "steam-announcement-737064457493021250",
+          "date": "2026-12-11T00:58:19.000Z",
+          "title": "Beta Patch Notes - v0.115.0",
+          "eventType": "release-notes",
+          "source": {
+            "kind": "official-game",
+            "gameKey": "steam:2868840",
+            "url": "https://steamcommunity.com/ogg/2868840/announcements/detail/737064457493021250",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:2288340",
+      "appId": 2288340,
+      "title": "ACE COMBAT 8: WINGS OF THEVE",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/2288340/?cc=jp&l=japanese",
+      "regularPrice": 9790,
+      "salePrice": 6853,
+      "discountPercent": 30,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A2288340%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/2288340/?cc=jp&l=japanese",
+        "appId": 2288340,
+        "packageId": 820889,
+        "discountEndDate": 1799085600,
+        "checkedAt": "2026-12-21T23:06:58.945Z",
+        "regularPrice": 9790,
+        "salePrice": 6853,
+        "discountPercent": 30,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-22T05:06:58.945Z",
+      "priceValidUntil": "2026-12-22T23:06:58.945Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=2288340&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1797845772",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261218-485781"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261218-485781",
+          "title": "「Steamウィンターセール 2026」開幕、厳選おすすめ50作品紹介。『FF7リバース』85％オフ、『エースコンバット8』『Slay the Spire 2』など最安値、90％オフも大量",
+          "publishedAt": "2026-12-17T21:12:53.000Z",
+          "topicId": "auto-games-steamウィンターセール-2026-開幕-厳選おすすめ50作品紹介-ff7リバース-85-オフ-エースコンバット8-slay-the-spire-2-など最安-automaton-media.com/articles/newsjp/20261218-485781",
+          "gameTitle": "エースコンバット8 ウイングス・オブ・シーヴ"
+        }
+      ],
+      "featuredInArticle": true,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 2288340
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "date": "2026-10-01",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=2288340&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:2909400",
+      "appId": 2909400,
+      "title": "FINAL FANTASY VII REBIRTH",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/2909400/?cc=jp&l=japanese",
+      "regularPrice": 6578,
+      "salePrice": 986,
+      "discountPercent": 85,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A2909400%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/2909400/?cc=jp&l=japanese",
+        "appId": 2909400,
+        "packageId": 1036725,
+        "discountEndDate": 1799085600,
+        "checkedAt": "2026-12-21T23:06:58.945Z",
+        "regularPrice": 6578,
+        "salePrice": 986,
+        "discountPercent": 85,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-22T05:06:58.945Z",
+      "priceValidUntil": "2026-12-22T23:06:58.945Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=2909400&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2909400/64a1006a85342c7d3e4b1e1b8e562fee2dc86578/header.jpg?t=1793774936",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261218-485781"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261218-485781",
+          "title": "「Steamウィンターセール 2026」開幕、厳選おすすめ50作品紹介。『FF7リバース』85％オフ、『エースコンバット8』『Slay the Spire 2』など最安値、90％オフも大量",
+          "publishedAt": "2026-12-17T21:12:53.000Z",
+          "topicId": "auto-games-steamウィンターセール-2026-開幕-厳選おすすめ50作品紹介-ff7リバース-85-オフ-エースコンバット8-slay-the-spire-2-など最安-automaton-media.com/articles/newsjp/20261218-485781",
+          "gameTitle": "FINAL FANTASY VII REBIRTH"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 2909400
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "date": "2025-01-23",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=2909400&cc=jp&l=japanese",
+            "verified": true
+          }
+        },
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 2909400
+          },
+          "kind": "update",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "eventId": "steam-announcement-675122112826966043",
+          "date": "2026-06-03T00:22:19.000Z",
+          "title": "Version 1.005 Release Notice",
+          "eventType": "release-notes",
+          "source": {
+            "kind": "official-game",
+            "gameKey": "steam:2909400",
+            "url": "https://steamcommunity.com/ogg/2909400/announcements/detail/675122112826966043",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:3764200",
+      "appId": 3764200,
+      "title": "BIOHAZARD requiem",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/3764200/?cc=jp&l=japanese",
+      "regularPrice": 8990,
+      "salePrice": 5124,
+      "discountPercent": 43,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A3764200%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/3764200/?cc=jp&l=japanese",
+        "appId": 3764200,
+        "packageId": 1424513,
+        "discountEndDate": 1799085600,
+        "checkedAt": "2026-12-21T23:06:58.945Z",
+        "regularPrice": 8990,
+        "salePrice": 5124,
+        "discountPercent": 43,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-22T05:06:58.945Z",
+      "priceValidUntil": "2026-12-22T23:06:58.945Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=3764200&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/46a28870620bab1c2bc4de903bdcbcf4e423c58b/header_japanese.jpg?t=1797557257",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261218-485781"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261218-485781",
+          "title": "「Steamウィンターセール 2026」開幕、厳選おすすめ50作品紹介。『FF7リバース』85％オフ、『エースコンバット8』『Slay the Spire 2』など最安値、90％オフも大量",
+          "publishedAt": "2026-12-17T21:12:53.000Z",
+          "topicId": "auto-games-steamウィンターセール-2026-開幕-厳選おすすめ50作品紹介-ff7リバース-85-オフ-エースコンバット8-slay-the-spire-2-など最安-automaton-media.com/articles/newsjp/20261218-485781",
+          "gameTitle": "バイオハザード レクイエム"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 3764200
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "date": "2026-02-26",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=3764200&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:3357650",
+      "appId": 3357650,
+      "title": "PRAGMATA",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/3357650/?cc=jp&l=japanese",
+      "regularPrice": 7990,
+      "salePrice": 5273,
+      "discountPercent": 34,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A3357650%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/3357650/?cc=jp&l=japanese",
+        "appId": 3357650,
+        "packageId": 1188354,
+        "discountEndDate": 1799085600,
+        "checkedAt": "2026-12-21T23:06:58.945Z",
+        "regularPrice": 7990,
+        "salePrice": 5273,
+        "discountPercent": 34,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-22T05:06:58.945Z",
+      "priceValidUntil": "2026-12-22T23:06:58.945Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=3357650&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg?t=1791454600",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261218-485781"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261218-485781",
+          "title": "「Steamウィンターセール 2026」開幕、厳選おすすめ50作品紹介。『FF7リバース』85％オフ、『エースコンバット8』『Slay the Spire 2』など最安値、90％オフも大量",
+          "publishedAt": "2026-12-17T21:12:53.000Z",
+          "topicId": "auto-games-steamウィンターセール-2026-開幕-厳選おすすめ50作品紹介-ff7リバース-85-オフ-エースコンバット8-slay-the-spire-2-など最安-automaton-media.com/articles/newsjp/20261218-485781",
+          "gameTitle": "プラグマタ"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 3357650
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "date": "2026-04-16",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=3357650&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:5335510",
+      "appId": 5335510,
+      "title": "Moon Sweepers",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/5335510/?cc=jp&l=japanese",
+      "regularPrice": 1150,
+      "salePrice": 920,
+      "discountPercent": 20,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A5335510%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/5335510/?cc=jp&l=japanese",
+        "appId": 5335510,
+        "packageId": 1843666,
+        "discountEndDate": 1799085600,
+        "checkedAt": "2026-12-21T23:06:58.945Z",
+        "regularPrice": 1150,
+        "salePrice": 920,
+        "discountPercent": 20,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-22T05:06:58.945Z",
+      "priceValidUntil": "2026-12-22T23:06:58.945Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=5335510&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/92148a3acf42721ec2e3fc3791b958d60f8686b9/header_alt_assets_0.jpg?t=1797545746",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261218-485781"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261218-485781",
+          "title": "「Steamウィンターセール 2026」開幕、厳選おすすめ50作品紹介。『FF7リバース』85％オフ、『エースコンバット8』『Slay the Spire 2』など最安値、90％オフも大量",
+          "publishedAt": "2026-12-17T21:12:53.000Z",
+          "topicId": "auto-games-steamウィンターセール-2026-開幕-厳選おすすめ50作品紹介-ff7リバース-85-オフ-エースコンバット8-slay-the-spire-2-など最安-automaton-media.com/articles/newsjp/20261218-485781",
+          "gameTitle": "Moon Sweepers"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 5335510
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "date": "2026-10-23",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=5335510&cc=jp&l=japanese",
+            "verified": true
+          }
+        },
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 5335510
+          },
+          "kind": "update",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "eventId": "steam-announcement-448834719639929465",
+          "date": "2026-12-18T20:39:48.000Z",
+          "title": "Moon Sweepers 1.1.1 Patch",
+          "eventType": "release-notes",
+          "source": {
+            "kind": "official-game",
+            "gameKey": "steam:5335510",
+            "url": "https://steamcommunity.com/ogg/5335510/announcements/detail/448834719639929465",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:1808500",
+      "appId": 1808500,
+      "title": "ARC Raiders",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/1808500/?cc=jp&l=japanese",
+      "regularPrice": 6390,
+      "salePrice": 3195,
+      "discountPercent": 50,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "endsAt": null,
+      "deadlineSource": null,
+      "freshUntil": "2026-12-22T05:06:58.945Z",
+      "priceValidUntil": "2026-12-22T23:06:58.945Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=1808500&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/11ddff01a57313a3cc3fa0b74dc78a13b3a3fce1/header_alt_assets_11.jpg?t=1796894673",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261218-485781"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261218-485781",
+          "title": "「Steamウィンターセール 2026」開幕、厳選おすすめ50作品紹介。『FF7リバース』85％オフ、『エースコンバット8』『Slay the Spire 2』など最安値、90％オフも大量",
+          "publishedAt": "2026-12-17T21:12:53.000Z",
+          "topicId": "auto-games-steamウィンターセール-2026-開幕-厳選おすすめ50作品紹介-ff7リバース-85-オフ-エースコンバット8-slay-the-spire-2-など最安-automaton-media.com/articles/newsjp/20261218-485781",
+          "gameTitle": "ARC Raiders"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 1808500
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "date": "2025-10-30",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=1808500&cc=jp&l=japanese",
+            "verified": true
+          }
+        },
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 1808500
+          },
+          "kind": "update",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "eventId": "steam-announcement-677391786182705227",
+          "date": "2026-12-15T10:03:28.000Z",
+          "title": "Store Update 2.10.0",
+          "eventType": "release-notes",
+          "source": {
+            "kind": "official-game",
+            "gameKey": "steam:1808500",
+            "url": "https://steamcommunity.com/ogg/1808500/announcements/detail/677391786182705227",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:2161700",
+      "appId": 2161700,
+      "title": "ペルソナ３ リロード",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/2161700/?cc=jp&l=japanese",
+      "regularPrice": 7678,
+      "salePrice": 2303,
+      "discountPercent": 70,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A2161700%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/2161700/?cc=jp&l=japanese",
+        "appId": 2161700,
+        "packageId": 914635,
+        "discountEndDate": 1799085600,
+        "checkedAt": "2026-12-21T23:06:58.945Z",
+        "regularPrice": 7678,
+        "salePrice": 2303,
+        "discountPercent": 70,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-22T05:06:58.945Z",
+      "priceValidUntil": "2026-12-22T23:06:58.945Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=2161700&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2161700/header.jpg?t=1764776430",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261218-485781"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261218-485781",
+          "title": "「Steamウィンターセール 2026」開幕、厳選おすすめ50作品紹介。『FF7リバース』85％オフ、『エースコンバット8』『Slay the Spire 2』など最安値、90％オフも大量",
+          "publishedAt": "2026-12-17T21:12:53.000Z",
+          "topicId": "auto-games-steamウィンターセール-2026-開幕-厳選おすすめ50作品紹介-ff7リバース-85-オフ-エースコンバット8-slay-the-spire-2-など最安-automaton-media.com/articles/newsjp/20261218-485781",
+          "gameTitle": "ペルソナ3 リロード"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 2161700
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-21T23:06:58.945Z",
+          "freshUntil": "2026-12-22T05:06:58.945Z",
+          "date": "2024-02-01",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=2161700&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "article",
+      "url": "https://automaton-media.com/articles/newsjp/20261220-486195",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "status": "ok",
+      "candidates": [
+        {
+          "appId": 3061810,
+          "articleGameTitle": "龍が如く８外伝 Pirates in Hawaii"
+        },
+        {
+          "appId": 629820,
+          "articleGameTitle": "Maneater"
+        },
+        {
+          "appId": 1545560,
+          "articleGameTitle": "Shadow Gambit: The Cursed Crew シャドウ・ガンビット：カリブの呪い"
+        },
+        {
+          "appId": 2134770,
+          "articleGameTitle": "SteamWorld Build"
+        },
+        {
+          "appId": 1336490,
+          "articleGameTitle": "Against the Storm アゲインスト・ザ・ストーム"
+        },
+        {
+          "appId": 2751000,
+          "articleGameTitle": "プリンス オブ ペルシャ 失われた王冠"
+        },
+        {
+          "appId": 1681430,
+          "articleGameTitle": "RoboCop: Rogue City"
+        },
+        {
+          "appId": 2290180,
+          "articleGameTitle": "Riders Republic"
+        },
+        {
+          "appId": 686810,
+          "articleGameTitle": "Hell Let Loose"
+        },
+        {
+          "appId": 1462040,
+          "articleGameTitle": "FINAL FANTASY VII REMAKE INTERGRADE"
+        },
+        {
+          "appId": 1030830,
+          "articleGameTitle": "マフィアII コンプリート・エディション"
+        },
+        {
+          "appId": 990080,
+          "articleGameTitle": "ホグワーツ・レガシー"
+        },
+        {
+          "appId": 2951440,
+          "articleGameTitle": "Retro Rail: Japan!"
+        },
+        {
+          "appId": 5551820,
+          "articleGameTitle": "Pave The Universe"
+        },
+        {
+          "appId": 3216520,
+          "articleGameTitle": "Sandcastle | サンドキャッスル"
+        },
+        {
+          "appId": 5395260,
+          "articleGameTitle": "JAPAN BUS SIMULATOR"
+        }
+      ]
+    },
+    {
+      "kind": "article",
+      "url": "https://news.denfaminicogamer.jp/news/261220i",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "status": "ok",
+      "candidates": [
+        {
+          "appId": 1336490,
+          "articleGameTitle": "アゲインスト・ザ・ストーム"
+        }
+      ]
+    },
+    {
+      "kind": "article",
+      "url": "https://automaton-media.com/articles/newsjp/20261219-486072",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "status": "ok",
+      "candidates": [
+        {
+          "appId": 2302660,
+          "articleGameTitle": "■『文字化化：Homicipher』"
+        },
+        {
+          "appId": 2734450,
+          "articleGameTitle": "■『FolieFatale ～病ンデレ男に堕とされる～』"
+        },
+        {
+          "appId": 4593380,
+          "articleGameTitle": "■『イケ勘 – イケメンになるかどうか勘で付き合うゲーム -』"
+        },
+        {
+          "appId": 2101130,
+          "articleGameTitle": "■『狂気より愛をこめて』"
+        },
+        {
+          "appId": 4635180,
+          "articleGameTitle": "■『座敷童カレシ ILOVEラーメン』"
+        },
+        {
+          "appId": 3012130,
+          "articleGameTitle": "■『黄昏のファントム』"
+        },
+        {
+          "appId": 2070220,
+          "articleGameTitle": "■『深淵のユカラ』"
+        },
+        {
+          "appId": 3123540,
+          "articleGameTitle": "■『Lover’s Enigma』（日本語未対応）"
+        }
+      ]
+    },
+    {
+      "kind": "article",
+      "url": "https://automaton-media.com/articles/newsjp/20261218-485781",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "status": "ok",
+      "candidates": [
+        {
+          "appId": 2868840,
+          "articleGameTitle": "Slay the Spire 2"
+        },
+        {
+          "appId": 2288340,
+          "articleGameTitle": "エースコンバット8 ウイングス・オブ・シーヴ"
+        },
+        {
+          "appId": 2909400,
+          "articleGameTitle": "FINAL FANTASY VII REBIRTH"
+        },
+        {
+          "appId": 3764200,
+          "articleGameTitle": "バイオハザード レクイエム"
+        },
+        {
+          "appId": 3357650,
+          "articleGameTitle": "プラグマタ"
+        },
+        {
+          "appId": 5335510,
+          "articleGameTitle": "Moon Sweepers"
+        },
+        {
+          "appId": 1808500,
+          "articleGameTitle": "ARC Raiders"
+        },
+        {
+          "appId": 2161700,
+          "articleGameTitle": "ペルソナ3 リロード"
+        },
+        {
+          "appId": 4348910,
+          "articleGameTitle": "Probably Stolen – Cyberpunk Shopkeeper Sim"
+        },
+        {
+          "appId": 3768760,
+          "articleGameTitle": "007 ファーストライト"
+        },
+        {
+          "appId": 3321460,
+          "articleGameTitle": "紅の砂漠 Enhanced"
+        },
+        {
+          "appId": 2499860,
+          "articleGameTitle": "ドラゴンクエストVII Reimagined"
+        },
+        {
+          "appId": 3280350,
+          "articleGameTitle": "DEATH STRANDING 2: ON THE BEACH"
+        },
+        {
+          "appId": 2483190,
+          "articleGameTitle": "Forza Horizon 6"
+        },
+        {
+          "appId": 2406770,
+          "articleGameTitle": "Bodycam"
+        },
+        {
+          "appId": 3241660,
+          "articleGameTitle": "R.E.P.O."
+        },
+        {
+          "appId": 3065800,
+          "articleGameTitle": "Marathon"
+        },
+        {
+          "appId": 4968640,
+          "articleGameTitle": "Japanese Ramen Simulator"
+        },
+        {
+          "appId": 4704690,
+          "articleGameTitle": "めっちゃカメレオン"
+        },
+        {
+          "appId": 2929250,
+          "articleGameTitle": "over the hill"
+        },
+        {
+          "appId": 2129530,
+          "articleGameTitle": "REANIMAL（リアニマル）"
+        },
+        {
+          "appId": 3932890,
+          "articleGameTitle": "Escape from Tarkov（エスケープ フロム タルコフ）"
+        },
+        {
+          "appId": 1174180,
+          "articleGameTitle": "Red Dead Redemption 2"
+        },
+        {
+          "appId": 2246340,
+          "articleGameTitle": "モンスターハンターワイルズ"
+        },
+        {
+          "appId": 1478500,
+          "articleGameTitle": "Big Walk"
+        },
+        {
+          "appId": 4001890,
+          "articleGameTitle": "How to Fish"
+        },
+        {
+          "appId": 1364780,
+          "articleGameTitle": "ストリートファイター6"
+        },
+        {
+          "appId": 2331020,
+          "articleGameTitle": "テイルズ オブ ベルセリア リマスター"
+        },
+        {
+          "appId": 1799840,
+          "articleGameTitle": "Queen’s Domain（クイーンズ ドメイン）"
+        },
+        {
+          "appId": 4459590,
+          "articleGameTitle": "スロットバウンド"
+        },
+        {
+          "appId": 2592160,
+          "articleGameTitle": "Dispatch"
+        },
+        {
+          "appId": 1145350,
+          "articleGameTitle": "Hades II"
+        },
+        {
+          "appId": 1903340,
+          "articleGameTitle": "Clair Obscur: Expedition 33"
+        },
+        {
+          "appId": 2852190,
+          "articleGameTitle": "モンスターハンターストーリーズ3 ～運命の双竜～"
+        },
+        {
+          "appId": 3500390,
+          "articleGameTitle": "流星のロックマン パーフェクトコレクション"
+        },
+        {
+          "appId": 499170,
+          "articleGameTitle": "Order of the Sinking Star"
+        },
+        {
+          "appId": 2701440,
+          "articleGameTitle": "パラノマサイト FILE38 伊勢人魚物語"
+        },
+        {
+          "appId": 686060,
+          "articleGameTitle": "Mewgenics"
+        },
+        {
+          "appId": 3265700,
+          "articleGameTitle": "Vampire Crawlers: The Turbo Wildcard from Vampire Survivors"
+        },
+        {
+          "appId": 2914150,
+          "articleGameTitle": "ゆんゆん電波シンドローム"
+        },
+        {
+          "appId": 3629430,
+          "articleGameTitle": "DREADMOOR（ドレッドムア）"
+        },
+        {
+          "appId": 3717330,
+          "articleGameTitle": "龍が如く 極"
+        },
+        {
+          "appId": 534380,
+          "articleGameTitle": "Dying Light 2 Stay Human: Reloaded Edition"
+        },
+        {
+          "appId": 2442460,
+          "articleGameTitle": "シチズンスリーパー2: スターワードベクター"
+        },
+        {
+          "appId": 1372280,
+          "articleGameTitle": "MELTY BLOOD: TYPE LUMINA"
+        },
+        {
+          "appId": 1190000,
+          "articleGameTitle": "Car Mechanic Simulator 2021"
+        },
+        {
+          "appId": 1282100,
+          "articleGameTitle": "REMNANT II"
+        },
+        {
+          "appId": 368260,
+          "articleGameTitle": "マーベル ミッドナイト・サンズ"
+        },
+        {
+          "appId": 1142710,
+          "articleGameTitle": "Total War: WARHAMMER III"
+        },
+        {
+          "appId": 361420,
+          "articleGameTitle": "ASTRONEER"
+        }
+      ]
+    },
+    {
+      "kind": "steam",
+      "appId": 3061810,
+      "url": "https://store.steampowered.com/api/appdetails?appids=3061810&cc=jp&l=japanese",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "deadlineStatus": "unknown",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 629820,
+      "url": "https://store.steampowered.com/api/appdetails?appids=629820&cc=jp&l=japanese",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "verified"
+    },
+    {
+      "kind": "steam",
+      "appId": 1545560,
+      "url": "https://store.steampowered.com/api/appdetails?appids=1545560&cc=jp&l=japanese",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 2134770,
+      "url": "https://store.steampowered.com/api/appdetails?appids=2134770&cc=jp&l=japanese",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 1336490,
+      "url": "https://store.steampowered.com/api/appdetails?appids=1336490&cc=jp&l=japanese",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195",
+        "https://news.denfaminicogamer.jp/news/261220i"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "verified"
+    },
+    {
+      "kind": "steam",
+      "appId": 2751000,
+      "url": "https://store.steampowered.com/api/appdetails?appids=2751000&cc=jp&l=japanese",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "deadlineStatus": "unknown",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 1681430,
+      "url": "https://store.steampowered.com/api/appdetails?appids=1681430&cc=jp&l=japanese",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "verified"
+    },
+    {
+      "kind": "steam",
+      "appId": 2290180,
+      "url": "https://store.steampowered.com/api/appdetails?appids=2290180&cc=jp&l=japanese",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 686810,
+      "url": "https://store.steampowered.com/api/appdetails?appids=686810&cc=jp&l=japanese",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 1462040,
+      "url": "https://store.steampowered.com/api/appdetails?appids=1462040&cc=jp&l=japanese",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "verified"
+    },
+    {
+      "kind": "steam",
+      "appId": 1030830,
+      "url": "https://store.steampowered.com/api/appdetails?appids=1030830&cc=jp&l=japanese",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "deadlineStatus": "unknown",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 990080,
+      "url": "https://store.steampowered.com/api/appdetails?appids=990080&cc=jp&l=japanese",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "verified"
+    },
+    {
+      "kind": "steam",
+      "appId": 2951440,
+      "url": "https://store.steampowered.com/api/appdetails?appids=2951440&cc=jp&l=japanese",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 5551820,
+      "url": "https://store.steampowered.com/api/appdetails?appids=5551820&cc=jp&l=japanese",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "verified"
+    },
+    {
+      "kind": "steam",
+      "appId": 3216520,
+      "url": "https://store.steampowered.com/api/appdetails?appids=3216520&cc=jp&l=japanese",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "deadlineStatus": "unknown",
+      "followUpdateStatus": "verified"
+    },
+    {
+      "kind": "steam",
+      "appId": 5395260,
+      "url": "https://store.steampowered.com/api/appdetails?appids=5395260&cc=jp&l=japanese",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 2302660,
+      "url": "https://store.steampowered.com/api/appdetails?appids=2302660&cc=jp&l=japanese",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261219-486072"
+      ],
+      "deadlineStatus": "unknown",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 2734450,
+      "url": "https://store.steampowered.com/api/appdetails?appids=2734450&cc=jp&l=japanese",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261219-486072"
+      ],
+      "deadlineStatus": "unknown",
+      "followUpdateStatus": "verified"
+    },
+    {
+      "kind": "steam",
+      "appId": 4593380,
+      "url": "https://store.steampowered.com/api/appdetails?appids=4593380&cc=jp&l=japanese",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261219-486072"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 2101130,
+      "url": "https://store.steampowered.com/api/appdetails?appids=2101130&cc=jp&l=japanese",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261219-486072"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "verified"
+    },
+    {
+      "kind": "steam",
+      "appId": 4635180,
+      "url": "https://store.steampowered.com/api/appdetails?appids=4635180&cc=jp&l=japanese",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261219-486072"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "verified"
+    },
+    {
+      "kind": "steam",
+      "appId": 3012130,
+      "url": "https://store.steampowered.com/api/appdetails?appids=3012130&cc=jp&l=japanese",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261219-486072"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 2070220,
+      "url": "https://store.steampowered.com/api/appdetails?appids=2070220&cc=jp&l=japanese",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261219-486072"
+      ],
+      "deadlineStatus": "unknown",
+      "followUpdateStatus": "verified"
+    },
+    {
+      "kind": "steam",
+      "appId": 3123540,
+      "url": "https://store.steampowered.com/api/appdetails?appids=3123540&cc=jp&l=japanese",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261219-486072"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "verified"
+    },
+    {
+      "kind": "steam",
+      "appId": 2868840,
+      "url": "https://store.steampowered.com/api/appdetails?appids=2868840&cc=jp&l=japanese",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261218-485781"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "verified"
+    },
+    {
+      "kind": "steam",
+      "appId": 2288340,
+      "url": "https://store.steampowered.com/api/appdetails?appids=2288340&cc=jp&l=japanese",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261218-485781"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 2909400,
+      "url": "https://store.steampowered.com/api/appdetails?appids=2909400&cc=jp&l=japanese",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261218-485781"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "verified"
+    },
+    {
+      "kind": "steam",
+      "appId": 3764200,
+      "url": "https://store.steampowered.com/api/appdetails?appids=3764200&cc=jp&l=japanese",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261218-485781"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 3357650,
+      "url": "https://store.steampowered.com/api/appdetails?appids=3357650&cc=jp&l=japanese",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261218-485781"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 5335510,
+      "url": "https://store.steampowered.com/api/appdetails?appids=5335510&cc=jp&l=japanese",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261218-485781"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "verified"
+    },
+    {
+      "kind": "steam",
+      "appId": 1808500,
+      "url": "https://store.steampowered.com/api/appdetails?appids=1808500&cc=jp&l=japanese",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261218-485781"
+      ],
+      "deadlineStatus": "unknown",
+      "followUpdateStatus": "verified"
+    },
+    {
+      "kind": "steam",
+      "appId": 2161700,
+      "url": "https://store.steampowered.com/api/appdetails?appids=2161700&cc=jp&l=japanese",
+      "checkedAt": "2026-12-21T23:06:58.945Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261218-485781"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "none"
+    }
+  ]
 }

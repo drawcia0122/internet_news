@@ -1,41 +1,40 @@
 {
-  "generatedAt": "2026-12-22T18:17:33.054Z",
+  "generatedAt": "2026-12-22T23:34:20.124Z",
   "fallbackUsed": false,
-  "selectedClusterId": "today-cluster-84",
-  "selectedTitle": "『WHITE ALBUM2』新バージョンが2027年3月25日発売。描き下ろしビジュアルやドラマCD・ノベル収録に加え、豪華アイテム満載の限定版も登場【先出し週刊ファミ通】",
+  "selectedClusterId": "today-cluster-6",
+  "selectedTitle": "『OneShot』のスピンオフ作品『The Pancake Episode』がSteamで無料配信開始。「ニコ」が“ママの特製パンケーキ”の作り方を教えてくれる",
   "candidates": [
     {
-      "clusterId": "today-cluster-84",
-      "title": "『WHITE ALBUM2』新バージョンが2027年3月25日発売。描き下ろしビジュアルやドラマCD・ノベル収録に加え、豪華アイテム満載の限定版も登場【先出し週刊ファミ通】",
-      "category": "entertainment",
+      "clusterId": "today-cluster-6",
+      "title": "『OneShot』のスピンオフ作品『The Pancake Episode』がSteamで無料配信開始。「ニコ」が“ママの特製パンケーキ”の作り方を教えてくれる",
+      "category": "games",
       "categories": [
-        "entertainment",
         "games",
-        "sns",
+        "entertainment",
         "net-culture",
         "general"
       ],
-      "buzzScore": 72.2,
-      "confidence": 0.41,
-      "articleCount": 3,
-      "sourceCount": 2,
-      "uniqueDomainCount": 2,
+      "buzzScore": 71,
+      "confidence": 0.43,
+      "articleCount": 2,
+      "sourceCount": 1,
+      "uniqueDomainCount": 1,
       "whyRanked": [
-        "既存トレンド指標でも反応が強い",
-        "海外SNSでも関連投稿が増加"
+        "直近数時間で関連記事が増加",
+        "既存トレンド指標でも反応が強い"
       ],
       "scoreBreakdown": {
-        "coverage": 5.4,
-        "sourceDiversity": 4.7,
+        "coverage": 3.6,
+        "sourceDiversity": 2.3,
         "trend": 18,
         "internetNativeBoost": 8,
         "search": 5.7,
-        "social": 8.4,
-        "velocity": 0,
-        "freshness": 5.5,
-        "authority": 2.5,
+        "social": 7,
+        "velocity": 5.3,
+        "freshness": 8.5,
+        "authority": 1.5,
         "categoryBias": 14,
-        "penalty": 0
+        "penalty": -3
       },
       "externalSignalStats": {
         "searchScore": 0,
@@ -47,10 +46,10 @@
         "browseMatchCount": 1,
         "archiveMatchCount": 1,
         "repeatedAppearanceScore": 24,
-        "crossCategoryScore": 100,
+        "crossCategoryScore": 80,
         "archiveHeatScore": 82,
         "internalSearchScore": 44.3,
-        "internalSocialScore": 65.8
+        "internalSocialScore": 54.8
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",
@@ -59,7 +58,60 @@
       ]
     },
     {
-      "clusterId": "today-cluster-13",
+      "clusterId": "today-cluster-889",
+      "title": "『WHITE ALBUM2』新バージョンが2027年3月25日発売。描き下ろしビジュアルやドラマCD・ノベル収録に加え、豪華アイテム満載の限定版も登場【先出し週刊ファミ通】",
+      "category": "entertainment",
+      "categories": [
+        "entertainment",
+        "games",
+        "sns",
+        "net-culture",
+        "general"
+      ],
+      "buzzScore": 65.7,
+      "confidence": 0.35,
+      "articleCount": 2,
+      "sourceCount": 2,
+      "uniqueDomainCount": 2,
+      "whyRanked": [
+        "既存トレンド指標でも反応が強い"
+      ],
+      "scoreBreakdown": {
+        "coverage": 3.6,
+        "sourceDiversity": 4.7,
+        "trend": 18,
+        "internetNativeBoost": 8,
+        "search": 4.1,
+        "social": 7.3,
+        "velocity": 0,
+        "freshness": 3.5,
+        "authority": 2.5,
+        "categoryBias": 14,
+        "penalty": 0
+      },
+      "externalSignalStats": {
+        "searchScore": 0,
+        "socialScore": 0,
+        "searchAvailable": false,
+        "socialAvailable": false
+      },
+      "internalSignalStats": {
+        "browseMatchCount": 0,
+        "archiveMatchCount": 1,
+        "repeatedAppearanceScore": 5.1,
+        "crossCategoryScore": 100,
+        "archiveHeatScore": 82,
+        "internalSearchScore": 32,
+        "internalSocialScore": 57.3
+      },
+      "externalSignalErrors": [
+        "search:http 429 Too Many Requests",
+        "reddit:http 403 Blocked",
+        "bluesky:http 403 Forbidden"
+      ]
+    },
+    {
+      "clusterId": "today-cluster-37",
       "title": "『SEKIRO』アニメ映画が「実はTVシリーズの編集版だった」問題について、フロム・ソフトウェアまで謝罪。物議醸した“後出し”告知",
       "category": "anime",
       "categories": [
@@ -70,7 +122,7 @@
         "sns",
         "general"
       ],
-      "buzzScore": 65.1,
+      "buzzScore": 64.9,
       "confidence": 0.36,
       "articleCount": 2,
       "sourceCount": 1,
@@ -84,8 +136,8 @@
         "sourceDiversity": 2.3,
         "trend": 18.9,
         "internetNativeBoost": 8,
-        "search": 5.8,
-        "social": 8.4,
+        "search": 5.7,
+        "social": 8.3,
         "velocity": 0,
         "freshness": 5.5,
         "authority": 1.5,
@@ -101,11 +153,11 @@
       "internalSignalStats": {
         "browseMatchCount": 1,
         "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 24,
+        "repeatedAppearanceScore": 22.2,
         "crossCategoryScore": 100,
         "archiveHeatScore": 86,
-        "internalSearchScore": 45.7,
-        "internalSocialScore": 65.8
+        "internalSearchScore": 44.5,
+        "internalSocialScore": 65
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",
@@ -114,37 +166,36 @@
       ]
     },
     {
-      "clusterId": "today-cluster-159",
-      "title": "「天の声があったんちゃうか」立民・辻元清美氏、陸自3尉死亡対応で首相官邸の関与を推測",
-      "category": "politics",
+      "clusterId": "today-cluster-10",
+      "title": "私的訓練死亡、逮捕の隊員「人が恐怖する内容が聞きたい」…不穏なメッセージに友人が胸騒ぎ覚える",
+      "category": "crime",
       "categories": [
-        "politics",
+        "crime",
         "sns",
         "net-culture",
-        "world",
         "general"
       ],
-      "buzzScore": 61.3,
-      "confidence": 0.41,
-      "articleCount": 3,
-      "sourceCount": 2,
-      "uniqueDomainCount": 2,
+      "buzzScore": 64.4,
+      "confidence": 0.45,
+      "articleCount": 2,
+      "sourceCount": 1,
+      "uniqueDomainCount": 1,
       "whyRanked": [
-        "既存トレンド指標でも反応が強い",
-        "海外SNSでも関連投稿が増加"
+        "直近数時間で関連記事が増加",
+        "既存トレンド指標でも反応が強い"
       ],
       "scoreBreakdown": {
-        "coverage": 5.4,
-        "sourceDiversity": 4.7,
-        "trend": 18.9,
+        "coverage": 3.6,
+        "sourceDiversity": 2.3,
+        "trend": 20.9,
         "internetNativeBoost": 8,
-        "search": 5.8,
-        "social": 8.4,
-        "velocity": 0,
-        "freshness": 3.5,
-        "authority": 2.5,
+        "search": 6.3,
+        "social": 7,
+        "velocity": 5.3,
+        "freshness": 8.5,
+        "authority": 1.5,
         "categoryBias": 4,
-        "penalty": 0
+        "penalty": -3
       },
       "externalSignalStats": {
         "searchScore": 0,
@@ -156,62 +207,10 @@
         "browseMatchCount": 1,
         "archiveMatchCount": 1,
         "repeatedAppearanceScore": 24,
-        "crossCategoryScore": 100,
-        "archiveHeatScore": 86,
-        "internalSearchScore": 45.7,
-        "internalSocialScore": 65.8
-      },
-      "externalSignalErrors": [
-        "search:http 429 Too Many Requests",
-        "reddit:http 403 Blocked",
-        "bluesky:http 403 Forbidden"
-      ]
-    },
-    {
-      "clusterId": "today-cluster-302",
-      "title": "GUのメンズカーディガン→160センチの女性がコーデを組むと……　完璧な着こなしに称賛「定番で使えすぎます」「素肌でもいけちゃう」",
-      "category": "entertainment",
-      "categories": [
-        "entertainment",
-        "sns",
-        "net-culture",
-        "general"
-      ],
-      "buzzScore": 59.8,
-      "confidence": 0.31,
-      "articleCount": 1,
-      "sourceCount": 1,
-      "uniqueDomainCount": 1,
-      "whyRanked": [
-        "既存トレンド指標でも反応が強い"
-      ],
-      "scoreBreakdown": {
-        "coverage": 1.8,
-        "sourceDiversity": 2.3,
-        "trend": 18,
-        "internetNativeBoost": 8,
-        "search": 4.2,
-        "social": 6,
-        "velocity": 0,
-        "freshness": 7,
-        "authority": 1.5,
-        "categoryBias": 14,
-        "penalty": -3
-      },
-      "externalSignalStats": {
-        "searchScore": 0,
-        "socialScore": 0,
-        "searchAvailable": false,
-        "socialAvailable": false
-      },
-      "internalSignalStats": {
-        "browseMatchCount": 0,
-        "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 6,
         "crossCategoryScore": 80,
-        "archiveHeatScore": 82,
-        "internalSearchScore": 32.6,
-        "internalSocialScore": 46.7
+        "archiveHeatScore": 95,
+        "internalSearchScore": 48.9,
+        "internalSocialScore": 54.8
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",
@@ -220,7 +219,7 @@
       ]
     },
     {
-      "clusterId": "today-cluster-135",
+      "clusterId": "today-cluster-158",
       "title": "『プラグマタ』に「カップヌードル」のコラボ衣装が登場。ディアナが“謎肉”をかぶり、カップヌードルの容器を着た姿に",
       "category": "games",
       "categories": [

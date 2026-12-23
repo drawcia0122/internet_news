@@ -1,17 +1,1488 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T18:00:54.475Z",
+  "generatedAt": "2026-12-23T22:59:46.959Z",
   "country": "JP",
   "currency": "JPY",
   "status": "ok",
-  "items": [],
+  "items": [
+    {
+      "id": "steam:3061810",
+      "appId": 3061810,
+      "title": "龍が如く８外伝 Pirates in Hawaii",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/3061810/?cc=jp&l=japanese",
+      "regularPrice": 6930,
+      "salePrice": 1386,
+      "discountPercent": 80,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-23T22:59:46.959Z",
+      "endsAt": null,
+      "deadlineSource": null,
+      "freshUntil": "2026-12-24T04:59:46.959Z",
+      "priceValidUntil": "2026-12-24T22:59:46.959Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=3061810&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3061810/header_japanese.jpg?t=1797348869",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261220-486195",
+          "title": "『龍が如く８外伝』は80％オフで1386円。『ファイナルファンタジーVII リメイク インターグレード』は82％オフで1000円切り。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-20T07:35:24.000Z",
+          "topicId": "auto-games-龍が如く-外伝-は80-オフで1386円-ファイナルファンタジーvii-リメイク-インターグレード-は82-オフで1000円切り-今週の高割引率pcゲーム-automaton-media.com/articles/newsjp/20261220-486195",
+          "gameTitle": "龍が如く８外伝 Pirates in Hawaii"
+        }
+      ],
+      "featuredInArticle": true,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 3061810
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-23T22:59:46.959Z",
+          "freshUntil": "2026-12-24T04:59:46.959Z",
+          "date": "2025-02-20",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=3061810&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:629820",
+      "appId": 629820,
+      "title": "Maneater",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/629820/?cc=jp&l=japanese",
+      "regularPrice": 4180,
+      "salePrice": 418,
+      "discountPercent": 90,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-23T22:59:46.959Z",
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A629820%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/629820/?cc=jp&l=japanese",
+        "appId": 629820,
+        "packageId": 171272,
+        "discountEndDate": 1799085600,
+        "checkedAt": "2026-12-23T22:59:46.959Z",
+        "regularPrice": 4180,
+        "salePrice": 418,
+        "discountPercent": 90,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-24T04:59:46.959Z",
+      "priceValidUntil": "2026-12-24T22:59:46.959Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=629820&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/629820/header.jpg?t=1789673023",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261220-486195",
+          "title": "『龍が如く８外伝』は80％オフで1386円。『ファイナルファンタジーVII リメイク インターグレード』は82％オフで1000円切り。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-20T07:35:24.000Z",
+          "topicId": "auto-games-龍が如く-外伝-は80-オフで1386円-ファイナルファンタジーvii-リメイク-インターグレード-は82-オフで1000円切り-今週の高割引率pcゲーム-automaton-media.com/articles/newsjp/20261220-486195",
+          "gameTitle": "Maneater"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 629820
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-23T22:59:46.959Z",
+          "freshUntil": "2026-12-24T04:59:46.959Z",
+          "date": "2021-05-25",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=629820&cc=jp&l=japanese",
+            "verified": true
+          }
+        },
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 629820
+          },
+          "kind": "update",
+          "checkedAt": "2026-12-23T22:59:46.959Z",
+          "freshUntil": "2026-12-24T04:59:46.959Z",
+          "eventId": "steam-announcement-3145198204744741835",
+          "date": "2021-12-08T16:05:01.000Z",
+          "title": "Maneater Truth Quest Hotfix 3 Is Now Live",
+          "eventType": "release-notes",
+          "source": {
+            "kind": "official-game",
+            "gameKey": "steam:629820",
+            "url": "https://steamcommunity.com/ogg/629820/announcements/detail/3145198204744741835",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:1545560",
+      "appId": 1545560,
+      "title": "Shadow Gambit: The Cursed Crew シャドウ・ガンビット：カリブの呪い",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/1545560/?cc=jp&l=japanese",
+      "regularPrice": 3980,
+      "salePrice": 796,
+      "discountPercent": 80,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-23T22:59:46.959Z",
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A1545560%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/1545560/?cc=jp&l=japanese",
+        "appId": 1545560,
+        "packageId": 545820,
+        "discountEndDate": 1799085600,
+        "checkedAt": "2026-12-23T22:59:46.959Z",
+        "regularPrice": 3980,
+        "salePrice": 796,
+        "discountPercent": 80,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-24T04:59:46.959Z",
+      "priceValidUntil": "2026-12-24T22:59:46.959Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=1545560&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1545560/e73a52f7eafa4058dac5c43e79148b873ed2cd52/header_japanese.jpg?t=1797518024",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261220-486195",
+          "title": "『龍が如く８外伝』は80％オフで1386円。『ファイナルファンタジーVII リメイク インターグレード』は82％オフで1000円切り。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-20T07:35:24.000Z",
+          "topicId": "auto-games-龍が如く-外伝-は80-オフで1386円-ファイナルファンタジーvii-リメイク-インターグレード-は82-オフで1000円切り-今週の高割引率pcゲーム-automaton-media.com/articles/newsjp/20261220-486195",
+          "gameTitle": "Shadow Gambit: The Cursed Crew シャドウ・ガンビット：カリブの呪い"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 1545560
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-23T22:59:46.959Z",
+          "freshUntil": "2026-12-24T04:59:46.959Z",
+          "date": "2023-08-17",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=1545560&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:2134770",
+      "appId": 2134770,
+      "title": "SteamWorld Build",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/2134770/?cc=jp&l=japanese",
+      "regularPrice": 2800,
+      "salePrice": 420,
+      "discountPercent": 85,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-23T22:59:46.959Z",
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A2134770%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/2134770/?cc=jp&l=japanese",
+        "appId": 2134770,
+        "packageId": 763640,
+        "discountEndDate": 1799085600,
+        "checkedAt": "2026-12-23T22:59:46.959Z",
+        "regularPrice": 2800,
+        "salePrice": 420,
+        "discountPercent": 85,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-24T04:59:46.959Z",
+      "priceValidUntil": "2026-12-24T22:59:46.959Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=2134770&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2134770/header.jpg?t=1759330706",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261220-486195",
+          "title": "『龍が如く８外伝』は80％オフで1386円。『ファイナルファンタジーVII リメイク インターグレード』は82％オフで1000円切り。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-20T07:35:24.000Z",
+          "topicId": "auto-games-龍が如く-外伝-は80-オフで1386円-ファイナルファンタジーvii-リメイク-インターグレード-は82-オフで1000円切り-今週の高割引率pcゲーム-automaton-media.com/articles/newsjp/20261220-486195",
+          "gameTitle": "SteamWorld Build"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 2134770
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-23T22:59:46.959Z",
+          "freshUntil": "2026-12-24T04:59:46.959Z",
+          "date": "2023-12-01",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=2134770&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:1336490",
+      "appId": 1336490,
+      "title": "Against the Storm アゲインスト・ザ・ストーム",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/1336490/?cc=jp&l=japanese",
+      "regularPrice": 2980,
+      "salePrice": 298,
+      "discountPercent": 90,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-23T22:59:46.959Z",
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A1336490%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/1336490/?cc=jp&l=japanese",
+        "appId": 1336490,
+        "packageId": 467072,
+        "discountEndDate": 1799085600,
+        "checkedAt": "2026-12-23T22:59:46.959Z",
+        "regularPrice": 2980,
+        "salePrice": 298,
+        "discountPercent": 90,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-24T04:59:46.959Z",
+      "priceValidUntil": "2026-12-24T22:59:46.959Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=1336490&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1336490/55e6b9fefcbdf0e9a45b8f136889f97993eed75c/header_japanese.jpg?t=1797516394",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261220-486195",
+          "title": "『龍が如く８外伝』は80％オフで1386円。『ファイナルファンタジーVII リメイク インターグレード』は82％オフで1000円切り。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-20T07:35:24.000Z",
+          "topicId": "auto-games-龍が如く-外伝-は80-オフで1386円-ファイナルファンタジーvii-リメイク-インターグレード-は82-オフで1000円切り-今週の高割引率pcゲーム-automaton-media.com/articles/newsjp/20261220-486195",
+          "gameTitle": "Against the Storm アゲインスト・ザ・ストーム"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 1336490
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-23T22:59:46.959Z",
+          "freshUntil": "2026-12-24T04:59:46.959Z",
+          "date": "2023-12-08",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=1336490&cc=jp&l=japanese",
+            "verified": true
+          }
+        },
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 1336490
+          },
+          "kind": "update",
+          "checkedAt": "2026-12-23T22:59:46.959Z",
+          "freshUntil": "2026-12-24T04:59:46.959Z",
+          "eventId": "steam-announcement-703283562262039094",
+          "date": "2026-11-03T08:26:10.000Z",
+          "title": "Patch 1.11.5 (Rebel Hideout, Homesick)",
+          "eventType": "release-notes",
+          "source": {
+            "kind": "official-game",
+            "gameKey": "steam:1336490",
+            "url": "https://steamcommunity.com/ogg/1336490/announcements/detail/703283562262039094",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:2751000",
+      "appId": 2751000,
+      "title": "プリンス オブ ペルシャ 失われた王冠",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/2751000/?cc=jp&l=japanese",
+      "regularPrice": 4180,
+      "salePrice": 836,
+      "discountPercent": 80,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-23T22:59:46.959Z",
+      "endsAt": null,
+      "deadlineSource": null,
+      "freshUntil": "2026-12-24T04:59:46.959Z",
+      "priceValidUntil": "2026-12-24T22:59:46.959Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=2751000&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2751000/header.jpg?t=1797946494",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261220-486195",
+          "title": "『龍が如く８外伝』は80％オフで1386円。『ファイナルファンタジーVII リメイク インターグレード』は82％オフで1000円切り。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-20T07:35:24.000Z",
+          "topicId": "auto-games-龍が如く-外伝-は80-オフで1386円-ファイナルファンタジーvii-リメイク-インターグレード-は82-オフで1000円切り-今週の高割引率pcゲーム-automaton-media.com/articles/newsjp/20261220-486195",
+          "gameTitle": "プリンス オブ ペルシャ 失われた王冠"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 2751000
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-23T22:59:46.959Z",
+          "freshUntil": "2026-12-24T04:59:46.959Z",
+          "date": "2024-08-08",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=2751000&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:1681430",
+      "appId": 1681430,
+      "title": "RoboCop: Rogue City",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/1681430/?cc=jp&l=japanese",
+      "regularPrice": 4500,
+      "salePrice": 450,
+      "discountPercent": 90,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-23T22:59:46.959Z",
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A1681430%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/1681430/?cc=jp&l=japanese",
+        "appId": 1681430,
+        "packageId": 934741,
+        "discountEndDate": 1799085600,
+        "checkedAt": "2026-12-23T22:59:46.959Z",
+        "regularPrice": 4500,
+        "salePrice": 450,
+        "discountPercent": 90,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-24T04:59:46.959Z",
+      "priceValidUntil": "2026-12-24T22:59:46.959Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=1681430&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1681430/header.jpg?t=1778174302",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261220-486195",
+          "title": "『龍が如く８外伝』は80％オフで1386円。『ファイナルファンタジーVII リメイク インターグレード』は82％オフで1000円切り。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-20T07:35:24.000Z",
+          "topicId": "auto-games-龍が如く-外伝-は80-オフで1386円-ファイナルファンタジーvii-リメイク-インターグレード-は82-オフで1000円切り-今週の高割引率pcゲーム-automaton-media.com/articles/newsjp/20261220-486195",
+          "gameTitle": "RoboCop: Rogue City"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 1681430
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-23T22:59:46.959Z",
+          "freshUntil": "2026-12-24T04:59:46.959Z",
+          "date": "2023-11-02",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=1681430&cc=jp&l=japanese",
+            "verified": true
+          }
+        },
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 1681430
+          },
+          "kind": "update",
+          "checkedAt": "2026-12-23T22:59:46.959Z",
+          "freshUntil": "2026-12-24T04:59:46.959Z",
+          "eventId": "steam-announcement-518593743825141845",
+          "date": "2025-07-20T16:29:23.000Z",
+          "title": "Patch Notes",
+          "eventType": "release-notes",
+          "source": {
+            "kind": "official-game",
+            "gameKey": "steam:1681430",
+            "url": "https://steamcommunity.com/ogg/1681430/announcements/detail/518593743825141845",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:2290180",
+      "appId": 2290180,
+      "title": "Riders Republic",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/2290180/?cc=jp&l=japanese",
+      "regularPrice": 5610,
+      "salePrice": 561,
+      "discountPercent": 90,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-23T22:59:46.959Z",
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A2290180%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/2290180/?cc=jp&l=japanese",
+        "appId": 2290180,
+        "packageId": 821602,
+        "discountEndDate": 1799085600,
+        "checkedAt": "2026-12-23T22:59:46.959Z",
+        "regularPrice": 5610,
+        "salePrice": 561,
+        "discountPercent": 90,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-24T04:59:46.959Z",
+      "priceValidUntil": "2026-12-24T22:59:46.959Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=2290180&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2290180/5427bea5b9a92b69a446b70af45e52a0f6919826/header_alt_assets_7.jpg?t=1796892686",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261220-486195",
+          "title": "『龍が如く８外伝』は80％オフで1386円。『ファイナルファンタジーVII リメイク インターグレード』は82％オフで1000円切り。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-20T07:35:24.000Z",
+          "topicId": "auto-games-龍が如く-外伝-は80-オフで1386円-ファイナルファンタジーvii-リメイク-インターグレード-は82-オフで1000円切り-今週の高割引率pcゲーム-automaton-media.com/articles/newsjp/20261220-486195",
+          "gameTitle": "Riders Republic"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 2290180
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-23T22:59:46.959Z",
+          "freshUntil": "2026-12-24T04:59:46.959Z",
+          "date": "2023-06-08",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=2290180&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:686810",
+      "appId": 686810,
+      "title": "Hell Let Loose",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/686810/?cc=jp&l=japanese",
+      "regularPrice": 5500,
+      "salePrice": 1100,
+      "discountPercent": 80,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-23T22:59:46.959Z",
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A686810%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/686810/?cc=jp&l=japanese",
+        "appId": 686810,
+        "packageId": 196643,
+        "discountEndDate": 1799085600,
+        "checkedAt": "2026-12-23T22:59:46.959Z",
+        "regularPrice": 5500,
+        "salePrice": 1100,
+        "discountPercent": 80,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-24T04:59:46.959Z",
+      "priceValidUntil": "2026-12-24T22:59:46.959Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=686810&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/686810/e6ed2c89de329524797fb1d7c6c711eb1a26f857/header_alt_assets_7.jpg?t=1797604699",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261220-486195",
+          "title": "『龍が如く８外伝』は80％オフで1386円。『ファイナルファンタジーVII リメイク インターグレード』は82％オフで1000円切り。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-20T07:35:24.000Z",
+          "topicId": "auto-games-龍が如く-外伝-は80-オフで1386円-ファイナルファンタジーvii-リメイク-インターグレード-は82-オフで1000円切り-今週の高割引率pcゲーム-automaton-media.com/articles/newsjp/20261220-486195",
+          "gameTitle": "Hell Let Loose"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 686810
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-23T22:59:46.959Z",
+          "freshUntil": "2026-12-24T04:59:46.959Z",
+          "date": "2021-07-27",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=686810&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:1462040",
+      "appId": 1462040,
+      "title": "FINAL FANTASY VII REMAKE INTERGRADE",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/1462040/?cc=jp&l=japanese",
+      "regularPrice": 5478,
+      "salePrice": 986,
+      "discountPercent": 82,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-23T22:59:46.959Z",
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A1462040%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/1462040/?cc=jp&l=japanese",
+        "appId": 1462040,
+        "packageId": 698138,
+        "discountEndDate": 1799085600,
+        "checkedAt": "2026-12-23T22:59:46.959Z",
+        "regularPrice": 5478,
+        "salePrice": 986,
+        "discountPercent": 82,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-24T04:59:46.959Z",
+      "priceValidUntil": "2026-12-24T22:59:46.959Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=1462040&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1462040/67aebedbdfc261278fc5e3cd45b519212ac0555a/header.jpg?t=1796384219",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261220-486195",
+          "title": "『龍が如く８外伝』は80％オフで1386円。『ファイナルファンタジーVII リメイク インターグレード』は82％オフで1000円切り。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-20T07:35:24.000Z",
+          "topicId": "auto-games-龍が如く-外伝-は80-オフで1386円-ファイナルファンタジーvii-リメイク-インターグレード-は82-オフで1000円切り-今週の高割引率pcゲーム-automaton-media.com/articles/newsjp/20261220-486195",
+          "gameTitle": "FINAL FANTASY VII REMAKE INTERGRADE"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 1462040
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-23T22:59:46.959Z",
+          "freshUntil": "2026-12-24T04:59:46.959Z",
+          "date": "2022-06-17",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=1462040&cc=jp&l=japanese",
+            "verified": true
+          }
+        },
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 1462040
+          },
+          "kind": "update",
+          "checkedAt": "2026-12-23T22:59:46.959Z",
+          "freshUntil": "2026-12-24T04:59:46.959Z",
+          "eventId": "steam-announcement-540004715080974852",
+          "date": "2026-02-18T04:43:14.000Z",
+          "title": "Announcing the release of version 1.007",
+          "eventType": "release-notes",
+          "source": {
+            "kind": "official-game",
+            "gameKey": "steam:1462040",
+            "url": "https://steamcommunity.com/ogg/1462040/announcements/detail/540004715080974852",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:1030830",
+      "appId": 1030830,
+      "title": "マフィアII コンプリート・エディション",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/1030830/?cc=jp&l=japanese",
+      "regularPrice": 3300,
+      "salePrice": 660,
+      "discountPercent": 80,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-23T22:59:46.959Z",
+      "endsAt": null,
+      "deadlineSource": null,
+      "freshUntil": "2026-12-24T04:59:46.959Z",
+      "priceValidUntil": "2026-12-24T22:59:46.959Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=1030830&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030830/header.jpg?t=1795032851",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261220-486195",
+          "title": "『龍が如く８外伝』は80％オフで1386円。『ファイナルファンタジーVII リメイク インターグレード』は82％オフで1000円切り。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-20T07:35:24.000Z",
+          "topicId": "auto-games-龍が如く-外伝-は80-オフで1386円-ファイナルファンタジーvii-リメイク-インターグレード-は82-オフで1000円切り-今週の高割引率pcゲーム-automaton-media.com/articles/newsjp/20261220-486195",
+          "gameTitle": "マフィアII コンプリート・エディション"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 1030830
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-23T22:59:46.959Z",
+          "freshUntil": "2026-12-24T04:59:46.959Z",
+          "date": "2020-05-19",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=1030830&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:990080",
+      "appId": 990080,
+      "title": "ホグワーツ・レガシー",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/990080/?cc=jp&l=japanese",
+      "regularPrice": 8778,
+      "salePrice": 877,
+      "discountPercent": 90,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-23T22:59:46.959Z",
+      "endsAt": "2027-01-04T18:00:00.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A990080%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/990080/?cc=jp&l=japanese",
+        "appId": 990080,
+        "packageId": 822363,
+        "discountEndDate": 1799085600,
+        "checkedAt": "2026-12-23T22:59:46.959Z",
+        "regularPrice": 8778,
+        "salePrice": 877,
+        "discountPercent": 90,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-24T04:59:46.959Z",
+      "priceValidUntil": "2026-12-24T22:59:46.959Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=990080&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/be2971b1023bccb04f993887d70ef4d2060262cf/header.jpg?t=1790708992",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261220-486195",
+          "title": "『龍が如く８外伝』は80％オフで1386円。『ファイナルファンタジーVII リメイク インターグレード』は82％オフで1000円切り。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-20T07:35:24.000Z",
+          "topicId": "auto-games-龍が如く-外伝-は80-オフで1386円-ファイナルファンタジーvii-リメイク-インターグレード-は82-オフで1000円切り-今週の高割引率pcゲーム-automaton-media.com/articles/newsjp/20261220-486195",
+          "gameTitle": "ホグワーツ・レガシー"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 990080
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-23T22:59:46.959Z",
+          "freshUntil": "2026-12-24T04:59:46.959Z",
+          "date": "2023-02-10",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=990080&cc=jp&l=japanese",
+            "verified": true
+          }
+        },
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 990080
+          },
+          "kind": "update",
+          "checkedAt": "2026-12-23T22:59:46.959Z",
+          "freshUntil": "2026-12-24T04:59:46.959Z",
+          "eventId": "steam-announcement-675138605143819381",
+          "date": "2026-12-01T16:07:49.000Z",
+          "title": "Hogwarts Legacy PC Patch – December 1st, 2026",
+          "eventType": "release-notes",
+          "source": {
+            "kind": "official-game",
+            "gameKey": "steam:990080",
+            "url": "https://steamcommunity.com/ogg/990080/announcements/detail/675138605143819381",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:2951440",
+      "appId": 2951440,
+      "title": "Retro Rail: Japan!",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/2951440/?cc=jp&l=japanese",
+      "regularPrice": 985,
+      "salePrice": 788,
+      "discountPercent": 20,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-23T22:59:46.959Z",
+      "endsAt": "2026-12-28T18:00:48.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A2951440%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/2951440/?cc=jp&l=japanese",
+        "appId": 2951440,
+        "packageId": 1050938,
+        "discountEndDate": 1798480848,
+        "checkedAt": "2026-12-23T22:59:46.959Z",
+        "regularPrice": 985,
+        "salePrice": 788,
+        "discountPercent": 20,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-24T04:59:46.959Z",
+      "priceValidUntil": "2026-12-24T22:59:46.959Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=2951440&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2951440/f0011618e81989014a9c30ca52c67c16adaff627/header.jpg?t=1798045492",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261220-486195",
+          "title": "『龍が如く８外伝』は80％オフで1386円。『ファイナルファンタジーVII リメイク インターグレード』は82％オフで1000円切り。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-20T07:35:24.000Z",
+          "topicId": "auto-games-龍が如く-外伝-は80-オフで1386円-ファイナルファンタジーvii-リメイク-インターグレード-は82-オフで1000円切り-今週の高割引率pcゲーム-automaton-media.com/articles/newsjp/20261220-486195",
+          "gameTitle": "Retro Rail: Japan!"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 2951440
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-23T22:59:46.959Z",
+          "freshUntil": "2026-12-24T04:59:46.959Z",
+          "date": "2026-12-14",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=2951440&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:5551820",
+      "appId": 5551820,
+      "title": "Pave The Universe",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/5551820/?cc=jp&l=japanese",
+      "regularPrice": 1250,
+      "salePrice": 937,
+      "discountPercent": 25,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-23T22:59:46.959Z",
+      "endsAt": "2026-12-29T18:00:38.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A5551820%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/5551820/?cc=jp&l=japanese",
+        "appId": 5551820,
+        "packageId": 1914512,
+        "discountEndDate": 1798567238,
+        "checkedAt": "2026-12-23T22:59:46.959Z",
+        "regularPrice": 1250,
+        "salePrice": 937,
+        "discountPercent": 25,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-24T04:59:46.959Z",
+      "priceValidUntil": "2026-12-24T22:59:46.959Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=5551820&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5551820/6b77e9e19cb981a87fbaaab5cb8aa6d2bb4bc72e/header_alt_assets_0.jpg?t=1798053658",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261220-486195",
+          "title": "『龍が如く８外伝』は80％オフで1386円。『ファイナルファンタジーVII リメイク インターグレード』は82％オフで1000円切り。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-20T07:35:24.000Z",
+          "topicId": "auto-games-龍が如く-外伝-は80-オフで1386円-ファイナルファンタジーvii-リメイク-インターグレード-は82-オフで1000円切り-今週の高割引率pcゲーム-automaton-media.com/articles/newsjp/20261220-486195",
+          "gameTitle": "Pave The Universe"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 5551820
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-23T22:59:46.959Z",
+          "freshUntil": "2026-12-24T04:59:46.959Z",
+          "date": "2026-12-15",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=5551820&cc=jp&l=japanese",
+            "verified": true
+          }
+        },
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 5551820
+          },
+          "kind": "update",
+          "checkedAt": "2026-12-23T22:59:46.959Z",
+          "freshUntil": "2026-12-24T04:59:46.959Z",
+          "eventId": "steam-announcement-761834895844574810",
+          "date": "2026-12-21T19:18:01.000Z",
+          "title": "Hotfix 1.0.3: Paver Painter & Lots of Fixes",
+          "eventType": "release-notes",
+          "source": {
+            "kind": "official-game",
+            "gameKey": "steam:5551820",
+            "url": "https://steamcommunity.com/ogg/5551820/announcements/detail/761834895844574810",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:3216520",
+      "appId": 3216520,
+      "title": "Sandcastle  |  サンドキャッスル",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/3216520/?cc=jp&l=japanese",
+      "regularPrice": 1400,
+      "salePrice": 980,
+      "discountPercent": 30,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-23T22:59:46.959Z",
+      "endsAt": null,
+      "deadlineSource": null,
+      "freshUntil": "2026-12-24T04:59:46.959Z",
+      "priceValidUntil": "2026-12-24T22:59:46.959Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=3216520&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/5180078bc357fcbc4398e5019c57c8f16a6b242f/header_japanese.jpg?t=1797358769",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261220-486195",
+          "title": "『龍が如く８外伝』は80％オフで1386円。『ファイナルファンタジーVII リメイク インターグレード』は82％オフで1000円切り。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-20T07:35:24.000Z",
+          "topicId": "auto-games-龍が如く-外伝-は80-オフで1386円-ファイナルファンタジーvii-リメイク-インターグレード-は82-オフで1000円切り-今週の高割引率pcゲーム-automaton-media.com/articles/newsjp/20261220-486195",
+          "gameTitle": "Sandcastle | サンドキャッスル"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 3216520
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-23T22:59:46.959Z",
+          "freshUntil": "2026-12-24T04:59:46.959Z",
+          "date": "2026-12-15",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=3216520&cc=jp&l=japanese",
+            "verified": true
+          }
+        },
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 3216520
+          },
+          "kind": "update",
+          "checkedAt": "2026-12-23T22:59:46.959Z",
+          "freshUntil": "2026-12-24T04:59:46.959Z",
+          "eventId": "steam-announcement-662755701940027726",
+          "date": "2026-12-17T12:21:51.000Z",
+          "title": "V1.0.2 - Toy objective rework",
+          "eventType": "release-notes",
+          "source": {
+            "kind": "official-game",
+            "gameKey": "steam:3216520",
+            "url": "https://steamcommunity.com/ogg/3216520/announcements/detail/662755701940027726",
+            "verified": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "steam:5395260",
+      "appId": 5395260,
+      "title": "JAPAN BUS SIMULATOR",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/5395260/?cc=jp&l=japanese",
+      "regularPrice": 3980,
+      "salePrice": 2985,
+      "discountPercent": 25,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2026-12-23T22:59:46.959Z",
+      "endsAt": "2026-12-31T18:00:01.000Z",
+      "deadlineSource": {
+        "kind": "steam-storebrowse",
+        "url": "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=%7B%22ids%22%3A%5B%7B%22appid%22%3A5395260%7D%5D%2C%22context%22%3A%7B%22language%22%3A%22japanese%22%2C%22country_code%22%3A%22JP%22%7D%2C%22data_request%22%3A%7B%22include_all_purchase_options%22%3Atrue%7D%7D",
+        "storeUrl": "https://store.steampowered.com/app/5395260/?cc=jp&l=japanese",
+        "appId": 5395260,
+        "packageId": 1862961,
+        "discountEndDate": 1798740001,
+        "checkedAt": "2026-12-23T22:59:46.959Z",
+        "regularPrice": 3980,
+        "salePrice": 2985,
+        "discountPercent": 25,
+        "currency": "JPY",
+        "country": "JP",
+        "edition": "base-game"
+      },
+      "freshUntil": "2026-12-24T04:59:46.959Z",
+      "priceValidUntil": "2026-12-24T22:59:46.959Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=5395260&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5395260/d135b1cd13b690fa4b8582e10355143f05799906/header_japanese.jpg?t=1797570182",
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "articles": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261220-486195",
+          "title": "『龍が如く８外伝』は80％オフで1386円。『ファイナルファンタジーVII リメイク インターグレード』は82％オフで1000円切り。今週の高割引率PCゲーム",
+          "publishedAt": "2026-12-20T07:35:24.000Z",
+          "topicId": "auto-games-龍が如く-外伝-は80-オフで1386円-ファイナルファンタジーvii-リメイク-インターグレード-は82-オフで1000円切り-今週の高割引率pcゲーム-automaton-media.com/articles/newsjp/20261220-486195",
+          "gameTitle": "JAPAN BUS SIMULATOR"
+        }
+      ],
+      "featuredInArticle": false,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 5395260
+          },
+          "kind": "release",
+          "checkedAt": "2026-12-23T22:59:46.959Z",
+          "freshUntil": "2026-12-24T04:59:46.959Z",
+          "date": "2026-12-17",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=5395260&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "kind": "article",
-      "url": "https://automaton-media.com/articles/newsjp/20261223-486534",
-      "checkedAt": "2026-12-23T18:00:54.475Z",
+      "url": "https://automaton-media.com/articles/newsjp/20261220-486195",
+      "checkedAt": "2026-12-23T22:59:46.959Z",
       "status": "ok",
-      "candidates": []
+      "candidates": [
+        {
+          "appId": 3061810,
+          "articleGameTitle": "龍が如く８外伝 Pirates in Hawaii"
+        },
+        {
+          "appId": 629820,
+          "articleGameTitle": "Maneater"
+        },
+        {
+          "appId": 1545560,
+          "articleGameTitle": "Shadow Gambit: The Cursed Crew シャドウ・ガンビット：カリブの呪い"
+        },
+        {
+          "appId": 2134770,
+          "articleGameTitle": "SteamWorld Build"
+        },
+        {
+          "appId": 1336490,
+          "articleGameTitle": "Against the Storm アゲインスト・ザ・ストーム"
+        },
+        {
+          "appId": 2751000,
+          "articleGameTitle": "プリンス オブ ペルシャ 失われた王冠"
+        },
+        {
+          "appId": 1681430,
+          "articleGameTitle": "RoboCop: Rogue City"
+        },
+        {
+          "appId": 2290180,
+          "articleGameTitle": "Riders Republic"
+        },
+        {
+          "appId": 686810,
+          "articleGameTitle": "Hell Let Loose"
+        },
+        {
+          "appId": 1462040,
+          "articleGameTitle": "FINAL FANTASY VII REMAKE INTERGRADE"
+        },
+        {
+          "appId": 1030830,
+          "articleGameTitle": "マフィアII コンプリート・エディション"
+        },
+        {
+          "appId": 990080,
+          "articleGameTitle": "ホグワーツ・レガシー"
+        },
+        {
+          "appId": 2951440,
+          "articleGameTitle": "Retro Rail: Japan!"
+        },
+        {
+          "appId": 5551820,
+          "articleGameTitle": "Pave The Universe"
+        },
+        {
+          "appId": 3216520,
+          "articleGameTitle": "Sandcastle | サンドキャッスル"
+        },
+        {
+          "appId": 5395260,
+          "articleGameTitle": "JAPAN BUS SIMULATOR"
+        }
+      ]
+    },
+    {
+      "kind": "steam",
+      "appId": 3061810,
+      "url": "https://store.steampowered.com/api/appdetails?appids=3061810&cc=jp&l=japanese",
+      "checkedAt": "2026-12-23T22:59:46.959Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "deadlineStatus": "unknown",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 629820,
+      "url": "https://store.steampowered.com/api/appdetails?appids=629820&cc=jp&l=japanese",
+      "checkedAt": "2026-12-23T22:59:46.959Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "verified"
+    },
+    {
+      "kind": "steam",
+      "appId": 1545560,
+      "url": "https://store.steampowered.com/api/appdetails?appids=1545560&cc=jp&l=japanese",
+      "checkedAt": "2026-12-23T22:59:46.959Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 2134770,
+      "url": "https://store.steampowered.com/api/appdetails?appids=2134770&cc=jp&l=japanese",
+      "checkedAt": "2026-12-23T22:59:46.959Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 1336490,
+      "url": "https://store.steampowered.com/api/appdetails?appids=1336490&cc=jp&l=japanese",
+      "checkedAt": "2026-12-23T22:59:46.959Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "verified"
+    },
+    {
+      "kind": "steam",
+      "appId": 2751000,
+      "url": "https://store.steampowered.com/api/appdetails?appids=2751000&cc=jp&l=japanese",
+      "checkedAt": "2026-12-23T22:59:46.959Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "deadlineStatus": "unknown",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 1681430,
+      "url": "https://store.steampowered.com/api/appdetails?appids=1681430&cc=jp&l=japanese",
+      "checkedAt": "2026-12-23T22:59:46.959Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "verified"
+    },
+    {
+      "kind": "steam",
+      "appId": 2290180,
+      "url": "https://store.steampowered.com/api/appdetails?appids=2290180&cc=jp&l=japanese",
+      "checkedAt": "2026-12-23T22:59:46.959Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 686810,
+      "url": "https://store.steampowered.com/api/appdetails?appids=686810&cc=jp&l=japanese",
+      "checkedAt": "2026-12-23T22:59:46.959Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 1462040,
+      "url": "https://store.steampowered.com/api/appdetails?appids=1462040&cc=jp&l=japanese",
+      "checkedAt": "2026-12-23T22:59:46.959Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "verified"
+    },
+    {
+      "kind": "steam",
+      "appId": 1030830,
+      "url": "https://store.steampowered.com/api/appdetails?appids=1030830&cc=jp&l=japanese",
+      "checkedAt": "2026-12-23T22:59:46.959Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "deadlineStatus": "unknown",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 990080,
+      "url": "https://store.steampowered.com/api/appdetails?appids=990080&cc=jp&l=japanese",
+      "checkedAt": "2026-12-23T22:59:46.959Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "verified"
+    },
+    {
+      "kind": "steam",
+      "appId": 2951440,
+      "url": "https://store.steampowered.com/api/appdetails?appids=2951440&cc=jp&l=japanese",
+      "checkedAt": "2026-12-23T22:59:46.959Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "none"
+    },
+    {
+      "kind": "steam",
+      "appId": 5551820,
+      "url": "https://store.steampowered.com/api/appdetails?appids=5551820&cc=jp&l=japanese",
+      "checkedAt": "2026-12-23T22:59:46.959Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "verified"
+    },
+    {
+      "kind": "steam",
+      "appId": 3216520,
+      "url": "https://store.steampowered.com/api/appdetails?appids=3216520&cc=jp&l=japanese",
+      "checkedAt": "2026-12-23T22:59:46.959Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "deadlineStatus": "unknown",
+      "followUpdateStatus": "verified"
+    },
+    {
+      "kind": "steam",
+      "appId": 5395260,
+      "url": "https://store.steampowered.com/api/appdetails?appids=5395260&cc=jp&l=japanese",
+      "checkedAt": "2026-12-23T22:59:46.959Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://automaton-media.com/articles/newsjp/20261220-486195"
+      ],
+      "deadlineStatus": "verified",
+      "followUpdateStatus": "none"
     }
   ]
 }

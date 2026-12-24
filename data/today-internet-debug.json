@@ -1,21 +1,20 @@
 {
-  "generatedAt": "2026-12-23T22:53:02.583Z",
+  "generatedAt": "2026-12-24T03:13:42.506Z",
   "fallbackUsed": false,
-  "selectedClusterId": "today-cluster-3",
-  "selectedTitle": "趣里：父の“元相棒”寺脇康文と2ショット　「相棒」ファン「相棒が娘に変わった」「右京さんの娘さんを見守るのね」と反響",
+  "selectedClusterId": "today-cluster-14",
+  "selectedTitle": "「マス目にネコを詰めていくゲーム」に“ネコ切る機能”を入れて…→開発者がファンの声に「断固NO」で動画アンサーし大注目集まる",
   "candidates": [
     {
-      "clusterId": "today-cluster-3",
-      "title": "趣里：父の“元相棒”寺脇康文と2ショット　「相棒」ファン「相棒が娘に変わった」「右京さんの娘さんを見守るのね」と反響",
-      "category": "entertainment",
+      "clusterId": "today-cluster-14",
+      "title": "「マス目にネコを詰めていくゲーム」に“ネコ切る機能”を入れて…→開発者がファンの声に「断固NO」で動画アンサーし大注目集まる",
+      "category": "games",
       "categories": [
-        "entertainment",
-        "manga",
-        "sns",
+        "games",
+        "net-culture",
         "general"
       ],
-      "buzzScore": 74.7,
-      "confidence": 0.46,
+      "buzzScore": 75.1,
+      "confidence": 0.48,
       "articleCount": 2,
       "sourceCount": 1,
       "uniqueDomainCount": 1,
@@ -26,10 +25,10 @@
       "scoreBreakdown": {
         "coverage": 3.6,
         "sourceDiversity": 2.3,
-        "trend": 17.4,
+        "trend": 18.9,
         "internetNativeBoost": 8,
-        "search": 5.5,
-        "social": 7,
+        "search": 5.8,
+        "social": 5.6,
         "velocity": 8.3,
         "freshness": 10,
         "authority": 1.5,
@@ -46,62 +45,10 @@
         "browseMatchCount": 1,
         "archiveMatchCount": 1,
         "repeatedAppearanceScore": 24,
-        "crossCategoryScore": 80,
-        "archiveHeatScore": 79,
-        "internalSearchScore": 43.3,
-        "internalSocialScore": 54.8
-      },
-      "externalSignalErrors": [
-        "search:http 429 Too Many Requests",
-        "reddit:http 403 Blocked",
-        "bluesky:http 403 Forbidden"
-      ]
-    },
-    {
-      "clusterId": "today-cluster-1",
-      "title": "『ダンガンロンパ』小高和剛氏の率いるトゥーキョーゲームスが新作ゲーム「クトゥルフ（仮）」を開発へ。“短時間”で濃密な物語体験が楽しめる設計に",
-      "category": "games",
-      "categories": [
-        "games",
-        "net-culture",
-        "general"
-      ],
-      "buzzScore": 67.1,
-      "confidence": 0.41,
-      "articleCount": 1,
-      "sourceCount": 1,
-      "uniqueDomainCount": 1,
-      "whyRanked": [
-        "直近数時間で関連記事が増加",
-        "既存トレンド指標でも反応が強い"
-      ],
-      "scoreBreakdown": {
-        "coverage": 1.8,
-        "sourceDiversity": 2.3,
-        "trend": 21.6,
-        "internetNativeBoost": 8,
-        "search": 1.5,
-        "social": 5.3,
-        "velocity": 4.2,
-        "freshness": 10,
-        "authority": 1.5,
-        "categoryBias": 14,
-        "penalty": -3
-      },
-      "externalSignalStats": {
-        "searchScore": 0,
-        "socialScore": 0,
-        "searchAvailable": false,
-        "socialAvailable": false
-      },
-      "internalSignalStats": {
-        "browseMatchCount": 1,
-        "archiveMatchCount": 0,
-        "repeatedAppearanceScore": 18,
         "crossCategoryScore": 60,
-        "archiveHeatScore": 0,
-        "internalSearchScore": 11.7,
-        "internalSocialScore": 41.1
+        "archiveHeatScore": 86,
+        "internalSearchScore": 45.7,
+        "internalSocialScore": 43.8
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",
@@ -110,89 +57,39 @@
       ]
     },
     {
-      "clusterId": "today-cluster-92",
-      "title": "【速報】アップル天気予報は無許可か、気象庁指摘",
-      "category": "tech",
+      "clusterId": "today-cluster-33",
+      "title": "『刃牙』シリーズのSNSなどでの二次利用が公認にッッ!!!!! 今後は「オイオイオイ」「死ぬわアイツ」などのコマを堂々と使ってよしッ!!!",
+      "category": "net-culture",
       "categories": [
-        "tech",
-        "sns",
         "net-culture",
+        "sns",
+        "business",
+        "manga",
+        "books",
         "general"
       ],
-      "buzzScore": 62.4,
-      "confidence": 0.36,
+      "buzzScore": 71.4,
+      "confidence": 0.46,
       "articleCount": 2,
       "sourceCount": 1,
       "uniqueDomainCount": 1,
       "whyRanked": [
-        "既存トレンド指標でも反応が強い"
-      ],
-      "scoreBreakdown": {
-        "coverage": 3.6,
-        "sourceDiversity": 2.3,
-        "trend": 18,
-        "internetNativeBoost": 8,
-        "search": 5.5,
-        "social": 6.9,
-        "velocity": 0,
-        "freshness": 5.5,
-        "authority": 1.5,
-        "categoryBias": 14,
-        "penalty": -3
-      },
-      "externalSignalStats": {
-        "searchScore": 0,
-        "socialScore": 0,
-        "searchAvailable": false,
-        "socialAvailable": false
-      },
-      "internalSignalStats": {
-        "browseMatchCount": 1,
-        "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 22.2,
-        "crossCategoryScore": 80,
-        "archiveHeatScore": 82,
-        "internalSearchScore": 43.1,
-        "internalSocialScore": 54
-      },
-      "externalSignalErrors": [
-        "search:http 429 Too Many Requests",
-        "reddit:http 403 Blocked",
-        "bluesky:http 403 Forbidden"
-      ]
-    },
-    {
-      "clusterId": "today-cluster-80",
-      "title": "［社説］定数削減法が成立　与党は公正な選挙制度と胸を張れるか",
-      "category": "politics",
-      "categories": [
-        "politics",
-        "business",
-        "sns",
-        "net-culture",
-        "general"
-      ],
-      "buzzScore": 62.2,
-      "confidence": 0.41,
-      "articleCount": 3,
-      "sourceCount": 2,
-      "uniqueDomainCount": 2,
-      "whyRanked": [
+        "直近数時間で関連記事が増加",
         "既存トレンド指標でも反応が強い",
         "海外SNSでも関連投稿が増加"
       ],
       "scoreBreakdown": {
-        "coverage": 5.4,
-        "sourceDiversity": 4.7,
-        "trend": 18,
+        "coverage": 3.6,
+        "sourceDiversity": 2.3,
+        "trend": 21.3,
         "internetNativeBoost": 8,
-        "search": 5.7,
+        "search": 6.3,
         "social": 8.4,
-        "velocity": 0,
-        "freshness": 5.5,
-        "authority": 2.5,
-        "categoryBias": 4,
-        "penalty": 0
+        "velocity": 5.3,
+        "freshness": 8.5,
+        "authority": 1.5,
+        "categoryBias": 9,
+        "penalty": -3
       },
       "externalSignalStats": {
         "searchScore": 0,
@@ -205,8 +102,8 @@
         "archiveMatchCount": 1,
         "repeatedAppearanceScore": 24,
         "crossCategoryScore": 100,
-        "archiveHeatScore": 82,
-        "internalSearchScore": 44.3,
+        "archiveHeatScore": 97,
+        "internalSearchScore": 49.6,
         "internalSocialScore": 65.8
       },
       "externalSignalErrors": [
@@ -216,17 +113,17 @@
       ]
     },
     {
-      "clusterId": "today-cluster-169",
-      "title": "『パズドラ』新作デスクトップ常駐型ゲーム『タスクバー＆ドラゴンズ』早期アクセス版がSteamにて配信開始！",
-      "category": "games",
+      "clusterId": "today-cluster-34",
+      "title": "吉岡里帆：オフショルドレスで美スタイル披露　「可愛いーーー」と話題に",
+      "category": "entertainment",
       "categories": [
-        "games",
         "entertainment",
-        "net-culture",
+        "manga",
+        "sns",
         "general"
       ],
-      "buzzScore": 60.5,
-      "confidence": 0.35,
+      "buzzScore": 65.7,
+      "confidence": 0.37,
       "articleCount": 2,
       "sourceCount": 1,
       "uniqueDomainCount": 1,
@@ -236,12 +133,12 @@
       "scoreBreakdown": {
         "coverage": 3.6,
         "sourceDiversity": 2.3,
-        "trend": 18.3,
+        "trend": 19.4,
         "internetNativeBoost": 8,
-        "search": 5.5,
-        "social": 6.8,
+        "search": 5.9,
+        "social": 7,
         "velocity": 0,
-        "freshness": 3.5,
+        "freshness": 7,
         "authority": 1.5,
         "categoryBias": 14,
         "penalty": -3
@@ -255,11 +152,119 @@
       "internalSignalStats": {
         "browseMatchCount": 1,
         "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 21,
+        "repeatedAppearanceScore": 24,
         "crossCategoryScore": 80,
-        "archiveHeatScore": 83,
-        "internalSearchScore": 42.7,
-        "internalSocialScore": 53.5
+        "archiveHeatScore": 88,
+        "internalSearchScore": 46.4,
+        "internalSocialScore": 54.8
+      },
+      "externalSignalErrors": [
+        "search:http 429 Too Many Requests",
+        "reddit:http 403 Blocked",
+        "bluesky:http 403 Forbidden"
+      ]
+    },
+    {
+      "clusterId": "today-cluster-1597",
+      "title": "「Mリーガーやん!!」Netflixが街頭インタビュー→しれっと登場した人物に“麻雀ファン”騒然「一般人として登場ww」",
+      "category": "sports",
+      "categories": [
+        "sports",
+        "sns",
+        "entertainment",
+        "net-culture",
+        "general"
+      ],
+      "buzzScore": 60.3,
+      "confidence": 0.29,
+      "articleCount": 1,
+      "sourceCount": 1,
+      "uniqueDomainCount": 1,
+      "whyRanked": [
+        "既存トレンド指標でも反応が強い"
+      ],
+      "scoreBreakdown": {
+        "coverage": 1.8,
+        "sourceDiversity": 2.3,
+        "trend": 18,
+        "internetNativeBoost": 8,
+        "search": 3.9,
+        "social": 7.2,
+        "velocity": 0,
+        "freshness": 3.5,
+        "authority": 1.5,
+        "categoryBias": 17,
+        "penalty": -3
+      },
+      "externalSignalStats": {
+        "searchScore": 0,
+        "socialScore": 0,
+        "searchAvailable": false,
+        "socialAvailable": false
+      },
+      "internalSignalStats": {
+        "browseMatchCount": 0,
+        "archiveMatchCount": 1,
+        "repeatedAppearanceScore": 3,
+        "crossCategoryScore": 100,
+        "archiveHeatScore": 82,
+        "internalSearchScore": 30.7,
+        "internalSocialScore": 56.4
+      },
+      "externalSignalErrors": [
+        "search:http 429 Too Many Requests",
+        "reddit:http 403 Blocked",
+        "bluesky:http 403 Forbidden"
+      ]
+    },
+    {
+      "clusterId": "today-cluster-4",
+      "title": "仮面ライダー映画の新レーベル「THE 仮面ライダークロニクル」再始動。2027年1月16日の“Xデー”に新作発表へ",
+      "category": "games",
+      "categories": [
+        "games",
+        "entertainment",
+        "net-culture",
+        "sns",
+        "general"
+      ],
+      "buzzScore": 59.3,
+      "confidence": 0.45,
+      "articleCount": 2,
+      "sourceCount": 1,
+      "uniqueDomainCount": 1,
+      "whyRanked": [
+        "直近数時間で関連記事が増加",
+        "既存トレンド指標でも反応が強い",
+        "海外SNSでも関連投稿が増加"
+      ],
+      "scoreBreakdown": {
+        "coverage": 3.6,
+        "sourceDiversity": 2.3,
+        "trend": 15.8,
+        "internetNativeBoost": 0,
+        "search": 5.2,
+        "social": 8.4,
+        "velocity": 8.3,
+        "freshness": 10,
+        "authority": 1.5,
+        "categoryBias": 14,
+        "penalty": -10
+      },
+      "externalSignalStats": {
+        "searchScore": 0,
+        "socialScore": 0,
+        "searchAvailable": false,
+        "socialAvailable": false
+      },
+      "internalSignalStats": {
+        "browseMatchCount": 1,
+        "archiveMatchCount": 1,
+        "repeatedAppearanceScore": 24,
+        "crossCategoryScore": 100,
+        "archiveHeatScore": 72,
+        "internalSearchScore": 40.8,
+        "internalSocialScore": 65.8
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",

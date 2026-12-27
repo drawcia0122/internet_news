@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-27T10:05:36.181Z",
+  "generatedAt": "2026-12-27T16:59:23.609Z",
   "fallbackUsed": false,
-  "selectedClusterId": "today-cluster-124",
+  "selectedClusterId": "today-cluster-149",
   "selectedTitle": "ガンダム完全新作、フジテレビで27年ぶり放送へ　神山健治×円城塔『アレックスゼロ』",
   "candidates": [
     {
-      "clusterId": "today-cluster-124",
+      "clusterId": "today-cluster-149",
       "title": "ガンダム完全新作、フジテレビで27年ぶり放送へ　神山健治×円城塔『アレックスゼロ』",
       "category": "anime",
       "categories": [
@@ -15,8 +15,8 @@
         "net-culture",
         "general"
       ],
-      "buzzScore": 71.6,
-      "confidence": 0.42,
+      "buzzScore": 68.4,
+      "confidence": 0.4,
       "articleCount": 3,
       "sourceCount": 2,
       "uniqueDomainCount": 2,
@@ -27,12 +27,12 @@
       "scoreBreakdown": {
         "coverage": 5.4,
         "sourceDiversity": 4.7,
-        "trend": 19.6,
+        "trend": 18.7,
         "internetNativeBoost": 8,
-        "search": 5.7,
-        "social": 8.3,
+        "search": 5.5,
+        "social": 8.2,
         "velocity": 0,
-        "freshness": 3.5,
+        "freshness": 1.5,
         "authority": 2.5,
         "categoryBias": 14,
         "penalty": 0
@@ -46,11 +46,11 @@
       "internalSignalStats": {
         "browseMatchCount": 1,
         "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 21,
+        "repeatedAppearanceScore": 19.8,
         "crossCategoryScore": 100,
-        "archiveHeatScore": 89,
-        "internalSearchScore": 44.8,
-        "internalSocialScore": 64.5
+        "archiveHeatScore": 85,
+        "internalSearchScore": 42.6,
+        "internalSocialScore": 63.9
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",
@@ -59,7 +59,59 @@
       ]
     },
     {
-      "clusterId": "today-cluster-225",
+      "clusterId": "today-cluster-51",
+      "title": "宮崎県知事選 東国原英夫氏が当選 16年ぶり復帰へ【速報】",
+      "category": "politics",
+      "categories": [
+        "politics",
+        "sns",
+        "net-culture",
+        "general"
+      ],
+      "buzzScore": 65.1,
+      "confidence": 0.45,
+      "articleCount": 4,
+      "sourceCount": 2,
+      "uniqueDomainCount": 2,
+      "whyRanked": [
+        "既存トレンド指標でも反応が強い"
+      ],
+      "scoreBreakdown": {
+        "coverage": 7.2,
+        "sourceDiversity": 4.7,
+        "trend": 17.6,
+        "internetNativeBoost": 8,
+        "search": 5.6,
+        "social": 7,
+        "velocity": 0,
+        "freshness": 8.5,
+        "authority": 2.5,
+        "categoryBias": 4,
+        "penalty": 0
+      },
+      "externalSignalStats": {
+        "searchScore": 0,
+        "socialScore": 0,
+        "searchAvailable": false,
+        "socialAvailable": false
+      },
+      "internalSignalStats": {
+        "browseMatchCount": 1,
+        "archiveMatchCount": 1,
+        "repeatedAppearanceScore": 24,
+        "crossCategoryScore": 80,
+        "archiveHeatScore": 80,
+        "internalSearchScore": 43.6,
+        "internalSocialScore": 54.8
+      },
+      "externalSignalErrors": [
+        "search:http 429 Too Many Requests",
+        "reddit:http 403 Blocked",
+        "bluesky:http 403 Forbidden"
+      ]
+    },
+    {
+      "clusterId": "today-cluster-497",
       "title": "大のアニメ好きが選ぶ“もっと評価されるべき2026年アニメ”TOP20！　1位は“なんか不思議でかわいい謎の生き物”のホームコメディーに",
       "category": "anime",
       "categories": [
@@ -69,24 +121,23 @@
         "net-culture",
         "general"
       ],
-      "buzzScore": 69.9,
-      "confidence": 0.38,
+      "buzzScore": 60.5,
+      "confidence": 0.31,
       "articleCount": 1,
       "sourceCount": 1,
       "uniqueDomainCount": 1,
       "whyRanked": [
-        "直近数時間で関連記事が増加",
         "既存トレンド指標でも反応が強い"
       ],
       "scoreBreakdown": {
         "coverage": 1.8,
         "sourceDiversity": 2.3,
-        "trend": 21.8,
+        "trend": 18.9,
         "internetNativeBoost": 8,
-        "search": 4.9,
-        "social": 7.4,
-        "velocity": 2.7,
-        "freshness": 8.5,
+        "search": 4.2,
+        "social": 7.3,
+        "velocity": 0,
+        "freshness": 5.5,
         "authority": 1.5,
         "categoryBias": 14,
         "penalty": -3
@@ -100,11 +151,11 @@
       "internalSignalStats": {
         "browseMatchCount": 0,
         "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 6,
+        "repeatedAppearanceScore": 4.2,
         "crossCategoryScore": 100,
-        "archiveHeatScore": 99,
-        "internalSearchScore": 38.6,
-        "internalSocialScore": 57.7
+        "archiveHeatScore": 86,
+        "internalSearchScore": 32.8,
+        "internalSocialScore": 56.9
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",
@@ -113,148 +164,35 @@
       ]
     },
     {
-      "clusterId": "today-cluster-12",
-      "title": "ダイヤのA：テレビアニメ完結　原作者・寺嶋裕二描き下ろし“みんなみんなありがとう”イラスト　逢坂良太ら声優陣のコメントも",
-      "category": "sports",
+      "clusterId": "today-cluster-82",
+      "title": "AIエージェント向けにヘッドレスBlenderを代替可能な「Sculta」、ネイティブ版で約1.7MB・WASM版で約0.8MBのRust製ヘッドレス3D多面体モデリングエンジン",
+      "category": "tech",
       "categories": [
-        "sports",
-        "manga",
-        "anime",
-        "entertainment",
-        "general"
-      ],
-      "buzzScore": 69.3,
-      "confidence": 0.44,
-      "articleCount": 2,
-      "sourceCount": 1,
-      "uniqueDomainCount": 1,
-      "whyRanked": [
-        "直近数時間で関連記事が増加",
-        "既存トレンド指標でも反応が強い",
-        "海外SNSでも関連投稿が増加"
-      ],
-      "scoreBreakdown": {
-        "coverage": 3.6,
-        "sourceDiversity": 2.3,
-        "trend": 19.6,
-        "internetNativeBoost": 8,
-        "search": 6,
-        "social": 8.4,
-        "velocity": 5.3,
-        "freshness": 8.5,
-        "authority": 1.5,
-        "categoryBias": 9,
-        "penalty": -3
-      },
-      "externalSignalStats": {
-        "searchScore": 0,
-        "socialScore": 0,
-        "searchAvailable": false,
-        "socialAvailable": false
-      },
-      "internalSignalStats": {
-        "browseMatchCount": 1,
-        "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 24,
-        "crossCategoryScore": 100,
-        "archiveHeatScore": 89,
-        "internalSearchScore": 46.8,
-        "internalSocialScore": 65.8
-      },
-      "externalSignalErrors": [
-        "search:http 429 Too Many Requests",
-        "reddit:http 403 Blocked",
-        "bluesky:http 403 Forbidden"
-      ]
-    },
-    {
-      "clusterId": "today-cluster-7",
-      "title": "今週の新刊：「戦闘メカ ザブングル アナザー・ゲイル」最終巻　テレビアニメ化も話題の「ひらやすみ」最終巻も",
-      "category": "manga",
-      "categories": [
-        "manga",
-        "anime",
-        "entertainment",
-        "books",
-        "general"
-      ],
-      "buzzScore": 69.2,
-      "confidence": 0.47,
-      "articleCount": 2,
-      "sourceCount": 1,
-      "uniqueDomainCount": 1,
-      "whyRanked": [
-        "直近数時間で関連記事が増加",
-        "既存トレンド指標でも反応が強い",
-        "海外SNSでも関連投稿が増加"
-      ],
-      "scoreBreakdown": {
-        "coverage": 3.6,
-        "sourceDiversity": 2.3,
-        "trend": 18.3,
-        "internetNativeBoost": 8,
-        "search": 5.7,
-        "social": 8.4,
-        "velocity": 8.3,
-        "freshness": 10,
-        "authority": 1.5,
-        "categoryBias": 6,
-        "penalty": -3
-      },
-      "externalSignalStats": {
-        "searchScore": 0,
-        "socialScore": 0,
-        "searchAvailable": false,
-        "socialAvailable": false
-      },
-      "internalSignalStats": {
-        "browseMatchCount": 1,
-        "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 24,
-        "crossCategoryScore": 100,
-        "archiveHeatScore": 83,
-        "internalSearchScore": 44.7,
-        "internalSocialScore": 65.8
-      },
-      "externalSignalErrors": [
-        "search:http 429 Too Many Requests",
-        "reddit:http 403 Blocked",
-        "bluesky:http 403 Forbidden"
-      ]
-    },
-    {
-      "clusterId": "today-cluster-21",
-      "title": "【C109】ぶいすぽっ！関連イラストレーターのコミケサークル／頒布物一覧まとめ",
-      "category": "entertainment",
-      "categories": [
-        "entertainment",
-        "manga",
+        "tech",
         "sns",
         "net-culture",
         "general"
       ],
-      "buzzScore": 68.1,
-      "confidence": 0.43,
-      "articleCount": 2,
-      "sourceCount": 1,
-      "uniqueDomainCount": 1,
+      "buzzScore": 60.1,
+      "confidence": 0.39,
+      "articleCount": 3,
+      "sourceCount": 2,
+      "uniqueDomainCount": 2,
       "whyRanked": [
-        "直近数時間で関連記事が増加",
-        "既存トレンド指標でも反応が強い",
-        "海外SNSでも関連投稿が増加"
+        "既存トレンド指標でも反応が強い"
       ],
       "scoreBreakdown": {
-        "coverage": 3.6,
-        "sourceDiversity": 2.3,
-        "trend": 17.8,
-        "internetNativeBoost": 8,
-        "search": 5.6,
-        "social": 8.4,
-        "velocity": 5.3,
-        "freshness": 8.5,
-        "authority": 1.5,
+        "coverage": 5.4,
+        "sourceDiversity": 4.7,
+        "trend": 15.8,
+        "internetNativeBoost": 0,
+        "search": 5.2,
+        "social": 7,
+        "velocity": 0,
+        "freshness": 5.5,
+        "authority": 2.5,
         "categoryBias": 14,
-        "penalty": -7
+        "penalty": 0
       },
       "externalSignalStats": {
         "searchScore": 0,
@@ -266,10 +204,63 @@
         "browseMatchCount": 1,
         "archiveMatchCount": 1,
         "repeatedAppearanceScore": 24,
+        "crossCategoryScore": 80,
+        "archiveHeatScore": 72,
+        "internalSearchScore": 40.8,
+        "internalSocialScore": 54.8
+      },
+      "externalSignalErrors": [
+        "search:http 429 Too Many Requests",
+        "reddit:http 403 Blocked",
+        "bluesky:http 403 Forbidden"
+      ]
+    },
+    {
+      "clusterId": "today-cluster-1118",
+      "title": "人知超えるAI、迫る「知能爆発」　思考・判断を明け渡すな",
+      "category": "business",
+      "categories": [
+        "business",
+        "tech",
+        "sns",
+        "net-culture",
+        "general"
+      ],
+      "buzzScore": 59.9,
+      "confidence": 0.35,
+      "articleCount": 2,
+      "sourceCount": 2,
+      "uniqueDomainCount": 2,
+      "whyRanked": [
+        "既存トレンド指標でも反応が強い"
+      ],
+      "scoreBreakdown": {
+        "coverage": 3.6,
+        "sourceDiversity": 4.7,
+        "trend": 17.6,
+        "internetNativeBoost": 8,
+        "search": 3.8,
+        "social": 7.2,
+        "velocity": 0,
+        "freshness": 3.5,
+        "authority": 2.5,
+        "categoryBias": 9,
+        "penalty": 0
+      },
+      "externalSignalStats": {
+        "searchScore": 0,
+        "socialScore": 0,
+        "searchAvailable": false,
+        "socialAvailable": false
+      },
+      "internalSignalStats": {
+        "browseMatchCount": 0,
+        "archiveMatchCount": 1,
+        "repeatedAppearanceScore": 3,
         "crossCategoryScore": 100,
-        "archiveHeatScore": 81,
-        "internalSearchScore": 44,
-        "internalSocialScore": 65.8
+        "archiveHeatScore": 80,
+        "internalSearchScore": 30,
+        "internalSocialScore": 56.4
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",

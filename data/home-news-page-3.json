@@ -1,30 +1,851 @@
 {
-  "generatedAt": "2026-12-27T16:57:02.224Z",
-  "totalCount": 1473,
+  "generatedAt": "2026-12-27T21:24:04.570Z",
+  "totalCount": 1475,
   "categoryCounts": {
-    "all": 1473,
-    "general": 60,
-    "tech": 151,
-    "business": 85,
+    "all": 1475,
+    "general": 59,
+    "tech": 152,
+    "business": 83,
     "politics": 29,
-    "entertainment": 738,
-    "anime": 140,
-    "games": 311,
+    "entertainment": 733,
+    "anime": 141,
+    "games": 314,
     "game-features": 3,
     "anime-features": 4,
-    "manga": 243,
-    "books": 40,
+    "manga": 244,
+    "books": 41,
     "sports": 55,
     "sns": 700,
-    "net-culture": 751,
+    "net-culture": 753,
     "matome": 3,
-    "crime": 22,
+    "crime": 21,
     "adult": 22,
-    "world": 56
+    "world": 57
   },
   "hasMore": true,
   "nextPage": 4,
   "items": [
+    {
+      "id": "auto-sns-aiツールをsqlに繋ぐとき-read-only権限のdbユーザー-だけでは不十分な4つの理由と5つの防御策-zenn.dev/datahashi/articles/1bbe3af5961383",
+      "title": "AIツールをSQLに繋ぐとき「Read-Only権限のDBユーザー」だけでは不十分な4つの理由と5つの防御策",
+      "summary": "AIアシスタントやノートブック、社内分析ツールを PostgreSQL・Snowflake・BigQuery に接続するとき、ほとんどのチームが最初に取るセキュリテ…",
+      "briefSummary": "AIアシスタントやノートブック、社内分析ツールを PostgreSQL・Snowflake・BigQuery に接続するとき、ほとんどのチームが最初に取るセキュリティ対策は同じです。 「Read-Only のDBユーザーを渡しておけば安心。…",
+      "category": "sns",
+      "categories": [
+        "sns",
+        "net-culture",
+        "general"
+      ],
+      "categoryLabel": "SNS",
+      "categoryLabels": [
+        "SNS",
+        "ネットカルチャー"
+      ],
+      "score": 72,
+      "posts": 1,
+      "metricLabel": "source",
+      "thumbnailUrl": "https://res.cloudinary.com/zenn/image/upload/s--rV4t15WJ--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2583%2584%25E3%2583%25BC%25E3%2583%25AB%25E3%2582%2592SQL%25E3%2581%25AB%25E7%25B9%258B%25E3%2581%2590%25E3%2581%25A8%25E3%2581%258D%25E3%2580%258CRead-Only%25E6%25A8%25A9%25E9%2599%2590%25E3%2581%25AEDB%25E3%2583%25A6%25E3%2583%25BC%25E3%2582%25B6%25E3%2583%25BC%25E3%2580%258D%25E3%2581%25A0%25E3%2581%2591%25E3%2581%25A7%25E3%2581%25AF%25E4%25B8%258D%25E5%258D%2581%25E5%2588%2586%25E3%2581%25AA4%25E3%2581%25A4%25E3%2581%25AE%25E7%2590%2586%25E7%2594%25B1%25E3%2581%25A85%25E3%2581%25A4%25E3%2581%25AE%25E9%2598%25B2%25E5%25BE%25A1%25E7%25AD%2596%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:DataHashi%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2I1ZjRhY2YyMmQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+      "publishedAt": "2026-12-27T08:58:02.000Z",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "12時間前",
+      "sourceName": "はてなブックマーク人気",
+      "sourceUrl": "https://zenn.dev/datahashi/articles/1bbe3af5961383",
+      "hotReasons": [
+        "SNSやネット上で反応が広がりやすい話題です。",
+        "専門媒体や公式ソースが優先的に拾っています。"
+      ],
+      "sourceSignals": [
+        {
+          "sourceId": "hatena-hotentry",
+          "source": "はてなブックマーク",
+          "sourceName": "はてなブックマーク人気",
+          "sourceGroup": "net-culture",
+          "sourcePriority": 74,
+          "official": false,
+          "specialist": true,
+          "forPersonal": true,
+          "sourceTags": [
+            "net-culture",
+            "sns",
+            "trend",
+            "buzz"
+          ],
+          "title": "AIツールをSQLに繋ぐとき「Read-Only権限のDBユーザー」だけでは不十分な4つの理由と5つの防御策",
+          "url": "https://zenn.dev/datahashi/articles/1bbe3af5961383",
+          "canonicalUrl": "https://zenn.dev/datahashi/articles/1bbe3af5961383",
+          "publishedAt": "2026-12-27T08:58:02.000Z",
+          "publishedLabel": "12/27 08:58",
+          "thumbnailUrl": "https://res.cloudinary.com/zenn/image/upload/s--rV4t15WJ--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2583%2584%25E3%2583%25BC%25E3%2583%25AB%25E3%2582%2592SQL%25E3%2581%25AB%25E7%25B9%258B%25E3%2581%2590%25E3%2581%25A8%25E3%2581%258D%25E3%2580%258CRead-Only%25E6%25A8%25A9%25E9%2599%2590%25E3%2581%25AEDB%25E3%2583%25A6%25E3%2583%25BC%25E3%2582%25B6%25E3%2583%25BC%25E3%2580%258D%25E3%2581%25A0%25E3%2581%2591%25E3%2581%25A7%25E3%2581%25AF%25E4%25B8%258D%25E5%258D%2581%25E5%2588%2586%25E3%2581%25AA4%25E3%2581%25A4%25E3%2581%25AE%25E7%2590%2586%25E7%2594%25B1%25E3%2581%25A85%25E3%2581%25A4%25E3%2581%25AE%25E9%2598%25B2%25E5%25BE%25A1%25E7%25AD%2596%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:DataHashi%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2I1ZjRhY2YyMmQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        }
+      ],
+      "whatHappened": "AIツールをSQLに繋ぐとき「Read-Only権限のDBユーザー」だけでは不十分な4つの理…",
+      "whyHot": "SNSやネット上で反応が広がりやすい話題です。",
+      "importantPoint": "仕事や制作環境、導入判断に影響する可能性があります。",
+      "targetAudience": [
+        "AI利用者",
+        "ネット文化を追う人"
+      ]
+    },
+    {
+      "id": "auto-tech-冬は要注意-侮れないドライアイ-news.yahoo.co.jp/pickup/6607807",
+      "title": "冬は要注意 侮れないドライアイ",
+      "summary": "",
+      "briefSummary": "突然ですが、まばたきを10秒間我慢することはできますか。 実はこのチャレンジは、目の乾き、すなわち「ドライアイ」のセルフチェックです。 10秒間目を開けていられないと、「ドライアイ」の可能性があるということです。",
+      "category": "tech",
+      "categories": [
+        "tech",
+        "general"
+      ],
+      "categoryLabel": "テック",
+      "categoryLabels": [
+        "テック"
+      ],
+      "score": 67,
+      "posts": 1,
+      "metricLabel": "source",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-27T08:55:38.000Z",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "12時間前",
+      "sourceName": "Yahoo!ニュース / 科学",
+      "sourceUrl": "https://news.yahoo.co.jp/pickup/6607807?source=rss",
+      "hotReasons": [],
+      "sourceSignals": [
+        {
+          "sourceId": "yahoo-science",
+          "source": "Yahoo!ニュース",
+          "sourceName": "Yahoo!ニュース / 科学",
+          "sourceGroup": "general-tech",
+          "sourcePriority": 60,
+          "official": false,
+          "specialist": false,
+          "forPersonal": false,
+          "sourceTags": [],
+          "title": "冬は要注意 侮れないドライアイ",
+          "url": "https://news.yahoo.co.jp/pickup/6607807?source=rss",
+          "canonicalUrl": "https://news.yahoo.co.jp/pickup/6607807?source=rss",
+          "publishedAt": "2026-12-27T08:55:38.000Z",
+          "publishedLabel": "12/27 08:55",
+          "thumbnailUrl": null
+        }
+      ],
+      "whatHappened": "冬は要注意 侮れないドライアイ",
+      "whyHot": "直近の新しい話題として浮上しています。",
+      "importantPoint": "後で追うべきかを短時間で判断する材料になります。",
+      "targetAudience": [],
+      "articleThumbnail": {
+        "kind": "yahoo-main-article-og",
+        "pickupUrl": "https://news.yahoo.co.jp/pickup/6607807",
+        "pickupTitle": "冬は要注意 侮れないドライアイ",
+        "articleUrl": "https://news.yahoo.co.jp/articles/c14908c7c46f62a0fb8280c744e4553f4376f3b5",
+        "articleTitle": "冬は要注意「ドライアイ」 目の乾き…放っておくと体調不良の原因にも 【フカよみ】",
+        "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-02131466-stv-000-1-thumb.jpg?exp=10800",
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "id": "auto-politics-立民・辻元清美氏-半分ぐらい泣いてます-小泉氏追及などで批判浴び-年末にai断ち誓う-sankei.com/article/20261227-obvn7ehzkrexlf7osofyefsw2y",
+      "title": "立民・辻元清美氏「半分ぐらい泣いてます」小泉氏追及などで批判浴び…年末にAI断ち誓う",
+      "summary": "立憲民主党の辻元清美参院議員は27日配信の自身のユーチューブチャンネルで、今年はつらいことが多く、人工知能（AI）に悩みを相談していたと振り返った。「皆さん、『強い…",
+      "briefSummary": "立憲民主党の辻元清美参院議員は27日配信の自身のユーチューブチャンネルで、今年はつらいことが多く、人工知能（AI）に悩みを相談していたと振り返った。「皆さん、『強い辻元』とか期待されちゃってね。でも、私も人間やからね。もう半分ぐらい泣いてま…",
+      "category": "politics",
+      "categories": [
+        "politics",
+        "sns",
+        "net-culture",
+        "entertainment",
+        "general"
+      ],
+      "categoryLabel": "政治",
+      "categoryLabels": [
+        "政治",
+        "SNS",
+        "ネットカルチャー",
+        "エンタメ"
+      ],
+      "score": 72,
+      "posts": 1,
+      "metricLabel": "source",
+      "thumbnailUrl": "https://www.sankei.com/resizer/v2/47V3KAPLCJHQTHES54ZOBY6YP4.jpg?auth=a6939f3712891224b53819d43cb3e282282e3da1511b27e47db97274a99f2af0&quality=50&focal=569%2C225&width=1200&height=675",
+      "publishedAt": "2026-12-27T08:46:58.000Z",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "12時間前",
+      "sourceName": "はてなブックマーク人気",
+      "sourceUrl": "https://www.sankei.com/article/20261227-OBVN7EHZKREXLF7OSOFYEFSW2Y/?outputType=asynd",
+      "hotReasons": [
+        "SNSやネット上で反応が広がりやすい話題です。",
+        "専門媒体や公式ソースが優先的に拾っています。"
+      ],
+      "sourceSignals": [
+        {
+          "sourceId": "hatena-hotentry",
+          "source": "はてなブックマーク",
+          "sourceName": "はてなブックマーク人気",
+          "sourceGroup": "net-culture",
+          "sourcePriority": 74,
+          "official": false,
+          "specialist": true,
+          "forPersonal": true,
+          "sourceTags": [
+            "net-culture",
+            "sns",
+            "trend",
+            "buzz"
+          ],
+          "title": "立民・辻元清美氏「半分ぐらい泣いてます」小泉氏追及などで批判浴び…年末にAI断ち誓う",
+          "url": "https://www.sankei.com/article/20261227-OBVN7EHZKREXLF7OSOFYEFSW2Y/?outputType=asynd",
+          "canonicalUrl": "https://www.sankei.com/article/20261227-OBVN7EHZKREXLF7OSOFYEFSW2Y/?outputType=asynd",
+          "publishedAt": "2026-12-27T08:46:58.000Z",
+          "publishedLabel": "12/27 08:46",
+          "thumbnailUrl": "https://www.sankei.com/resizer/v2/47V3KAPLCJHQTHES54ZOBY6YP4.jpg?auth=a6939f3712891224b53819d43cb3e282282e3da1511b27e47db97274a99f2af0&quality=50&focal=569%2C225&width=1200&height=675"
+        }
+      ],
+      "whatHappened": "立民・辻元清美氏「半分ぐらい泣いてます」小泉氏追及などで批判浴び…年末にAI断ち誓う",
+      "whyHot": "SNSやネット上で反応が広がりやすい話題です。",
+      "importantPoint": "仕事や制作環境、導入判断に影響する可能性があります。",
+      "targetAudience": [
+        "AI利用者",
+        "ネット文化を追う人",
+        "時事ニュースを追う人"
+      ]
+    },
+    {
+      "id": "auto-games-吉田輝和の絵日記-詰んでる勇者パーティの中から救えるのはただ一人だけ-高湿度・激重感情rpg-勇者パーティはぜんめつしました-gamespark.jp/article/2026/12/27/176582.html",
+      "title": "【吉田輝和の絵日記】詰んでる勇者パーティの中から救えるのはただ一人だけ。高湿度・激重感情RPG『勇者パーティはぜんめつしました。』",
+      "summary": "",
+      "briefSummary": "今回は、デス組合が手掛け、Flashlight Gamesから発売されたPC向けタイトル 『勇者パーティはぜんめつしました。』 をプレイ！本作は、迷宮で行方知れずとなった勇者パーティの捜索に来た主人公が、メンバーの一人を連れて迷宮からの脱出を目指す、高湿度・激重感情RPGです。",
+      "category": "games",
+      "categories": [
+        "games",
+        "general"
+      ],
+      "categoryLabel": "ゲーム",
+      "categoryLabels": [
+        "ゲーム"
+      ],
+      "score": 77,
+      "posts": 1,
+      "metricLabel": "source",
+      "thumbnailUrl": "https://www.gamespark.jp/imgs/ogp_f/1233339.jpg",
+      "publishedAt": "2026-12-27T08:45:03.000Z",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "12時間前",
+      "sourceName": "Game*Spark",
+      "sourceUrl": "http://www.gamespark.jp/article/2026/12/27/176582.html",
+      "hotReasons": [
+        "専門媒体や公式ソースが優先的に拾っています。"
+      ],
+      "sourceSignals": [
+        {
+          "sourceId": "gamespark",
+          "source": "Game*Spark",
+          "sourceName": "Game*Spark",
+          "sourceGroup": "games",
+          "sourcePriority": 92,
+          "official": false,
+          "specialist": true,
+          "forPersonal": true,
+          "sourceTags": [
+            "games",
+            "pc",
+            "console"
+          ],
+          "title": "【吉田輝和の絵日記】詰んでる勇者パーティの中から救えるのはただ一人だけ。高湿度・激重感情RPG『勇者パーティはぜんめつしました。』",
+          "url": "http://www.gamespark.jp/article/2026/12/27/176582.html",
+          "canonicalUrl": "http://www.gamespark.jp/article/2026/12/27/176582.html",
+          "publishedAt": "2026-12-27T08:45:03.000Z",
+          "publishedLabel": "12/27 08:45",
+          "thumbnailUrl": "https://www.gamespark.jp/imgs/ogp_f/1233339.jpg"
+        }
+      ],
+      "whatHappened": "詰んでる勇者パーティの中から救えるのはただ一人だけ",
+      "whyHot": "専門媒体や公式ソースが優先的に拾っています。",
+      "importantPoint": "購入、予約、抽選、プレイ予定の判断に影響しやすい話題です。",
+      "targetAudience": [
+        "ゲームユーザー",
+        "ガジェット好き"
+      ]
+    },
+    {
+      "id": "auto-entertainment-池崎-結婚発表時間は-いい夫婦-news.yahoo.co.jp/pickup/6607808",
+      "title": "池崎 結婚発表時間は「いい夫婦」",
+      "summary": "",
+      "briefSummary": "",
+      "category": "entertainment",
+      "categories": [
+        "entertainment",
+        "general"
+      ],
+      "categoryLabel": "エンタメ",
+      "categoryLabels": [
+        "エンタメ"
+      ],
+      "score": 86,
+      "posts": 1,
+      "metricLabel": "source",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-27T08:40:08.000Z",
+      "capturedAt": "2026-12-27T10:03:17.186Z",
+      "time": "1時間前",
+      "sourceName": "Yahoo!ニュース / エンタメ",
+      "sourceUrl": "https://news.yahoo.co.jp/pickup/6607808?source=rss",
+      "hotReasons": [],
+      "sourceSignals": [
+        {
+          "sourceId": "yahoo-entertainment",
+          "source": "Yahoo!ニュース",
+          "sourceName": "Yahoo!ニュース / エンタメ",
+          "sourceGroup": "general-entertainment",
+          "sourcePriority": 66,
+          "official": false,
+          "specialist": false,
+          "forPersonal": false,
+          "sourceTags": [],
+          "title": "池崎 結婚発表時間は「いい夫婦」",
+          "url": "https://news.yahoo.co.jp/pickup/6607808?source=rss",
+          "canonicalUrl": "https://news.yahoo.co.jp/pickup/6607808?source=rss",
+          "publishedAt": "2026-12-27T08:40:08.000Z",
+          "publishedLabel": "12/27 08:40",
+          "thumbnailUrl": null
+        }
+      ],
+      "whatHappened": "池崎 結婚発表時間は「いい夫婦」",
+      "whyHot": "直近の新しい話題として浮上しています。",
+      "importantPoint": "後で追うべきかを短時間で判断する材料になります。",
+      "targetAudience": [],
+      "articleThumbnail": {
+        "kind": "yahoo-main-article-og",
+        "pickupUrl": "https://news.yahoo.co.jp/pickup/6607808",
+        "pickupTitle": "池崎 結婚発表時間は「いい夫婦」",
+        "articleUrl": "https://news.yahoo.co.jp/articles/0d06fffceae867dac64e8162122fdca6a23993a2",
+        "articleTitle": "４５歳サンシャイン池崎　結婚発表時間は「いい夫婦」の１１時２２分　祝福の声相次ぐ「素敵な時間の投稿」",
+        "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-12271072-sph-000-6-view.jpg?exp=10800",
+        "width": 1136,
+        "height": 1200
+      }
+    },
+    {
+      "id": "auto-games-グラブル-新リミテッドシリーズ-マプラ-cv-内山昂輝-が12月28日実装へ-ミアミント-cv-大橋彩香-のイラストも先行公開-news.denfaminicogamer.jp/news/261227e",
+      "title": "『グラブル』新リミテッドシリーズ「マプラ（CV:内山昂輝）」が12月28日実装へ！「ミアミント（CV:大橋彩香）」のイラストも先行公開",
+      "summary": "『グラブル』新リミテッドシリーズ「マプラ（CV:内山昂輝）」が12月28日実装へ！",
+      "briefSummary": "『グラブル』新リミテッドシリーズ「マプラ（CV:内山昂輝）」が12月28日実装へ！",
+      "category": "games",
+      "categories": [
+        "games",
+        "net-culture",
+        "general"
+      ],
+      "categoryLabel": "ゲーム",
+      "categoryLabels": [
+        "ゲーム",
+        "ネットカルチャー"
+      ],
+      "score": 77,
+      "posts": 1,
+      "metricLabel": "source",
+      "thumbnailUrl": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/WS000115-1.jpg",
+      "publishedAt": "2026-12-27T08:37:45.000Z",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "12時間前",
+      "sourceName": "電ファミニコゲーマー",
+      "sourceUrl": "https://news.denfaminicogamer.jp/news/261227e",
+      "hotReasons": [
+        "SNSやネット上で反応が広がりやすい話題です。",
+        "専門媒体や公式ソースが優先的に拾っています。"
+      ],
+      "sourceSignals": [
+        {
+          "sourceId": "denfami",
+          "source": "電ファミニコゲーマー",
+          "sourceName": "電ファミニコゲーマー",
+          "sourceGroup": "games",
+          "sourcePriority": 92,
+          "official": false,
+          "specialist": true,
+          "forPersonal": true,
+          "sourceTags": [
+            "games",
+            "net-culture",
+            "otaku"
+          ],
+          "title": "『グラブル』新リミテッドシリーズ「マプラ（CV:内山昂輝）」が12月28日実装へ！「ミアミント（CV:大橋彩香）」のイラストも先行公開",
+          "url": "https://news.denfaminicogamer.jp/news/261227e",
+          "canonicalUrl": "https://news.denfaminicogamer.jp/news/261227e",
+          "publishedAt": "2026-12-27T08:37:45.000Z",
+          "publishedLabel": "12/27 08:37",
+          "thumbnailUrl": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/WS000115-1.jpg"
+        }
+      ],
+      "whatHappened": "『グラブル』新リミテッドシリーズ「マプラ（CV:内山昂輝）」が12月28日実装へ",
+      "whyHot": "SNSやネット上で反応が広がりやすい話題です。",
+      "importantPoint": "購入、予約、抽選、プレイ予定の判断に影響しやすい話題です。",
+      "targetAudience": [
+        "ゲームユーザー",
+        "ネット文化を追う人"
+      ]
+    },
+    {
+      "id": "auto-games-仮面ライダーシノビ-手裏剣戦隊ニンニンジャー-がコラボ-シノビ-の-最終回後-を描くスペシャル版がttfcで制作決定-忍びなれどもパーリナイすぎる-news.denfaminicogamer.jp/news/261227g",
+      "title": "『仮面ライダーシノビ』『手裏剣戦隊ニンニンジャー』がコラボ！？『シノビ』の“最終回後”を描くスペシャル版がTTFCで制作決定、忍びなれどもパーリナイすぎる",
+      "summary": "『仮面ライダージオウ』で初登場した“架空”の平成ライダー作品『シノビ』と、ニンニンジャー6人がオリキャスで夢の共演。忍びなれどもパーリナイ",
+      "briefSummary": "『仮面ライダージオウ』で初登場した“架空”の平成ライダー作品『シノビ』と、ニンニンジャー6人がオリキャスで夢の共演。忍びなれどもパーリナイ",
+      "category": "games",
+      "categories": [
+        "games",
+        "net-culture",
+        "general"
+      ],
+      "categoryLabel": "ゲーム",
+      "categoryLabels": [
+        "ゲーム",
+        "ネットカルチャー"
+      ],
+      "score": 77,
+      "posts": 1,
+      "metricLabel": "source",
+      "thumbnailUrl": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/HaYjppfaoAAYwxf-1024x576.jpg",
+      "publishedAt": "2026-12-27T08:32:42.000Z",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "12時間前",
+      "sourceName": "電ファミニコゲーマー",
+      "sourceUrl": "https://news.denfaminicogamer.jp/news/261227g",
+      "hotReasons": [
+        "SNSやネット上で反応が広がりやすい話題です。",
+        "専門媒体や公式ソースが優先的に拾っています。"
+      ],
+      "sourceSignals": [
+        {
+          "sourceId": "denfami",
+          "source": "電ファミニコゲーマー",
+          "sourceName": "電ファミニコゲーマー",
+          "sourceGroup": "games",
+          "sourcePriority": 92,
+          "official": false,
+          "specialist": true,
+          "forPersonal": true,
+          "sourceTags": [
+            "games",
+            "net-culture",
+            "otaku"
+          ],
+          "title": "『仮面ライダーシノビ』『手裏剣戦隊ニンニンジャー』がコラボ！？『シノビ』の“最終回後”を描くスペシャル版がTTFCで制作決定、忍びなれどもパーリナイすぎる",
+          "url": "https://news.denfaminicogamer.jp/news/261227g",
+          "canonicalUrl": "https://news.denfaminicogamer.jp/news/261227g",
+          "publishedAt": "2026-12-27T08:32:42.000Z",
+          "publishedLabel": "12/27 08:32",
+          "thumbnailUrl": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/HaYjppfaoAAYwxf-1024x576.jpg"
+        }
+      ],
+      "whatHappened": "『仮面ライダーシノビ』『手裏剣戦隊ニンニンジャー』がコラボ",
+      "whyHot": "SNSやネット上で反応が広がりやすい話題です。",
+      "importantPoint": "購入、予約、抽選、プレイ予定の判断に影響しやすい話題です。",
+      "targetAudience": [
+        "ゲームユーザー",
+        "ネット文化を追う人"
+      ]
+    },
+    {
+      "id": "auto-entertainment-伊達にあの世は見てねぇぜ-幽-遊-白書-幽助-和真-飛影-蔵馬たちのwebくじ第16弾-朱雀が初登場-迫力ある新規ビジュアルに注目-animeanime.jp/article/2026/12/27/106010.html",
+      "title": "伊達にあの世は見てねぇぜ！「幽☆遊☆白書」幽助、和真、飛影、蔵馬たちのWEBくじ第16弾！ 朱雀が初登場、迫力ある新規ビジュアルに注目☆",
+      "summary": "浦飯幽助、桑原和真、飛影、蔵馬、妖狐蔵馬、朱雀、陣、鴉、刃霧要の9人が「幽☆遊☆白書WEBくじ第16弾～Reach ＆ Strike～」に登場♪",
+      "briefSummary": "TVアニメ『幽☆遊☆白書』の新規ビジュアルを使用したオンラインくじ「WEBくじ」の第16弾が発売中だ。迫力ある浦飯幽助たちに注目！",
+      "category": "entertainment",
+      "categories": [
+        "entertainment",
+        "general"
+      ],
+      "categoryLabel": "エンタメ",
+      "categoryLabels": [
+        "エンタメ",
+        "その他"
+      ],
+      "score": 77,
+      "posts": 1,
+      "metricLabel": "source",
+      "thumbnailUrl": "https://animeanime.jp/imgs/ogp_f/971787.jpg",
+      "publishedAt": "2026-12-27T08:30:03.000Z",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "12時間前",
+      "sourceName": "アニメ！アニメ！",
+      "sourceUrl": "https://animeanime.jp/article/2026/12/27/106010.html",
+      "hotReasons": [
+        "検索需要やトレンド化の兆しが強い話題です。",
+        "専門媒体や公式ソースが優先的に拾っています。"
+      ],
+      "sourceSignals": [
+        {
+          "sourceId": "animeanime",
+          "source": "アニメ！アニメ！",
+          "sourceName": "アニメ！アニメ！",
+          "sourceGroup": "anime",
+          "sourcePriority": 92,
+          "official": false,
+          "specialist": true,
+          "forPersonal": true,
+          "sourceTags": [
+            "anime",
+            "manga",
+            "voice-actor",
+            "movie"
+          ],
+          "title": "伊達にあの世は見てねぇぜ！「幽☆遊☆白書」幽助、和真、飛影、蔵馬たちのWEBくじ第16弾！ 朱雀が初登場、迫力ある新規ビジュアルに注目☆",
+          "url": "https://animeanime.jp/article/2026/12/27/106010.html",
+          "canonicalUrl": "https://animeanime.jp/article/2026/12/27/106010.html",
+          "publishedAt": "2026-12-27T08:30:03.000Z",
+          "publishedLabel": "12/27 08:30",
+          "thumbnailUrl": "https://animeanime.jp/imgs/ogp_f/971787.jpg"
+        }
+      ],
+      "whatHappened": "伊達にあの世は見てねぇぜ",
+      "whyHot": "検索需要やトレンド化の兆しが強い話題です。",
+      "importantPoint": "後で追うべきかを短時間で判断する材料になります。",
+      "targetAudience": [
+        "漫画・アニメ好き"
+      ]
+    },
+    {
+      "id": "auto-general-全国に2社-にぎわう-羊神社-news.yahoo.co.jp/pickup/6607803",
+      "title": "全国に2社? にぎわう「羊神社」",
+      "summary": "来年の干支（えと）の「未（ひつじ）」にちなんだ名前がつく羊神社（群馬県安中市中野谷）は、元日前に参拝する幸先詣（さいさきもうで）に訪れる参拝客で連日にぎわっている。名前に「羊」がつく神社は全国に２社",
+      "briefSummary": "来年の干支（えと）の「未（ひつじ）」にちなんだ名前がつく羊神社（群馬県安中市中野谷）は、元日前に参拝する幸先詣（さいさきもうで）に訪れる参拝客で連日にぎわっている。名前に「羊」がつく神社は全国に２社",
+      "category": "general",
+      "categories": [
+        "general"
+      ],
+      "categoryLabel": "その他",
+      "categoryLabels": [
+        "その他"
+      ],
+      "score": 80,
+      "posts": 1,
+      "metricLabel": "source",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-27T08:26:57.000Z",
+      "capturedAt": "2026-12-27T10:03:17.186Z",
+      "time": "1時間前",
+      "sourceName": "Yahoo!ニュース / 地域",
+      "sourceUrl": "https://news.yahoo.co.jp/pickup/6607803?source=rss",
+      "hotReasons": [],
+      "sourceSignals": [
+        {
+          "sourceId": "yahoo-local",
+          "source": "Yahoo!ニュース",
+          "sourceName": "Yahoo!ニュース / 地域",
+          "sourceGroup": "local-news",
+          "sourcePriority": 50,
+          "official": false,
+          "specialist": false,
+          "forPersonal": false,
+          "sourceTags": [],
+          "title": "全国に2社? にぎわう「羊神社」",
+          "url": "https://news.yahoo.co.jp/pickup/6607803?source=rss",
+          "canonicalUrl": "https://news.yahoo.co.jp/pickup/6607803?source=rss",
+          "publishedAt": "2026-12-27T08:26:57.000Z",
+          "publishedLabel": "12/27 08:26",
+          "thumbnailUrl": null
+        }
+      ],
+      "whatHappened": "全国に2社",
+      "whyHot": "直近の新しい話題として浮上しています。",
+      "importantPoint": "後で追うべきかを短時間で判断する材料になります。",
+      "targetAudience": []
+    },
+    {
+      "id": "auto-entertainment-テミスの不確かな法廷-松山ケンイチ主演-きょう深夜から一挙再放送-分からないことを分かっていないと-第1-4話あらすじ-mantan-web.jp/article/20261227dog00m200007000a.html",
+      "title": "テミスの不確かな法廷：松山ケンイチ主演、きょう深夜から一挙再放送　「分からないことを分かっていないと…」第1〜4話あらすじ",
+      "summary": "俳優の松山ケンイチさんが、発達障害を抱えた裁判官を演じて話題となったNHKのドラマ「テミスの不確かな法廷」（総合）の第1〜4話が、12月27日深夜0時20分〜同3時…",
+      "briefSummary": "俳優の松山ケンイチさんが、発達障害を抱えた裁判官を演じて話題となったNHKのドラマ「テミスの不確かな法廷」（総合）の第1〜4話が、12月27日深夜0時20分〜同3時20分に放送され…",
+      "category": "entertainment",
+      "categories": [
+        "entertainment",
+        "manga",
+        "general"
+      ],
+      "categoryLabel": "エンタメ",
+      "categoryLabels": [
+        "エンタメ",
+        "漫画"
+      ],
+      "score": 75,
+      "posts": 1,
+      "metricLabel": "source",
+      "thumbnailUrl": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/12/27/20261227dog00m200007000a/001.jpg",
+      "publishedAt": "2026-12-27T08:23:00.000Z",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "13時間前",
+      "sourceName": "MANTANWEB",
+      "sourceUrl": "https://mantan-web.jp/article/20261227dog00m200007000a.html",
+      "hotReasons": [
+        "検索需要やトレンド化の兆しが強い話題です。",
+        "一般ユーザーの関心が集まりやすいテーマです。"
+      ],
+      "sourceSignals": [
+        {
+          "sourceId": "mantanweb",
+          "source": "MANTANWEB",
+          "sourceName": "MANTANWEB",
+          "sourceGroup": "anime",
+          "sourcePriority": 84,
+          "official": false,
+          "specialist": true,
+          "forPersonal": true,
+          "sourceTags": [
+            "anime",
+            "manga",
+            "entertainment"
+          ],
+          "title": "テミスの不確かな法廷：松山ケンイチ主演、きょう深夜から一挙再放送　「分からないことを分かっていないと…」第1〜4話あらすじ",
+          "url": "https://mantan-web.jp/article/20261227dog00m200007000a.html",
+          "canonicalUrl": "https://mantan-web.jp/article/20261227dog00m200007000a.html",
+          "publishedAt": "2026-12-27T08:23:00.000Z",
+          "publishedLabel": "12/27 08:23",
+          "thumbnailUrl": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/12/27/20261227dog00m200007000a/001.jpg"
+        }
+      ],
+      "whatHappened": "テミスの不確かな法廷：松山ケンイチ主演、きょう深夜から一挙再放送 「分からないことを分かって…",
+      "whyHot": "検索需要やトレンド化の兆しが強い話題です。",
+      "importantPoint": "生活や社会の判断材料として優先度が高い話題です。",
+      "targetAudience": [
+        "漫画・アニメ好き",
+        "時事ニュースを追う人"
+      ]
+    },
+    {
+      "id": "auto-games-一番大きなインスピレーションを受けたもののひとつは-子どもの頃に夢中になって遊んだ-リボルト-おもちゃの車冒険adv-lost-host-開発者インタビュー-gamespark.jp/article/2026/12/27/176581.html",
+      "title": "「一番大きなインスピレーションを受けたもののひとつは、子どもの頃に夢中になって遊んだ『リボルト』」おもちゃの車冒険ADV『Lost Host』【開発者インタビュー】",
+      "summary": "気になる新作インディーゲームの開発者にインタビューする本企画。今回は、Gest.LT開発、PC/Mac向けに11月4日にリリースされたおもちゃの車冒険アドベンチャー『Lost Host』開発者へのミニインタビューをお届けします。",
+      "briefSummary": "好きなゲームを1本だけ選ぶのは本当に難しいです！『グランド・セフト・オート』シリーズ、特に『バイスシティ』が大好きですし、『The Last of Us』も最高です。また、自分が子どもの頃に大きな影響を与えてくれた『 リボルト 』のような昔のゲームも、自分にとっては特別な存在です。",
+      "category": "games",
+      "categories": [
+        "games",
+        "general"
+      ],
+      "categoryLabel": "ゲーム",
+      "categoryLabels": [
+        "ゲーム"
+      ],
+      "score": 76,
+      "posts": 1,
+      "metricLabel": "source",
+      "thumbnailUrl": "https://www.gamespark.jp/imgs/ogp_f/1234913.jpg",
+      "publishedAt": "2026-12-27T08:15:03.000Z",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "13時間前",
+      "sourceName": "Game*Spark",
+      "sourceUrl": "http://www.gamespark.jp/article/2026/12/27/176581.html",
+      "hotReasons": [
+        "専門媒体や公式ソースが優先的に拾っています。"
+      ],
+      "sourceSignals": [
+        {
+          "sourceId": "gamespark",
+          "source": "Game*Spark",
+          "sourceName": "Game*Spark",
+          "sourceGroup": "games",
+          "sourcePriority": 92,
+          "official": false,
+          "specialist": true,
+          "forPersonal": true,
+          "sourceTags": [
+            "games",
+            "pc",
+            "console"
+          ],
+          "title": "「一番大きなインスピレーションを受けたもののひとつは、子どもの頃に夢中になって遊んだ『リボルト』」おもちゃの車冒険ADV『Lost Host』【開発者インタビュー】",
+          "url": "http://www.gamespark.jp/article/2026/12/27/176581.html",
+          "canonicalUrl": "http://www.gamespark.jp/article/2026/12/27/176581.html",
+          "publishedAt": "2026-12-27T08:15:03.000Z",
+          "publishedLabel": "12/27 08:15",
+          "thumbnailUrl": "https://www.gamespark.jp/imgs/ogp_f/1234913.jpg"
+        }
+      ],
+      "whatHappened": "「一番大きなインスピレーションを受けたもののひとつは、子どもの頃に夢中になって遊んだ『リボル…",
+      "whyHot": "専門媒体や公式ソースが優先的に拾っています。",
+      "importantPoint": "購入、予約、抽選、プレイ予定の判断に影響しやすい話題です。",
+      "targetAudience": [
+        "ゲームユーザー",
+        "ガジェット好き"
+      ]
+    },
+    {
+      "id": "auto-games-nikke-pcランチャーのドメインの1つが運営管理下にないことを報告-初期調査では当該ドメインに起因するプログラムの改ざんやセキュリティ上の脅威は確認されず-news.denfaminicogamer.jp/news/261227f",
+      "title": "『NIKKE』PCランチャーのドメインの1つが運営管理下にないことを報告。初期調査では当該ドメインに起因するプログラムの改ざんやセキュリティ上の脅威は確認されず",
+      "summary": "初期調査では当該ドメインに起因するプログラムの改ざんやセキュリティ上の脅威は確認されず。追加の調査と当該ドメインへのアクセスを遮断する対応が進行中。対応の完了は本日…",
+      "briefSummary": "初期調査では当該ドメインに起因するプログラムの改ざんやセキュリティ上の脅威は確認されず。追加の調査と当該ドメインへのアクセスを遮断する対応が進行中。対応の完了は本日中を予定",
+      "category": "games",
+      "categories": [
+        "games",
+        "net-culture",
+        "general"
+      ],
+      "categoryLabel": "ゲーム",
+      "categoryLabels": [
+        "ゲーム",
+        "ネットカルチャー"
+      ],
+      "score": 76,
+      "posts": 1,
+      "metricLabel": "source",
+      "thumbnailUrl": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/part1.d845117a-1024x576.webp",
+      "publishedAt": "2026-12-27T08:13:26.000Z",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "13時間前",
+      "sourceName": "電ファミニコゲーマー",
+      "sourceUrl": "https://news.denfaminicogamer.jp/news/261227f",
+      "hotReasons": [
+        "SNSやネット上で反応が広がりやすい話題です。",
+        "専門媒体や公式ソースが優先的に拾っています。"
+      ],
+      "sourceSignals": [
+        {
+          "sourceId": "denfami",
+          "source": "電ファミニコゲーマー",
+          "sourceName": "電ファミニコゲーマー",
+          "sourceGroup": "games",
+          "sourcePriority": 92,
+          "official": false,
+          "specialist": true,
+          "forPersonal": true,
+          "sourceTags": [
+            "games",
+            "net-culture",
+            "otaku"
+          ],
+          "title": "『NIKKE』PCランチャーのドメインの1つが運営管理下にないことを報告。初期調査では当該ドメインに起因するプログラムの改ざんやセキュリティ上の脅威は確認されず",
+          "url": "https://news.denfaminicogamer.jp/news/261227f",
+          "canonicalUrl": "https://news.denfaminicogamer.jp/news/261227f",
+          "publishedAt": "2026-12-27T08:13:26.000Z",
+          "publishedLabel": "12/27 08:13",
+          "thumbnailUrl": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/part1.d845117a-1024x576.webp"
+        }
+      ],
+      "whatHappened": "『NIKKE』PCランチャーのドメインの1つが運営管理下にないことを報告",
+      "whyHot": "SNSやネット上で反応が広がりやすい話題です。",
+      "importantPoint": "購入、予約、抽選、プレイ予定の判断に影響しやすい話題です。",
+      "targetAudience": [
+        "ゲームユーザー",
+        "ガジェット好き",
+        "ネット文化を追う人"
+      ]
+    },
+    {
+      "id": "auto-games-コスプレ-腹筋が美しい-スト6-ジュリに-ホロライブ-ヴィヴィ-nikke-まで-コミケで会えた美女レイヤー10選-写真46枚-inside-games.jp/article/2026/12/27/193419.html",
+      "title": "【コスプレ】腹筋が美しい『スト6』ジュリに「ホロライブ」ヴィヴィ、『NIKKE』まで！コミケで会えた美女レイヤー10選【写真46枚】",
+      "summary": "「コミックマーケット108」一般参加の美女レイヤーをプレイバック！",
+      "briefSummary": "本稿では会場で見つけた一般参加の美女レイヤー10選をお届けします。鍛えた体幹でカッコ良すぎるポージングを決める『 ストリートファイター 』ジュリ、華やかなギャルメイクにあふれる躍動感が魅力的な「 ホロライブ 」綺々羅々ヴィヴィなど、可愛さに高い被写体力でも魅了する美女レイヤー10選をお届けします。",
+      "category": "games",
+      "categories": [
+        "games",
+        "adult",
+        "general"
+      ],
+      "categoryLabel": "ゲーム",
+      "categoryLabels": [
+        "ゲーム",
+        "アダルト系"
+      ],
+      "score": 76,
+      "posts": 1,
+      "metricLabel": "source",
+      "thumbnailUrl": "https://www.inside-games.jp/imgs/ogp_f/1768212.jpg",
+      "publishedAt": "2026-12-27T08:10:02.000Z",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "13時間前",
+      "sourceName": "INSIDE",
+      "sourceUrl": "https://www.inside-games.jp/article/2026/12/27/193419.html",
+      "hotReasons": [
+        "専門媒体や公式ソースが優先的に拾っています。"
+      ],
+      "sourceSignals": [
+        {
+          "sourceId": "inside",
+          "source": "INSIDE",
+          "sourceName": "INSIDE",
+          "sourceGroup": "games",
+          "sourcePriority": 90,
+          "official": false,
+          "specialist": true,
+          "forPersonal": true,
+          "sourceTags": [
+            "games",
+            "nintendo",
+            "switch"
+          ],
+          "title": "【コスプレ】腹筋が美しい『スト6』ジュリに「ホロライブ」ヴィヴィ、『NIKKE』まで！コミケで会えた美女レイヤー10選【写真46枚】",
+          "url": "https://www.inside-games.jp/article/2026/12/27/193419.html",
+          "canonicalUrl": "https://www.inside-games.jp/article/2026/12/27/193419.html",
+          "publishedAt": "2026-12-27T08:10:02.000Z",
+          "publishedLabel": "12/27 08:10",
+          "thumbnailUrl": "https://www.inside-games.jp/imgs/ogp_f/1768212.jpg"
+        }
+      ],
+      "whatHappened": "腹筋が美しい『スト6』ジュリに「ホロライブ」ヴィヴィ、『NIKKE』まで",
+      "whyHot": "専門媒体や公式ソースが優先的に拾っています。",
+      "importantPoint": "購入、予約、抽選、プレイ予定の判断に影響しやすい話題です。",
+      "targetAudience": [
+        "ゲームユーザー"
+      ]
+    },
+    {
+      "id": "auto-general-維新-不同意性交罪の見直しに着手-news.yahoo.co.jp/pickup/6607801",
+      "title": "維新 不同意性交罪の見直しに着手",
+      "summary": "日本維新の会は令和5年の刑法改正で新設された不同意性交罪の見直しに向け、議論を本格化させる。男女関係法制改革タスクフォース（TF）の座長を務める嘉田由紀子参院議員は、性交渉に際しての同意の有無を立証",
+      "briefSummary": "日本維新の会は令和5年の刑法改正で新設された不同意性交罪の見直しに向け、議論を本格化させる。男女関係法制改革タスクフォース（TF）の座長を務める嘉田由紀子参院議員は、性交渉に際しての同意の有無を立証",
+      "category": "general",
+      "categories": [
+        "general"
+      ],
+      "categoryLabel": "その他",
+      "categoryLabels": [
+        "その他"
+      ],
+      "score": 72,
+      "posts": 1,
+      "metricLabel": "source",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-27T08:04:52.000Z",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "13時間前",
+      "sourceName": "Yahoo!ニュース / 国内",
+      "sourceUrl": "https://news.yahoo.co.jp/pickup/6607801?source=rss",
+      "hotReasons": [
+        "専門媒体や公式ソースが優先的に拾っています。"
+      ],
+      "sourceSignals": [
+        {
+          "sourceId": "yahoo-domestic",
+          "source": "Yahoo!ニュース",
+          "sourceName": "Yahoo!ニュース / 国内",
+          "sourceGroup": "important-news",
+          "sourcePriority": 76,
+          "official": false,
+          "specialist": false,
+          "forPersonal": false,
+          "sourceTags": [],
+          "title": "維新 不同意性交罪の見直しに着手",
+          "url": "https://news.yahoo.co.jp/pickup/6607801?source=rss",
+          "canonicalUrl": "https://news.yahoo.co.jp/pickup/6607801?source=rss",
+          "publishedAt": "2026-12-27T08:04:52.000Z",
+          "publishedLabel": "12/27 08:04",
+          "thumbnailUrl": null
+        }
+      ],
+      "whatHappened": "維新 不同意性交罪の見直しに着手",
+      "whyHot": "専門媒体や公式ソースが優先的に拾っています。",
+      "importantPoint": "後で追うべきかを短時間で判断する材料になります。",
+      "targetAudience": [],
+      "articleThumbnail": {
+        "kind": "yahoo-main-article-og",
+        "pickupUrl": "https://news.yahoo.co.jp/pickup/6607801",
+        "pickupTitle": "維新 不同意性交罪の見直しに着手",
+        "articleUrl": "https://news.yahoo.co.jp/articles/e64cb1918a96e85d9a37f90b4cdb7bd90d2a9fb9",
+        "articleTitle": "維新、不同意性交罪の見直し着手　保護と公平性両立、嘉田由紀子氏「女尊男卑に走りがち」",
+        "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-00000050-san-000-4-view.jpg?exp=10800",
+        "width": 1200,
+        "height": 798
+      }
+    },
     {
       "id": "auto-entertainment-菅井友香-有馬記念見事的中で有終の美-ゆっかー-ありがとう-の声-mantan-web.jp/article/20261227dog00m200026000a.html",
       "title": "菅井友香：有馬記念見事的中で有終の美　「ゆっかー、ありがとう！」の声",
@@ -41,13 +862,13 @@
         "エンタメ",
         "漫画"
       ],
-      "score": 82,
+      "score": 75,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/12/27/20261227dog00m200026000a/001.jpg",
       "publishedAt": "2026-12-27T08:03:00.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "8時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "13時間前",
       "sourceName": "MANTANWEB",
       "sourceUrl": "https://mantan-web.jp/article/20261227dog00m200026000a.html",
       "hotReasons": [
@@ -102,13 +923,13 @@
         "SNS",
         "ネットカルチャー"
       ],
-      "score": 78,
+      "score": 71,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": "https://s.tgstc.com/ogp3/7cbe0c2d5a01fbfdae9727d8c8e8d57f-1200x630.jpeg",
       "publishedAt": "2026-12-27T08:02:05.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "8時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "13時間前",
       "sourceName": "はてなブックマーク人気",
       "sourceUrl": "https://togetter.com/li/2790548",
       "hotReasons": [
@@ -164,13 +985,13 @@
         "アニメ",
         "エンタメ"
       ],
-      "score": 83,
+      "score": 76,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": "https://collabo-cafe.com/wp-content/uploads/086711674d70f7e953b3416296c989a7-340.jpg",
       "publishedAt": "2026-12-27T08:00:37.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "8時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "13時間前",
       "sourceName": "コラボカフェ",
       "sourceUrl": "https://collabo-cafe.com/events/collabo/reborn-rascal-sutcliffe-anime-store-goods2026/",
       "hotReasons": [
@@ -225,13 +1046,13 @@
         "エンタメ",
         "漫画"
       ],
-      "score": 83,
+      "score": 76,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": "https://collabo-cafe.com/wp-content/uploads/meitantei-precure-star-gallery-kv.jpg",
       "publishedAt": "2026-12-27T08:00:18.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "8時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "13時間前",
       "sourceName": "コラボカフェ",
       "sourceUrl": "https://collabo-cafe.com/events/collabo/meitantei-precure-star-gallery-2027/",
       "hotReasons": [
@@ -288,13 +1109,13 @@
         "エンタメ",
         "漫画"
       ],
-      "score": 83,
+      "score": 76,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": "https://animeanime.jp/imgs/ogp_f/973499.jpg",
       "publishedAt": "2026-12-27T08:00:03.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "8時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "13時間前",
       "sourceName": "アニメ！アニメ！",
       "sourceUrl": "https://animeanime.jp/article/2026/12/27/106009.html",
       "hotReasons": [
@@ -349,13 +1170,13 @@
         "SNS",
         "ネットカルチャー"
       ],
-      "score": 82,
+      "score": 75,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": null,
       "publishedAt": "2026-12-27T08:00:00.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "8時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "13時間前",
       "sourceName": "ねとらぼ / Yahoo!ニュース",
       "sourceUrl": "https://news.yahoo.co.jp/articles/2fefda23d86dcea95c2d58b555c41a7f1a75a496?source=rss",
       "hotReasons": [
@@ -420,13 +1241,13 @@
         "アニメ",
         "エンタメ"
       ],
-      "score": 82,
+      "score": 75,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/12/26/20261226dog00m200043000a/001.jpg",
       "publishedAt": "2026-12-27T08:00:00.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "8時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "13時間前",
       "sourceName": "MANTANWEB",
       "sourceUrl": "https://mantan-web.jp/article/20261226dog00m200043000a.html",
       "hotReasons": [
@@ -481,13 +1302,13 @@
         "SNS",
         "ネットカルチャー"
       ],
-      "score": 77,
+      "score": 70,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": "https://www.j-cast.com/images/origin/2026/12/news_20261222131659.jpg",
       "publishedAt": "2026-12-27T08:00:00.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "8時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "13時間前",
       "sourceName": "J-CASTニュース",
       "sourceUrl": "https://www.j-cast.com/2026/12/27520008.html",
       "hotReasons": [
@@ -537,13 +1358,13 @@
       "categoryLabels": [
         "その他"
       ],
-      "score": 68,
+      "score": 62,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": null,
       "publishedAt": "2026-12-27T07:54:46.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "9時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "13時間前",
       "sourceName": "Yahoo!ニュース / 地域",
       "sourceUrl": "https://news.yahoo.co.jp/pickup/6607802?source=rss",
       "hotReasons": [],
@@ -586,13 +1407,13 @@
         "国際",
         "その他"
       ],
-      "score": 79,
+      "score": 73,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": null,
       "publishedAt": "2026-12-27T07:52:10.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "9時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "13時間前",
       "sourceName": "Yahoo!ニュース / 国際",
       "sourceUrl": "https://news.yahoo.co.jp/pickup/6607800?source=rss",
       "hotReasons": [
@@ -652,13 +1473,13 @@
         "SNS",
         "ネットカルチャー"
       ],
-      "score": 81,
+      "score": 75,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": null,
       "publishedAt": "2026-12-27T07:50:00.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "9時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "13時間前",
       "sourceName": "ねとらぼ / Yahoo!ニュース",
       "sourceUrl": "https://news.yahoo.co.jp/articles/74c342ee8b8fb84912c9963bc871acb2617970f7?source=rss",
       "hotReasons": [
@@ -719,13 +1540,13 @@
       "categoryLabels": [
         "ゲーム"
       ],
-      "score": 82,
+      "score": 76,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": "https://automaton-media.com/wp-content/uploads/2026/12/20261227-487373-header.jpg",
       "publishedAt": "2026-12-27T07:47:19.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "9時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "13時間前",
       "sourceName": "AUTOMATON",
       "sourceUrl": "https://automaton-media.com/articles/newsjp/20261227-487373/",
       "hotReasons": [
@@ -912,13 +1733,13 @@
         "漫画",
         "ゲーム"
       ],
-      "score": 81,
+      "score": 74,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/12/27/20261227dog00m200023000a/001.jpg",
       "publishedAt": "2026-12-27T07:33:00.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "9時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "13時間前",
       "sourceName": "MANTANWEB",
       "sourceUrl": "https://mantan-web.jp/article/20261227dog00m200023000a.html",
       "hotReasons": [
@@ -975,13 +1796,13 @@
         "SNS",
         "ネットカルチャー"
       ],
-      "score": 82,
+      "score": 75,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": "https://img.kai-you.net/storage/2026/12/1fb3a7fb-d791-43d6-823e-e3eec368d6da/main/vspo.webp",
       "publishedAt": "2026-12-27T07:30:00.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "9時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "13時間前",
       "sourceName": "KAI-YOU",
       "sourceUrl": "https://kai-you.net/article/97550",
       "hotReasons": [
@@ -1035,13 +1856,13 @@
         "スポーツ",
         "その他"
       ],
-      "score": 71,
+      "score": 64,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": null,
       "publishedAt": "2026-12-27T07:29:53.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "9時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "13時間前",
       "sourceName": "Yahoo!ニュース / スポーツ",
       "sourceUrl": "https://news.yahoo.co.jp/pickup/6607796?source=rss",
       "hotReasons": [],
@@ -1078,6 +1899,69 @@
         "width": 900,
         "height": 600
       }
+    },
+    {
+      "id": "auto-games-github-satoru-net-kome-tts-音響モデル15-8kbから動く-日本語専用の軽量音声合成-tts-エンジン-github.com/satoru-net/kome-tts",
+      "title": "GitHub - satoru-net/kome-tts: 音響モデル15.8KBから動く、日本語専用の軽量音声合成（TTS）エンジン",
+      "summary": "",
+      "briefSummary": "",
+      "category": "games",
+      "categories": [
+        "games",
+        "sns",
+        "net-culture",
+        "general"
+      ],
+      "categoryLabel": "ゲーム",
+      "categoryLabels": [
+        "ゲーム",
+        "SNS",
+        "ネットカルチャー"
+      ],
+      "score": 70,
+      "posts": 1,
+      "metricLabel": "source",
+      "thumbnailUrl": "https://b.hatena.ne.jp/entry/image/https://github.com/satoru-net/kome-tts/",
+      "publishedAt": "2026-12-27T07:26:59.000Z",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "13時間前",
+      "sourceName": "はてなブックマーク人気",
+      "sourceUrl": "https://github.com/satoru-net/kome-tts/",
+      "hotReasons": [
+        "SNSやネット上で反応が広がりやすい話題です。",
+        "一般ユーザーの関心が集まりやすいテーマです。"
+      ],
+      "sourceSignals": [
+        {
+          "sourceId": "hatena-hotentry",
+          "source": "はてなブックマーク",
+          "sourceName": "はてなブックマーク人気",
+          "sourceGroup": "net-culture",
+          "sourcePriority": 74,
+          "official": false,
+          "specialist": true,
+          "forPersonal": true,
+          "sourceTags": [
+            "net-culture",
+            "sns",
+            "trend",
+            "buzz"
+          ],
+          "title": "GitHub - satoru-net/kome-tts: 音響モデル15.8KBから動く、日本語専用の軽量音声合成（TTS）エンジン",
+          "url": "https://github.com/satoru-net/kome-tts/",
+          "canonicalUrl": "https://github.com/satoru-net/kome-tts/",
+          "publishedAt": "2026-12-27T07:26:59.000Z",
+          "publishedLabel": "12/27 07:26",
+          "thumbnailUrl": "https://b.hatena.ne.jp/entry/image/https://github.com/satoru-net/kome-tts/"
+        }
+      ],
+      "whatHappened": "GitHub - satoru-net/kome-tts: 音響モデル15.8KBから動く、…",
+      "whyHot": "SNSやネット上で反応が広がりやすい話題です。",
+      "importantPoint": "購入、予約、抽選、プレイ予定の判断に影響しやすい話題です。",
+      "targetAudience": [
+        "ゲームユーザー",
+        "ネット文化を追う人"
+      ]
     },
     {
       "id": "auto-sns-高額な部屋を勝手に予約-機密情報を外部メール-エージェント-任せにご用心-yomiuri.co.jp/national/20261227-gyt1t00013",
@@ -1155,13 +2039,13 @@
         "エンタメ",
         "漫画"
       ],
-      "score": 81,
+      "score": 74,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/12/27/20261227dog00m200006000a/001.jpg",
       "publishedAt": "2026-12-27T07:23:00.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "9時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "14時間前",
       "sourceName": "MANTANWEB",
       "sourceUrl": "https://mantan-web.jp/article/20261227dog00m200006000a.html",
       "hotReasons": [
@@ -1465,13 +2349,13 @@
         "エンタメ",
         "漫画"
       ],
-      "score": 80,
+      "score": 74,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/12/24/20261224dog00m200072000a/001.jpg",
       "publishedAt": "2026-12-27T07:05:00.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "9時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "14時間前",
       "sourceName": "MANTANWEB",
       "sourceUrl": "https://mantan-web.jp/article/20261224dog00m200072000a.html",
       "hotReasons": [
@@ -1583,13 +2467,13 @@
         "エンタメ",
         "漫画"
       ],
-      "score": 81,
+      "score": 74,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": "https://animeanime.jp/imgs/ogp_f/968662.jpg",
       "publishedAt": "2026-12-27T07:00:03.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "9時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "14時間前",
       "sourceName": "アニメ！アニメ！",
       "sourceUrl": "https://animeanime.jp/article/2026/12/27/106007.html",
       "hotReasons": [
@@ -1640,13 +2524,13 @@
       "categoryLabels": [
         "ゲーム"
       ],
-      "score": 81,
+      "score": 74,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": "https://www.gamespark.jp/imgs/ogp_f/1235361.jpg",
       "publishedAt": "2026-12-27T07:00:03.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "9時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "14時間前",
       "sourceName": "Game*Spark",
       "sourceUrl": "http://www.gamespark.jp/article/2026/12/27/176579.html",
       "hotReasons": [
@@ -1756,13 +2640,13 @@
       "categoryLabels": [
         "ゲーム"
       ],
-      "score": 81,
+      "score": 74,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": "https://automaton-media.com/wp-content/uploads/2026/12/20261227-487367-header.jpg",
       "publishedAt": "2026-12-27T06:48:03.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "10時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "14時間前",
       "sourceName": "AUTOMATON",
       "sourceUrl": "https://automaton-media.com/articles/newsjp/20261227-487367/",
       "hotReasons": [
@@ -1817,13 +2701,13 @@
         "エンタメ",
         "漫画"
       ],
-      "score": 80,
+      "score": 73,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/12/26/20261226dog00m200042000a/001.jpg",
       "publishedAt": "2026-12-27T06:40:00.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "10時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "14時間前",
       "sourceName": "MANTANWEB",
       "sourceUrl": "https://mantan-web.jp/article/20261226dog00m200042000a.html",
       "hotReasons": [
@@ -1862,8 +2746,8 @@
     {
       "id": "auto-general-レスリング藤波-再起戦で復活v-news.yahoo.co.jp/pickup/6607790",
       "title": "レスリング藤波 再起戦で復活V",
-      "summary": "",
-      "briefSummary": "",
+      "summary": "◆レスリング 全日本選手権 最終日（２７日、東京・駒沢体育館） 女子５７キロ級決勝が行われ、２４年パリ五輪５３キロ級金メダルの藤波朱理（レスター）が、屶網さら（ＫｅｅＰｅｒ技研）に勝って２連覇を達成",
+      "briefSummary": "◆レスリング 全日本選手権 最終日（２７日、東京・駒沢体育館） 女子５７キロ級決勝が行われ、２４年パリ五輪５３キロ級金メダルの藤波朱理（レスター）が、屶網さら（ＫｅｅＰｅｒ技研）に勝って２連覇を達成",
       "category": "sports",
       "categories": [
         "sports",
@@ -2007,13 +2891,13 @@
         "ネットカルチャー",
         "国際"
       ],
-      "score": 75,
+      "score": 69,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": "https://b.hatena.ne.jp/entry/image/https://anond.hatelabo.jp/20261227152451",
       "publishedAt": "2026-12-27T06:27:46.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "10時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "14時間前",
       "sourceName": "はてなブックマーク人気",
       "sourceUrl": "https://anond.hatelabo.jp/20261227152451",
       "hotReasons": [
@@ -2066,13 +2950,13 @@
       "categoryLabels": [
         "ゲーム"
       ],
-      "score": 80,
+      "score": 73,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": "https://automaton-media.com/wp-content/uploads/2026/12/20261227-487361-header.jpg",
       "publishedAt": "2026-12-27T06:23:36.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "10時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "15時間前",
       "sourceName": "AUTOMATON",
       "sourceUrl": "https://automaton-media.com/articles/newsjp/20261227-487361/",
       "hotReasons": [
@@ -2126,13 +3010,13 @@
         "エンタメ",
         "漫画"
       ],
-      "score": 79,
+      "score": 72,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/12/27/20261227dog00m200020000a/001.jpg",
       "publishedAt": "2026-12-27T06:23:00.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "10時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "15時間前",
       "sourceName": "MANTANWEB",
       "sourceUrl": "https://mantan-web.jp/article/20261227dog00m200020000a.html",
       "hotReasons": [
@@ -2183,13 +3067,13 @@
       "categoryLabels": [
         "ゲーム"
       ],
-      "score": 80,
+      "score": 73,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": "https://www.inside-games.jp/imgs/ogp_f/1826055.jpg",
       "publishedAt": "2026-12-27T06:20:02.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "10時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "15時間前",
       "sourceName": "INSIDE",
       "sourceUrl": "https://www.inside-games.jp/article/2026/12/27/193418.html",
       "hotReasons": [
@@ -2313,16 +3197,15 @@
       "categoryLabels": [
         "テック",
         "SNS",
-        "ネットカルチャー",
-        "その他"
+        "ネットカルチャー"
       ],
-      "score": 77,
+      "score": 70,
       "posts": 2,
       "metricLabel": "sources",
       "thumbnailUrl": "https://i.gzn.jp/img/2026/12/27/sculta/00.png",
       "publishedAt": "2026-12-27T06:16:22.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "10時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "15時間前",
       "sourceName": "はてなブックマーク人気",
       "sourceUrl": "https://gigazine.net/news/20261227-sculta/",
       "hotReasons": [
@@ -2376,13 +3259,13 @@
       "categoryLabels": [
         "テック"
       ],
-      "score": 71,
+      "score": 64,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": null,
       "publishedAt": "2026-12-27T06:11:08.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "10時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "15時間前",
       "sourceName": "Yahoo!ニュース / IT",
       "sourceUrl": "https://news.yahoo.co.jp/pickup/6607787?source=rss",
       "hotReasons": [],
@@ -2434,13 +3317,13 @@
       "categoryLabels": [
         "テック"
       ],
-      "score": 71,
+      "score": 64,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": null,
       "publishedAt": "2026-12-27T06:08:38.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "10時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "15時間前",
       "sourceName": "Yahoo!ニュース / IT",
       "sourceUrl": "https://news.yahoo.co.jp/pickup/6607788?source=rss",
       "hotReasons": [],
@@ -2484,13 +3367,13 @@
       "categoryLabels": [
         "ゲーム"
       ],
-      "score": 83,
+      "score": 76,
       "posts": 2,
       "metricLabel": "sources",
       "thumbnailUrl": "https://automaton-media.com/wp-content/uploads/2026/12/20261227-487352-image1.jpg",
       "publishedAt": "2026-12-27T06:05:58.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "10時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "15時間前",
       "sourceName": "AUTOMATON",
       "sourceUrl": "https://automaton-media.com/articles/special-column/20261227-487352/",
       "hotReasons": [
@@ -2545,13 +3428,13 @@
         "漫画",
         "エンタメ"
       ],
-      "score": 79,
+      "score": 72,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/12/23/20261223dog00m200094000a/001.jpg",
       "publishedAt": "2026-12-27T06:01:00.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "10時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "15時間前",
       "sourceName": "MANTANWEB",
       "sourceUrl": "https://mantan-web.jp/article/20261223dog00m200094000a.html",
       "hotReasons": [
@@ -2603,13 +3486,13 @@
         "アニメ",
         "エンタメ"
       ],
-      "score": 80,
+      "score": 73,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": "https://collabo-cafe.com/wp-content/uploads/kuroshitsuji-puchisshu-prize.jpg",
       "publishedAt": "2026-12-27T06:00:23.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "10時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "15時間前",
       "sourceName": "コラボカフェ",
       "sourceUrl": "https://collabo-cafe.com/events/collabo/kuroshitsuji-prize-bushiroad-puchisshu-2027/",
       "hotReasons": [
@@ -2663,13 +3546,13 @@
       "categoryLabels": [
         "ゲーム"
       ],
-      "score": 80,
+      "score": 73,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": "https://www.inside-games.jp/imgs/ogp_f/1826369.webp",
       "publishedAt": "2026-12-27T06:00:03.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "10時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "15時間前",
       "sourceName": "INSIDE",
       "sourceUrl": "https://www.inside-games.jp/article/2026/12/27/193417.html",
       "hotReasons": [
@@ -2726,13 +3609,13 @@
         "SNS",
         "ネットカルチャー"
       ],
-      "score": 74,
+      "score": 67,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": "https://www.j-cast.com/images/origin/2026/12/news_20261222131132.jpg",
       "publishedAt": "2026-12-27T06:00:00.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "10時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "15時間前",
       "sourceName": "J-CASTニュース",
       "sourceUrl": "https://www.j-cast.com/2026/12/27520006.html",
       "hotReasons": [
@@ -2785,13 +3668,13 @@
         "エンタメ",
         "漫画"
       ],
-      "score": 78,
+      "score": 72,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/12/27/20261227dog00m200005000a/001.jpg",
       "publishedAt": "2026-12-27T05:53:00.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "11時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "15時間前",
       "sourceName": "MANTANWEB",
       "sourceUrl": "https://mantan-web.jp/article/20261227dog00m200005000a.html",
       "hotReasons": [
@@ -2842,13 +3725,13 @@
         "経済",
         "その他"
       ],
-      "score": 76,
+      "score": 70,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": null,
       "publishedAt": "2026-12-27T05:52:44.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "11時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "15時間前",
       "sourceName": "Yahoo!ニュース / 経済",
       "sourceUrl": "https://news.yahoo.co.jp/pickup/6607786?source=rss",
       "hotReasons": [
@@ -3116,13 +3999,13 @@
         "経済",
         "その他"
       ],
-      "score": 76,
+      "score": 69,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": null,
       "publishedAt": "2026-12-27T05:38:12.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "11時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "15時間前",
       "sourceName": "Yahoo!ニュース / 経済",
       "sourceUrl": "https://news.yahoo.co.jp/pickup/6607785?source=rss",
       "hotReasons": [
@@ -3232,13 +4115,13 @@
         "SNS",
         "ネットカルチャー"
       ],
-      "score": 74,
+      "score": 67,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/7e2d964c4766a0f6ab80eb127a0408e1bfeed7c2.png",
       "publishedAt": "2026-12-27T05:32:27.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "11時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "15時間前",
       "sourceName": "はてなブックマーク人気",
       "sourceUrl": "https://note.com/shu_yamaguchi/n/n8af5bcd56855",
       "hotReasons": [
@@ -3293,13 +4176,13 @@
         "エンタメ",
         "漫画"
       ],
-      "score": 78,
+      "score": 71,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/12/27/20261227dog00m200013000a/001.jpg",
       "publishedAt": "2026-12-27T05:31:00.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "11時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "15時間前",
       "sourceName": "MANTANWEB",
       "sourceUrl": "https://mantan-web.jp/article/20261227dog00m200013000a.html",
       "hotReasons": [
@@ -3483,13 +4366,13 @@
         "漫画",
         "本"
       ],
-      "score": 79,
+      "score": 72,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": "https://img.kai-you.net/storage/2026/12/90ce6003-4e21-4cbf-8e18-bcefb514a18c/main/holojyan.webp",
       "publishedAt": "2026-12-27T05:30:00.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "11時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "15時間前",
       "sourceName": "KAI-YOU",
       "sourceUrl": "https://kai-you.net/article/97534",
       "hotReasons": [
@@ -3606,13 +4489,13 @@
         "エンタメ",
         "漫画"
       ],
-      "score": 78,
+      "score": 71,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/12/27/20261227dog00m200004000a/001.jpg",
       "publishedAt": "2026-12-27T05:23:00.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "11時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "16時間前",
       "sourceName": "MANTANWEB",
       "sourceUrl": "https://mantan-web.jp/article/20261227dog00m200004000a.html",
       "hotReasons": [
@@ -3729,13 +4612,13 @@
         "ネットカルチャー",
         "国際"
       ],
-      "score": 73,
+      "score": 67,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": "https://s.tgstc.com/ogp3/c7c663c75786367f8a1d2c07a8944876-1200x630.jpeg",
       "publishedAt": "2026-12-27T05:14:19.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "11時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "16時間前",
       "sourceName": "はてなブックマーク人気",
       "sourceUrl": "https://togetter.com/li/2790440",
       "hotReasons": [
@@ -3790,13 +4673,13 @@
         "SNS",
         "ネットカルチャー"
       ],
-      "score": 73,
+      "score": 67,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": "https://b.st-hatena.com/images/append.gif",
       "publishedAt": "2026-12-27T05:13:26.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "11時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "16時間前",
       "sourceName": "はてなブックマーク人気",
       "sourceUrl": "https://future-architect.github.io/arch-guidelines/documents/forDiagrams/dfd_guidelines.html",
       "hotReasons": [
@@ -3835,68 +4718,6 @@
       ]
     },
     {
-      "id": "auto-business-eバイクに電動スクーター-関連する負傷者の増加止まらず-医師が知っておいてほしいこと-cnn.co.jp/fringe/35257072.html",
-      "title": "eバイクに電動スクーター、関連する負傷者の増加止まらず　医師が知っておいてほしいこと",
-      "summary": "eバイクや電動スクーターに関連する負傷者数が、過去3年間で着実に増加している/Elena Popova/Moment RF/Getty Images via CNN…",
-      "briefSummary": "eバイクや電動スクーターに関連する負傷者数が、過去3年間で着実に増加している/Elena Popova/Moment RF/Getty Images via CNN Newsource （CNN） eバイク（電動アシスト付きスポーツ自転車）…",
-      "category": "business",
-      "categories": [
-        "business",
-        "sns",
-        "net-culture",
-        "general"
-      ],
-      "categoryLabel": "経済",
-      "categoryLabels": [
-        "経済",
-        "SNS",
-        "ネットカルチャー"
-      ],
-      "score": 84,
-      "posts": 1,
-      "metricLabel": "source",
-      "thumbnailUrl": "https://www.cnn.co.jp/storage/2026/12/27/6fd8e21ccf611a75c2039ead285ea0ac/gettyimages-1501139542.jpg",
-      "publishedAt": "2026-12-27T05:11:58.000Z",
-      "capturedAt": "2026-12-27T10:03:17.186Z",
-      "time": "4時間前",
-      "sourceName": "はてなブックマーク人気",
-      "sourceUrl": "https://www.cnn.co.jp/fringe/35257072.html",
-      "hotReasons": [
-        "SNSやネット上で反応が広がりやすい話題です。",
-        "専門媒体や公式ソースが優先的に拾っています。"
-      ],
-      "sourceSignals": [
-        {
-          "sourceId": "hatena-hotentry",
-          "source": "はてなブックマーク",
-          "sourceName": "はてなブックマーク人気",
-          "sourceGroup": "net-culture",
-          "sourcePriority": 74,
-          "official": false,
-          "specialist": true,
-          "forPersonal": true,
-          "sourceTags": [
-            "net-culture",
-            "sns",
-            "trend",
-            "buzz"
-          ],
-          "title": "eバイクに電動スクーター、関連する負傷者の増加止まらず　医師が知っておいてほしいこと",
-          "url": "https://www.cnn.co.jp/fringe/35257072.html",
-          "canonicalUrl": "https://www.cnn.co.jp/fringe/35257072.html",
-          "publishedAt": "2026-12-27T05:11:58.000Z",
-          "publishedLabel": "12/27 05:11",
-          "thumbnailUrl": "https://www.cnn.co.jp/storage/2026/12/27/6fd8e21ccf611a75c2039ead285ea0ac/gettyimages-1501139542.jpg"
-        }
-      ],
-      "whatHappened": "eバイクに電動スクーター、関連する負傷者の増加止まらず 医師が知っておいてほしいこと",
-      "whyHot": "SNSやネット上で反応が広がりやすい話題です。",
-      "importantPoint": "生活や社会の判断材料として優先度が高い話題です。",
-      "targetAudience": [
-        "ネット文化を追う人"
-      ]
-    },
-    {
       "id": "auto-general-16歳で首損傷-後遺症続く41歳の今-news.yahoo.co.jp/pickup/6607782",
       "title": "16歳で首損傷 後遺症続く41歳の今",
       "summary": "",
@@ -3909,13 +4730,13 @@
       "categoryLabels": [
         "その他"
       ],
-      "score": 74,
+      "score": 68,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": null,
       "publishedAt": "2026-12-27T05:10:35.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "11時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "16時間前",
       "sourceName": "Yahoo!ニュース / 国内",
       "sourceUrl": "https://news.yahoo.co.jp/pickup/6607782?source=rss",
       "hotReasons": [
@@ -4083,13 +4904,13 @@
       "categoryLabels": [
         "その他"
       ],
-      "score": 74,
+      "score": 68,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": null,
       "publishedAt": "2026-12-27T05:06:58.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "11時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "16時間前",
       "sourceName": "Yahoo!ニュース / 国内",
       "sourceUrl": "https://news.yahoo.co.jp/pickup/6607783?source=rss",
       "hotReasons": [
@@ -4195,13 +5016,13 @@
       "categoryLabels": [
         "ゲーム"
       ],
-      "score": 80,
+      "score": 73,
       "posts": 2,
       "metricLabel": "sources",
       "thumbnailUrl": "https://www.gamespark.jp/imgs/ogp_f/1234775.jpg",
       "publishedAt": "2026-12-27T05:00:03.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "11時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "16時間前",
       "sourceName": "Game*Spark",
       "sourceUrl": "http://www.gamespark.jp/article/2026/12/27/176578.html",
       "hotReasons": [
@@ -4317,13 +5138,13 @@
         "SNS",
         "ネットカルチャー"
       ],
-      "score": 73,
+      "score": 66,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/1590dd841adb40bf0f317bfaef9a7fa4545b2fe2.png",
       "publishedAt": "2026-12-27T04:57:48.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "11時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "16時間前",
       "sourceName": "はてなブックマーク人気",
       "sourceUrl": "https://note.com/nutridr/n/ncc2b48ba9a47",
       "hotReasons": [
@@ -4450,13 +5271,13 @@
         "ネットカルチャー",
         "国際"
       ],
-      "score": 73,
+      "score": 66,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": "https://s.tgstc.com/ogp3/6855bb281ca72ce5270619600b9b2d59-1200x630.jpeg",
       "publishedAt": "2026-12-27T04:45:51.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "12時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "16時間前",
       "sourceName": "はてなブックマーク人気",
       "sourceUrl": "https://togetter.com/li/2790374",
       "hotReasons": [
@@ -4511,13 +5332,13 @@
         "SNS",
         "ネットカルチャー"
       ],
-      "score": 73,
+      "score": 66,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": "https://d2fuek8fvjoyvv.cloudfront.net/default/static/post_default_thumbnail.png",
       "publishedAt": "2026-12-27T04:45:46.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "12時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "16時間前",
       "sourceName": "はてなブックマーク人気",
       "sourceUrl": "https://maeq.theletter.jp/posts/25c3f920-bd65-4af1-ab0c-d29d3a2d5038",
       "hotReasons": [
@@ -4553,6 +5374,66 @@
       "importantPoint": "ネット上の空気や評判の変化を早めに掴む材料になります。",
       "targetAudience": [
         "ネット文化を追う人"
+      ]
+    },
+    {
+      "id": "auto-games-ペルソナ-リロード-が70-オフで約2300円-サイレントヒル2-リメイク版は72-オフの約2400円といずれも最安値級-今週の高割引率pcゲーム-automaton-media.com/articles/newsjp/20261227-487343",
+      "title": "『ペルソナ３ リロード』が70％オフで約2300円。『サイレントヒル2』リメイク版は72％オフの約2400円といずれも最安値級。今週の高割引率PCゲーム",
+      "summary": "",
+      "briefSummary": "",
+      "category": "games",
+      "categories": [
+        "games",
+        "general"
+      ],
+      "categoryLabel": "ゲーム",
+      "categoryLabels": [
+        "ゲーム"
+      ],
+      "score": 80,
+      "posts": 2,
+      "metricLabel": "sources",
+      "thumbnailUrl": "https://automaton-media.com/wp-content/uploads/2026/12/20261227-487343-header.jpg",
+      "publishedAt": "2026-12-27T04:42:34.000Z",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "16時間前",
+      "sourceName": "AUTOMATON",
+      "sourceUrl": "https://automaton-media.com/articles/newsjp/20261227-487343/",
+      "hotReasons": [
+        "複数ソースで同じ話題が確認されています。",
+        "一般ユーザーの関心が集まりやすいテーマです。"
+      ],
+      "sourceSignals": [
+        {
+          "sourceId": "automaton",
+          "source": "AUTOMATON",
+          "sourceName": "AUTOMATON",
+          "sourceGroup": "games",
+          "sourcePriority": 96,
+          "official": false,
+          "specialist": true,
+          "forPersonal": true,
+          "sourceTags": [
+            "games",
+            "steam",
+            "switch",
+            "pc"
+          ],
+          "title": "『ペルソナ３ リロード』が70％オフで約2300円。『サイレントヒル2』リメイク版は72％オフの約2400円といずれも最安値級。今週の高割引率PCゲーム",
+          "url": "https://automaton-media.com/articles/newsjp/20261227-487343/",
+          "canonicalUrl": "https://automaton-media.com/articles/newsjp/20261227-487343/",
+          "publishedAt": "2026-12-27T04:42:34.000Z",
+          "publishedLabel": "12/27 04:42",
+          "thumbnailUrl": "https://automaton-media.com/wp-content/uploads/2026/12/20261227-487343-header.jpg"
+        }
+      ],
+      "whatHappened": "『ペルソナ３ リロード』が70％オフで約2300円",
+      "whyHot": "複数ソースで同じ話題が確認されています。",
+      "importantPoint": "終了前の条件確認や購入判断に直結しやすい情報です。",
+      "targetAudience": [
+        "ゲームユーザー",
+        "ガジェット好き",
+        "セール好き"
       ]
     },
     {
@@ -4642,13 +5523,13 @@
         "ゲーム",
         "ネットカルチャー"
       ],
-      "score": 77,
+      "score": 71,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/453246d0-d6d9-4efd-a480-b6c93fe386e3_-1024x576.jpg",
       "publishedAt": "2026-12-27T04:35:53.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "12時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "16時間前",
       "sourceName": "電ファミニコゲーマー",
       "sourceUrl": "https://news.denfaminicogamer.jp/news/261227b",
       "hotReasons": [
@@ -4704,13 +5585,13 @@
         "SNS",
         "ネットカルチャー"
       ],
-      "score": 72,
+      "score": 66,
       "posts": 2,
       "metricLabel": "sources",
       "thumbnailUrl": "https://fnn.ismcdn.jp/mwimgs/d/f/1200/img_dfe930db30041b5f5cb8dae9d5909e12129901.jpg",
       "publishedAt": "2026-12-27T04:31:11.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "12時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "16時間前",
       "sourceName": "はてなブックマーク人気",
       "sourceUrl": "https://www.fnn.jp/articles/-/1179664",
       "hotReasons": [
@@ -4764,13 +5645,13 @@
       "categoryLabels": [
         "エンタメ"
       ],
-      "score": 69,
+      "score": 63,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": null,
       "publishedAt": "2026-12-27T04:31:09.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "12時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "16時間前",
       "sourceName": "Yahoo!ニュース / エンタメ",
       "sourceUrl": "https://news.yahoo.co.jp/pickup/6607780?source=rss",
       "hotReasons": [
@@ -4826,13 +5707,13 @@
         "エンタメ",
         "漫画"
       ],
-      "score": 76,
+      "score": 70,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/12/27/20261227dog00m200008000a/001.jpg",
       "publishedAt": "2026-12-27T04:31:00.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "12時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "16時間前",
       "sourceName": "MANTANWEB",
       "sourceUrl": "https://mantan-web.jp/article/20261227dog00m200008000a.html",
       "hotReasons": [
@@ -4871,8 +5752,8 @@
     {
       "id": "auto-general-朝倉未来-タイトル戦の中止に言及-news.yahoo.co.jp/pickup/6607779",
       "title": "朝倉未来 タイトル戦の中止に言及",
-      "summary": "",
-      "briefSummary": "",
+      "summary": "王者ルイス・グスタボのけがにより 総合格闘家の朝倉未来（34＝JAPAN TOP TEAM）が27日、自身の試合が中止となった「超RIZIN.6 師走の尾張名古屋下剋上祭り」（31日・愛知・バンテリ",
+      "briefSummary": "王者ルイス・グスタボのけがにより 総合格闘家の朝倉未来（34＝JAPAN TOP TEAM）が27日、自身の試合が中止となった「超RIZIN.6 師走の尾張名古屋下剋上祭り」（31日・愛知・バンテリ",
       "category": "sports",
       "categories": [
         "sports",
@@ -5016,13 +5897,13 @@
         "SNS",
         "ネットカルチャー"
       ],
-      "score": 70,
+      "score": 64,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": null,
       "publishedAt": "2026-12-27T04:30:00.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "12時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "16時間前",
       "sourceName": "ITmedia",
       "sourceUrl": "https://www.itmedia.co.jp/mobile/articles/2612/27/news012.html",
       "hotReasons": [
@@ -5138,13 +6019,13 @@
         "エンタメ",
         "漫画"
       ],
-      "score": 76,
+      "score": 69,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/12/26/20261226dog00m200001000a/001.jpg",
       "publishedAt": "2026-12-27T04:21:00.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "12時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "17時間前",
       "sourceName": "MANTANWEB",
       "sourceUrl": "https://mantan-web.jp/article/20261226dog00m200001000a.html",
       "hotReasons": [
@@ -5194,13 +6075,13 @@
       "categoryLabels": [
         "テック"
       ],
-      "score": 67,
+      "score": 60,
       "posts": 1,
       "metricLabel": "source",
       "thumbnailUrl": null,
       "publishedAt": "2026-12-27T04:10:58.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "12時間前",
+      "capturedAt": "2026-12-27T21:24:04.570Z",
+      "time": "17時間前",
       "sourceName": "Yahoo!ニュース / 科学",
       "sourceUrl": "https://news.yahoo.co.jp/pickup/6607777?source=rss",
       "hotReasons": [],
@@ -5237,941 +6118,6 @@
         "width": 600,
         "height": 600
       }
-    },
-    {
-      "id": "auto-entertainment-近所のファミマ10店舗回った-ファミマの-幻のジャケット-に-予想外に良かったかもしれん-6度でしたが問題なし-パーカーも合わせやすいし夜映える-の声-news.yahoo.co.jp/articles/65b3a5e5fecda3c4bd6e343f8b1f2a9cd95f67c7",
-      "title": "「近所のファミマ10店舗回った」　ファミマの“幻のジャケット”に「予想外に良かったかもしれん」「6度でしたが問題なし」「パーカーも合わせやすいし夜映える」の声",
-      "summary": "冬のカジュアルコーデに取り入れやすく、さっと羽織るだけで様になるアウター。実は、身近なコンビニでも本格的なデザインのジャケットが手に入るようになっています。【画像…",
-      "briefSummary": "冬のカジュアルコーデに取り入れやすく、さっと羽織るだけで様になるアウター。実は、身近なコンビニでも本格的なデザインのジャケットが手に入るようになっています。【画像：ファミマの“幻のジャケット”】 今回",
-      "category": "entertainment",
-      "categories": [
-        "entertainment",
-        "sns",
-        "net-culture",
-        "general"
-      ],
-      "categoryLabel": "エンタメ",
-      "categoryLabels": [
-        "エンタメ",
-        "SNS",
-        "ネットカルチャー"
-      ],
-      "score": 86,
-      "posts": 1,
-      "metricLabel": "source",
-      "thumbnailUrl": null,
-      "publishedAt": "2026-12-27T04:10:00.000Z",
-      "capturedAt": "2026-12-27T10:03:17.186Z",
-      "time": "5時間前",
-      "sourceName": "ねとらぼ / Yahoo!ニュース",
-      "sourceUrl": "https://news.yahoo.co.jp/articles/65b3a5e5fecda3c4bd6e343f8b1f2a9cd95f67c7?source=rss",
-      "hotReasons": [
-        "SNSやネット上で反応が広がりやすい話題です。",
-        "専門媒体や公式ソースが優先的に拾っています。"
-      ],
-      "sourceSignals": [
-        {
-          "sourceId": "netorabo",
-          "source": "ねとらぼ",
-          "sourceName": "ねとらぼ / Yahoo!ニュース",
-          "sourceGroup": "net-culture",
-          "sourcePriority": 84,
-          "official": false,
-          "specialist": true,
-          "forPersonal": true,
-          "sourceTags": [
-            "net-culture",
-            "sns",
-            "buzz",
-            "otaku"
-          ],
-          "title": "「近所のファミマ10店舗回った」　ファミマの“幻のジャケット”に「予想外に良かったかもしれん」「6度でしたが問題なし」「パーカーも合わせやすいし夜映える」の声",
-          "url": "https://news.yahoo.co.jp/articles/65b3a5e5fecda3c4bd6e343f8b1f2a9cd95f67c7?source=rss",
-          "canonicalUrl": "https://news.yahoo.co.jp/articles/65b3a5e5fecda3c4bd6e343f8b1f2a9cd95f67c7?source=rss",
-          "publishedAt": "2026-12-27T04:10:00.000Z",
-          "publishedLabel": "12/27 04:10",
-          "thumbnailUrl": null
-        }
-      ],
-      "whatHappened": "「近所のファミマ10店舗回った」 ファミマの“幻のジャケット”に「予想外に良かったかもしれん…",
-      "whyHot": "SNSやネット上で反応が広がりやすい話題です。",
-      "importantPoint": "ネット上の空気や評判の変化を早めに掴む材料になります。",
-      "targetAudience": [
-        "ネット文化を追う人"
-      ],
-      "articleThumbnail": {
-        "kind": "yahoo-direct-article-og",
-        "ownerTitle": "「近所のファミマ10店舗回った」 ファミマの“幻のジャケット”に「予想外に良かったかもしれん」「6度でしたが問題なし」「パーカーも合わせやすいし夜映える」の声",
-        "articleUrl": "https://news.yahoo.co.jp/articles/65b3a5e5fecda3c4bd6e343f8b1f2a9cd95f67c7",
-        "articleTitle": "「近所のファミマ10店舗回った」 ファミマの“幻のジャケット”に「予想外に良かったかもしれん」「6度でしたが問題なし」「パーカーも合わせやすいし夜映える」の声",
-        "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-10184269-it_nlab-000-1-view.jpg?exp=10800",
-        "width": 2048,
-        "height": 1536
-      }
-    },
-    {
-      "id": "auto-entertainment-舞台リアルワールド-全公演中止-news.yahoo.co.jp/pickup/6607778",
-      "title": "舞台リアルワールド 全公演中止",
-      "summary": "",
-      "briefSummary": "",
-      "category": "entertainment",
-      "categories": [
-        "entertainment",
-        "general"
-      ],
-      "categoryLabel": "エンタメ",
-      "categoryLabels": [
-        "エンタメ"
-      ],
-      "score": 79,
-      "posts": 1,
-      "metricLabel": "source",
-      "thumbnailUrl": null,
-      "publishedAt": "2026-12-27T04:09:30.000Z",
-      "capturedAt": "2026-12-27T10:03:17.186Z",
-      "time": "5時間前",
-      "sourceName": "Yahoo!ニュース / エンタメ",
-      "sourceUrl": "https://news.yahoo.co.jp/pickup/6607778?source=rss",
-      "hotReasons": [],
-      "sourceSignals": [
-        {
-          "sourceId": "yahoo-entertainment",
-          "source": "Yahoo!ニュース",
-          "sourceName": "Yahoo!ニュース / エンタメ",
-          "sourceGroup": "general-entertainment",
-          "sourcePriority": 66,
-          "official": false,
-          "specialist": false,
-          "forPersonal": false,
-          "sourceTags": [],
-          "title": "舞台リアルワールド 全公演中止",
-          "url": "https://news.yahoo.co.jp/pickup/6607778?source=rss",
-          "canonicalUrl": "https://news.yahoo.co.jp/pickup/6607778?source=rss",
-          "publishedAt": "2026-12-27T04:09:30.000Z",
-          "publishedLabel": "12/27 04:09",
-          "thumbnailUrl": null
-        }
-      ],
-      "whatHappened": "舞台リアルワールド 全公演中止",
-      "whyHot": "直近の新しい話題として浮上しています。",
-      "importantPoint": "後で追うべきかを短時間で判断する材料になります。",
-      "targetAudience": [],
-      "articleThumbnail": {
-        "kind": "yahoo-main-article-og",
-        "pickupUrl": "https://news.yahoo.co.jp/pickup/6607778",
-        "pickupTitle": "舞台リアルワールド 全公演中止",
-        "articleUrl": "https://news.yahoo.co.jp/articles/878d709beb13de68040da3a48edc8239790cceca",
-        "articleTitle": "東京芸術劇場、『リアルワールド』全公演中止を発表　三浦透子・富田望生らが出演予定だった【報告全文】",
-        "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-00000384-oric-000-25-view.jpg?exp=10800",
-        "width": 960,
-        "height": 680
-      }
-    },
-    {
-      "id": "auto-anime-魔神英雄伝ワタル-トイライズ-龍神丸-プロポーションを徹底的に追求-広い可動機構で迫力のアクション-mantan-web.jp/article/20261223dog00m200095000a.html",
-      "title": "魔神英雄伝ワタル：トイライズ 龍神丸　プロポーションを徹底的に追求　広い可動機構で迫力のアクション",
-      "summary": "アニメ「魔神英雄伝ワタル」に登場する龍神丸のフィギュア「トイライズ 龍神丸【タカラトミーモール限定特典カード付属】」（タカラトミー）が2027年5月下旬に発売される…",
-      "briefSummary": "アニメ「魔神英雄伝ワタル」に登場する龍神丸のフィギュア「トイライズ 龍神丸【タカラトミーモール限定特典カード付属】」（タカラトミー）が2027年5月下旬に発売される。タカラトミーの…",
-      "category": "anime",
-      "categories": [
-        "anime",
-        "entertainment",
-        "general"
-      ],
-      "categoryLabel": "アニメ",
-      "categoryLabels": [
-        "アニメ",
-        "エンタメ"
-      ],
-      "score": 76,
-      "posts": 1,
-      "metricLabel": "source",
-      "thumbnailUrl": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/12/23/20261223dog00m200095000a/001.jpg",
-      "publishedAt": "2026-12-27T04:01:00.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "12時間前",
-      "sourceName": "MANTANWEB",
-      "sourceUrl": "https://mantan-web.jp/article/20261223dog00m200095000a.html",
-      "hotReasons": [
-        "専門媒体や公式ソースが優先的に拾っています。"
-      ],
-      "sourceSignals": [
-        {
-          "sourceId": "mantanweb",
-          "source": "MANTANWEB",
-          "sourceName": "MANTANWEB",
-          "sourceGroup": "anime",
-          "sourcePriority": 84,
-          "official": false,
-          "specialist": true,
-          "forPersonal": true,
-          "sourceTags": [
-            "anime",
-            "manga",
-            "entertainment"
-          ],
-          "title": "魔神英雄伝ワタル：トイライズ 龍神丸　プロポーションを徹底的に追求　広い可動機構で迫力のアクション",
-          "url": "https://mantan-web.jp/article/20261223dog00m200095000a.html",
-          "canonicalUrl": "https://mantan-web.jp/article/20261223dog00m200095000a.html",
-          "publishedAt": "2026-12-27T04:01:00.000Z",
-          "publishedLabel": "12/27 04:01",
-          "thumbnailUrl": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/12/23/20261223dog00m200095000a/001.jpg"
-        }
-      ],
-      "whatHappened": "魔神英雄伝ワタル：トイライズ 龍神丸 プロポーションを徹底的に追求 広い可動機構で迫力のアク…",
-      "whyHot": "専門媒体や公式ソースが優先的に拾っています。",
-      "importantPoint": "購入、予約、抽選、プレイ予定の判断に影響しやすい話題です。",
-      "targetAudience": [
-        "漫画・アニメ好き"
-      ]
-    },
-    {
-      "id": "auto-entertainment-アナ雪-可愛らしい幼少期をギュギュッと詰め込み-幼いスヴェンやパビーのぬいぐるみキーチェーンなど-ディズニーストア新発売-animeanime.jp/article/2026/12/27/106006.html",
-      "title": "「アナ雪」可愛らしい幼少期をギュギュッと詰め込み♡ 幼いスヴェンやパビーのぬいぐるみキーチェーンなど、ディズニーストア新発売！",
-      "summary": "",
-      "briefSummary": "",
-      "category": "entertainment",
-      "categories": [
-        "entertainment",
-        "manga",
-        "general"
-      ],
-      "categoryLabel": "エンタメ",
-      "categoryLabels": [
-        "エンタメ",
-        "漫画"
-      ],
-      "score": 77,
-      "posts": 1,
-      "metricLabel": "source",
-      "thumbnailUrl": "https://animeanime.jp/imgs/ogp_f/969603.jpg",
-      "publishedAt": "2026-12-27T04:00:02.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "12時間前",
-      "sourceName": "アニメ！アニメ！",
-      "sourceUrl": "https://animeanime.jp/article/2026/12/27/106006.html",
-      "hotReasons": [
-        "専門媒体や公式ソースが優先的に拾っています。"
-      ],
-      "sourceSignals": [
-        {
-          "sourceId": "animeanime",
-          "source": "アニメ！アニメ！",
-          "sourceName": "アニメ！アニメ！",
-          "sourceGroup": "anime",
-          "sourcePriority": 92,
-          "official": false,
-          "specialist": true,
-          "forPersonal": true,
-          "sourceTags": [
-            "anime",
-            "manga",
-            "voice-actor",
-            "movie"
-          ],
-          "title": "「アナ雪」可愛らしい幼少期をギュギュッと詰め込み♡ 幼いスヴェンやパビーのぬいぐるみキーチェーンなど、ディズニーストア新発売！",
-          "url": "https://animeanime.jp/article/2026/12/27/106006.html",
-          "canonicalUrl": "https://animeanime.jp/article/2026/12/27/106006.html",
-          "publishedAt": "2026-12-27T04:00:02.000Z",
-          "publishedLabel": "12/27 04:00",
-          "thumbnailUrl": "https://animeanime.jp/imgs/ogp_f/969603.jpg"
-        }
-      ],
-      "whatHappened": "「アナ雪」可愛らしい幼少期をギュギュッと詰め込み♡ 幼いスヴェンやパビーのぬいぐるみキーチェ…",
-      "whyHot": "専門媒体や公式ソースが優先的に拾っています。",
-      "importantPoint": "購入、予約、抽選、プレイ予定の判断に影響しやすい話題です。",
-      "targetAudience": [
-        "漫画・アニメ好き"
-      ]
-    },
-    {
-      "id": "auto-entertainment-長財布から乗り換えました-モンベルの-28グラムミニ財布-が大人気-カバンが一気に軽くなった-小銭もめちゃ出しやすい-もうずっとこれしか使ってない-news.yahoo.co.jp/articles/1edb8e0e8490d81b8985b3b90df422d3e6c215ea",
-      "title": "「長財布から乗り換えました」　モンベルの“28グラムミニ財布“が大人気　「カバンが一気に軽くなった」「小銭もめちゃ出しやすい」「もうずっとこれしか使ってない」",
-      "summary": "アウトドアから普段のお出かけまで、身軽に行動したいときに重宝すると評判なのが、mont-bell（モンベル）の「フラットワレット」です。軽量でかさばりにくいコンパク…",
-      "briefSummary": "アウトドアから普段のお出かけまで、身軽に行動したいときに重宝すると評判なのが、mont-bell（モンベル）の「フラットワレット」です。軽量でかさばりにくいコンパクトな財布で、荷物をできるだけ減らした",
-      "category": "entertainment",
-      "categories": [
-        "entertainment",
-        "sns",
-        "net-culture",
-        "general"
-      ],
-      "categoryLabel": "エンタメ",
-      "categoryLabels": [
-        "エンタメ",
-        "SNS",
-        "ネットカルチャー"
-      ],
-      "score": 86,
-      "posts": 1,
-      "metricLabel": "source",
-      "thumbnailUrl": null,
-      "publishedAt": "2026-12-27T04:00:00.000Z",
-      "capturedAt": "2026-12-27T10:03:17.186Z",
-      "time": "6時間前",
-      "sourceName": "ねとらぼ / Yahoo!ニュース",
-      "sourceUrl": "https://news.yahoo.co.jp/articles/1edb8e0e8490d81b8985b3b90df422d3e6c215ea?source=rss",
-      "hotReasons": [
-        "SNSやネット上で反応が広がりやすい話題です。",
-        "専門媒体や公式ソースが優先的に拾っています。"
-      ],
-      "sourceSignals": [
-        {
-          "sourceId": "netorabo",
-          "source": "ねとらぼ",
-          "sourceName": "ねとらぼ / Yahoo!ニュース",
-          "sourceGroup": "net-culture",
-          "sourcePriority": 84,
-          "official": false,
-          "specialist": true,
-          "forPersonal": true,
-          "sourceTags": [
-            "net-culture",
-            "sns",
-            "buzz",
-            "otaku"
-          ],
-          "title": "「長財布から乗り換えました」　モンベルの“28グラムミニ財布“が大人気　「カバンが一気に軽くなった」「小銭もめちゃ出しやすい」「もうずっとこれしか使ってない」",
-          "url": "https://news.yahoo.co.jp/articles/1edb8e0e8490d81b8985b3b90df422d3e6c215ea?source=rss",
-          "canonicalUrl": "https://news.yahoo.co.jp/articles/1edb8e0e8490d81b8985b3b90df422d3e6c215ea?source=rss",
-          "publishedAt": "2026-12-27T04:00:00.000Z",
-          "publishedLabel": "12/27 04:00",
-          "thumbnailUrl": null
-        }
-      ],
-      "whatHappened": "「長財布から乗り換えました」 モンベルの“28グラムミニ財布“が大人気 「カバンが一気に軽く…",
-      "whyHot": "SNSやネット上で反応が広がりやすい話題です。",
-      "importantPoint": "ネット上の空気や評判の変化を早めに掴む材料になります。",
-      "targetAudience": [
-        "ネット文化を追う人"
-      ],
-      "articleThumbnail": {
-        "kind": "yahoo-direct-article-og",
-        "ownerTitle": "「長財布から乗り換えました」 モンベルの“28グラムミニ財布“が大人気 「カバンが一気に軽くなった」「小銭もめちゃ出しやすい」「もうずっとこれしか使ってない」",
-        "articleUrl": "https://news.yahoo.co.jp/articles/1edb8e0e8490d81b8985b3b90df422d3e6c215ea",
-        "articleTitle": "「長財布から乗り換えました」 モンベルの“28グラムミニ財布“が大人気 「カバンが一気に軽くなった」「小銭もめちゃ出しやすい」「もうずっとこれしか使ってない」",
-        "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-10183236-it_nlab-000-1-view.jpg?exp=10800",
-        "width": 2048,
-        "height": 1536
-      }
-    },
-    {
-      "id": "auto-entertainment-めざましテレビ-お天気キャスター林佑香-へそ出し-今日のコーデ-かわいすぎてドキっ-ディズニーに降臨-j-cast.com/2026/12/27520007.html",
-      "title": "「めざましテレビ」お天気キャスター林佑香、へそ出し「今日のコーデ」かわいすぎてドキっ　ディズニーに降臨",
-      "summary": "朝の情報番組「めざましテレビ」（フジテレビ系）にお天気キャスターとして出演中の林佑香さんが2026年12月14日、自身のインスタグラムを更新。ミニーちゃんのカチュー…",
-      "briefSummary": "朝の情報番組「めざましテレビ」（フジテレビ系）にお天気キャスターとして出演中の林佑香さんが2026年12月14日、自身のインスタグラムを更新。ミニーちゃんのカチューシャをつけたオフショットを披露した。 続きは「J-CASTニュース」へ",
-      "category": "entertainment",
-      "categories": [
-        "entertainment",
-        "sns",
-        "net-culture",
-        "general"
-      ],
-      "categoryLabel": "エンタメ",
-      "categoryLabels": [
-        "エンタメ",
-        "SNS",
-        "ネットカルチャー"
-      ],
-      "score": 71,
-      "posts": 1,
-      "metricLabel": "source",
-      "thumbnailUrl": "https://www.j-cast.com/images/origin/2026/12/news_20261222131409.jpg",
-      "publishedAt": "2026-12-27T04:00:00.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "12時間前",
-      "sourceName": "J-CASTニュース",
-      "sourceUrl": "https://www.j-cast.com/2026/12/27520007.html",
-      "hotReasons": [
-        "SNSやネット上で反応が広がりやすい話題です。",
-        "専門媒体や公式ソースが優先的に拾っています。"
-      ],
-      "sourceSignals": [
-        {
-          "sourceId": "jcast",
-          "source": "J-CASTニュース",
-          "sourceName": "J-CASTニュース",
-          "sourceGroup": "net-culture",
-          "sourcePriority": 72,
-          "official": false,
-          "specialist": true,
-          "forPersonal": true,
-          "sourceTags": [
-            "net-culture",
-            "sns",
-            "buzz"
-          ],
-          "title": "「めざましテレビ」お天気キャスター林佑香、へそ出し「今日のコーデ」かわいすぎてドキっ　ディズニーに降臨",
-          "url": "https://www.j-cast.com/2026/12/27520007.html",
-          "canonicalUrl": "https://www.j-cast.com/2026/12/27520007.html",
-          "publishedAt": "2026-12-27T04:00:00.000Z",
-          "publishedLabel": "12/27 04:00",
-          "thumbnailUrl": "https://www.j-cast.com/images/origin/2026/12/news_20261222131409.jpg"
-        }
-      ],
-      "whatHappened": "「めざましテレビ」お天気キャスター林佑香、へそ出し「今日のコーデ」かわいすぎてドキっ ディズ…",
-      "whyHot": "SNSやネット上で反応が広がりやすい話題です。",
-      "importantPoint": "ネット上の空気や評判の変化を早めに掴む材料になります。",
-      "targetAudience": [
-        "ネット文化を追う人"
-      ]
-    },
-    {
-      "id": "auto-tech-自ら舌を切る方法が拡散-リスクも-news.yahoo.co.jp/pickup/6607776",
-      "title": "自ら舌を切る方法が拡散 リスクも",
-      "summary": "",
-      "briefSummary": "",
-      "category": "tech",
-      "categories": [
-        "tech",
-        "general"
-      ],
-      "categoryLabel": "テック",
-      "categoryLabels": [
-        "テック"
-      ],
-      "score": 66,
-      "posts": 1,
-      "metricLabel": "source",
-      "thumbnailUrl": null,
-      "publishedAt": "2026-12-27T03:50:09.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "13時間前",
-      "sourceName": "Yahoo!ニュース / 科学",
-      "sourceUrl": "https://news.yahoo.co.jp/pickup/6607776?source=rss",
-      "hotReasons": [
-        "SNSやネット上で反応が広がりやすい話題です。"
-      ],
-      "sourceSignals": [
-        {
-          "sourceId": "yahoo-science",
-          "source": "Yahoo!ニュース",
-          "sourceName": "Yahoo!ニュース / 科学",
-          "sourceGroup": "general-tech",
-          "sourcePriority": 60,
-          "official": false,
-          "specialist": false,
-          "forPersonal": false,
-          "sourceTags": [],
-          "title": "自ら舌を切る方法が拡散 リスクも",
-          "url": "https://news.yahoo.co.jp/pickup/6607776?source=rss",
-          "canonicalUrl": "https://news.yahoo.co.jp/pickup/6607776?source=rss",
-          "publishedAt": "2026-12-27T03:50:09.000Z",
-          "publishedLabel": "12/27 03:50",
-          "thumbnailUrl": null
-        }
-      ],
-      "whatHappened": "自ら舌を切る方法が拡散 リスクも",
-      "whyHot": "SNSやネット上で反応が広がりやすい話題です。",
-      "importantPoint": "ネット上の空気や評判の変化を早めに掴む材料になります。",
-      "targetAudience": [
-        "ネット文化を追う人"
-      ]
-    },
-    {
-      "id": "auto-anime-2026年一番-推せた-女性声優は-早見沙織-花澤香菜-戸松遥-アニメからゲーム-ミュージカルまで広がる推し活-animeanime.jp/article/2026/12/27/106005.html",
-      "title": "2026年一番“推せた”女性声優は？ 早見沙織、花澤香菜、戸松遥… アニメからゲーム、ミュージカルまで広がる推し活",
-      "summary": "",
-      "briefSummary": "",
-      "category": "anime",
-      "categories": [
-        "anime",
-        "entertainment",
-        "general"
-      ],
-      "categoryLabel": "アニメ",
-      "categoryLabels": [
-        "アニメ",
-        "エンタメ"
-      ],
-      "score": 76,
-      "posts": 1,
-      "metricLabel": "source",
-      "thumbnailUrl": "https://animeanime.jp/imgs/ogp_f/973352.jpg",
-      "publishedAt": "2026-12-27T03:45:03.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "13時間前",
-      "sourceName": "アニメ！アニメ！",
-      "sourceUrl": "https://animeanime.jp/article/2026/12/27/106005.html",
-      "hotReasons": [
-        "一般ユーザーの関心が集まりやすいテーマです。",
-        "専門媒体や公式ソースが優先的に拾っています。"
-      ],
-      "sourceSignals": [
-        {
-          "sourceId": "animeanime",
-          "source": "アニメ！アニメ！",
-          "sourceName": "アニメ！アニメ！",
-          "sourceGroup": "anime",
-          "sourcePriority": 92,
-          "official": false,
-          "specialist": true,
-          "forPersonal": true,
-          "sourceTags": [
-            "anime",
-            "manga",
-            "voice-actor",
-            "movie"
-          ],
-          "title": "2026年一番“推せた”女性声優は？ 早見沙織、花澤香菜、戸松遥… アニメからゲーム、ミュージカルまで広がる推し活",
-          "url": "https://animeanime.jp/article/2026/12/27/106005.html",
-          "canonicalUrl": "https://animeanime.jp/article/2026/12/27/106005.html",
-          "publishedAt": "2026-12-27T03:45:03.000Z",
-          "publishedLabel": "12/27 03:45",
-          "thumbnailUrl": "https://animeanime.jp/imgs/ogp_f/973352.jpg"
-        }
-      ],
-      "whatHappened": "2026年一番“推せた”女性声優は",
-      "whyHot": "一般ユーザーの関心が集まりやすいテーマです。",
-      "importantPoint": "購入、予約、抽選、プレイ予定の判断に影響しやすい話題です。",
-      "targetAudience": [
-        "ゲームユーザー",
-        "漫画・アニメ好き"
-      ]
-    },
-    {
-      "id": "auto-games-独断と偏見の-今年の女性キャラ大賞-発表-バイオハザード-レクイエム-グレースから-gta6-マンディまで5人を勝手に表彰-特集-inside-games.jp/article/2026/12/27/193415.html",
-      "title": "独断と偏見の“今年の女性キャラ大賞”発表！『バイオハザード レクイエム』グレースから『GTA6』マンディまで5人を勝手に表彰【特集】",
-      "summary": "",
-      "briefSummary": "",
-      "category": "games",
-      "categories": [
-        "games",
-        "general"
-      ],
-      "categoryLabel": "ゲーム",
-      "categoryLabels": [
-        "ゲーム"
-      ],
-      "score": 76,
-      "posts": 1,
-      "metricLabel": "source",
-      "thumbnailUrl": "https://www.inside-games.jp/imgs/ogp_f/1823028.png",
-      "publishedAt": "2026-12-27T03:30:03.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "13時間前",
-      "sourceName": "INSIDE",
-      "sourceUrl": "https://www.inside-games.jp/article/2026/12/27/193415.html",
-      "hotReasons": [
-        "専門媒体や公式ソースが優先的に拾っています。"
-      ],
-      "sourceSignals": [
-        {
-          "sourceId": "inside",
-          "source": "INSIDE",
-          "sourceName": "INSIDE",
-          "sourceGroup": "games",
-          "sourcePriority": 90,
-          "official": false,
-          "specialist": true,
-          "forPersonal": true,
-          "sourceTags": [
-            "games",
-            "nintendo",
-            "switch"
-          ],
-          "title": "独断と偏見の“今年の女性キャラ大賞”発表！『バイオハザード レクイエム』グレースから『GTA6』マンディまで5人を勝手に表彰【特集】",
-          "url": "https://www.inside-games.jp/article/2026/12/27/193415.html",
-          "canonicalUrl": "https://www.inside-games.jp/article/2026/12/27/193415.html",
-          "publishedAt": "2026-12-27T03:30:03.000Z",
-          "publishedLabel": "12/27 03:30",
-          "thumbnailUrl": "https://www.inside-games.jp/imgs/ogp_f/1823028.png"
-        }
-      ],
-      "whatHappened": "独断と偏見の“今年の女性キャラ大賞”発表",
-      "whyHot": "専門媒体や公式ソースが優先的に拾っています。",
-      "importantPoint": "購入、予約、抽選、プレイ予定の判断に影響しやすい話題です。",
-      "targetAudience": [
-        "ゲームユーザー"
-      ]
-    },
-    {
-      "id": "auto-net-culture-隣県まで買いに行った-ミスドの-レアドリンク-が好評-都内は池袋しかないんや-どこのよりも美味しい-news.yahoo.co.jp/articles/a696ae820cd33df708b8dcd11113d4602c49d808",
-      "title": "「隣県まで買いに行った」　ミスドの“レアドリンク”が好評　「都内は池袋しかないんや」「どこのよりも美味しい」",
-      "summary": "ミスタードーナツで一部店舗のみ取り扱っている「リッチシェイク」が好評です。なかなか出会えないことから、わざわざ隣県まで買いに行ったという人も。味も好評で、SNSでは…",
-      "briefSummary": "ミスタードーナツで一部店舗のみ取り扱っている「リッチシェイク」が好評です。なかなか出会えないことから、わざわざ隣県まで買いに行ったという人も。味も好評で、SNSでは「最近のシェイクはミスド1択」「これ",
-      "category": "net-culture",
-      "categories": [
-        "net-culture",
-        "entertainment",
-        "sns",
-        "general"
-      ],
-      "categoryLabel": "ネットカルチャー",
-      "categoryLabels": [
-        "ネットカルチャー",
-        "エンタメ",
-        "SNS"
-      ],
-      "score": 85,
-      "posts": 1,
-      "metricLabel": "source",
-      "thumbnailUrl": null,
-      "publishedAt": "2026-12-27T03:30:00.000Z",
-      "capturedAt": "2026-12-27T10:03:17.186Z",
-      "time": "6時間前",
-      "sourceName": "ねとらぼ / Yahoo!ニュース",
-      "sourceUrl": "https://news.yahoo.co.jp/articles/a696ae820cd33df708b8dcd11113d4602c49d808?source=rss",
-      "hotReasons": [
-        "SNSやネット上で反応が広がりやすい話題です。",
-        "専門媒体や公式ソースが優先的に拾っています。"
-      ],
-      "sourceSignals": [
-        {
-          "sourceId": "netorabo",
-          "source": "ねとらぼ",
-          "sourceName": "ねとらぼ / Yahoo!ニュース",
-          "sourceGroup": "net-culture",
-          "sourcePriority": 84,
-          "official": false,
-          "specialist": true,
-          "forPersonal": true,
-          "sourceTags": [
-            "net-culture",
-            "sns",
-            "buzz",
-            "otaku"
-          ],
-          "title": "「隣県まで買いに行った」　ミスドの“レアドリンク”が好評　「都内は池袋しかないんや」「どこのよりも美味しい」",
-          "url": "https://news.yahoo.co.jp/articles/a696ae820cd33df708b8dcd11113d4602c49d808?source=rss",
-          "canonicalUrl": "https://news.yahoo.co.jp/articles/a696ae820cd33df708b8dcd11113d4602c49d808?source=rss",
-          "publishedAt": "2026-12-27T03:30:00.000Z",
-          "publishedLabel": "12/27 03:30",
-          "thumbnailUrl": null
-        }
-      ],
-      "whatHappened": "「隣県まで買いに行った」 ミスドの“レアドリンク”が好評 「都内は池袋しかないんや」「どこの…",
-      "whyHot": "SNSやネット上で反応が広がりやすい話題です。",
-      "importantPoint": "ネット上の空気や評判の変化を早めに掴む材料になります。",
-      "targetAudience": [
-        "ネット文化を追う人"
-      ],
-      "articleThumbnail": {
-        "kind": "yahoo-direct-article-og",
-        "ownerTitle": "「隣県まで買いに行った」 ミスドの“レアドリンク”が好評 「都内は池袋しかないんや」「どこのよりも美味しい」",
-        "articleUrl": "https://news.yahoo.co.jp/articles/a696ae820cd33df708b8dcd11113d4602c49d808",
-        "articleTitle": "「隣県まで買いに行った」 ミスドの“レアドリンク”が好評 「都内は池袋しかないんや」「どこのよりも美味しい」",
-        "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-10183770-it_nlab-000-1-view.jpg?exp=10800",
-        "width": 2000,
-        "height": 1275
-      }
-    },
-    {
-      "id": "auto-entertainment-c109-にじさんじ関連イラストレーターのコミケサークル-頒布物一覧まとめ-kai-you.net/article/97500",
-      "title": "【C109】にじさんじ関連イラストレーターのコミケサークル／頒布物一覧まとめ",
-      "summary": "12月29日（火）から31日（木）までの3日間にわたって、東京ビッグサイトの東・西・南展示棟他で開催される同人誌即売会「コミックマーケット109」（C109）。同人…",
-      "briefSummary": "12月29日（火）から31日（木）までの3日間にわたって、東京ビッグサイトの東・西・南展示棟他で開催される同人誌即売会「コミックマーケット109」（C109）。同人誌や同人グッズが並ぶ年末の祭典で、いまやVTuberは常連ジャンルの一つ。V…",
-      "category": "entertainment",
-      "categories": [
-        "entertainment",
-        "manga",
-        "sns",
-        "net-culture",
-        "general"
-      ],
-      "categoryLabel": "エンタメ",
-      "categoryLabels": [
-        "エンタメ",
-        "漫画",
-        "SNS",
-        "ネットカルチャー"
-      ],
-      "score": 76,
-      "posts": 1,
-      "metricLabel": "source",
-      "thumbnailUrl": "https://img.kai-you.net/storage/2026/12/979f0c44-dae3-43de-9076-efb5a586fc75/main/NIJISANJI.webp",
-      "publishedAt": "2026-12-27T03:30:00.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "13時間前",
-      "sourceName": "KAI-YOU",
-      "sourceUrl": "https://kai-you.net/article/97500",
-      "hotReasons": [
-        "SNSやネット上で反応が広がりやすい話題です。",
-        "一般ユーザーの関心が集まりやすいテーマです。"
-      ],
-      "sourceSignals": [
-        {
-          "sourceId": "kai-you",
-          "source": "KAI-YOU",
-          "sourceName": "KAI-YOU",
-          "sourceGroup": "net-culture",
-          "sourcePriority": 90,
-          "official": false,
-          "specialist": true,
-          "forPersonal": true,
-          "sourceTags": [
-            "net-culture",
-            "sns",
-            "meme",
-            "otaku"
-          ],
-          "title": "【C109】にじさんじ関連イラストレーターのコミケサークル／頒布物一覧まとめ",
-          "url": "https://kai-you.net/article/97500",
-          "canonicalUrl": "https://kai-you.net/article/97500",
-          "publishedAt": "2026-12-27T03:30:00.000Z",
-          "publishedLabel": "12/27 03:30",
-          "thumbnailUrl": "https://img.kai-you.net/storage/2026/12/979f0c44-dae3-43de-9076-efb5a586fc75/main/NIJISANJI.webp"
-        }
-      ],
-      "whatHappened": "にじさんじ関連イラストレーターのコミケサークル／頒布物一覧まとめ",
-      "whyHot": "SNSやネット上で反応が広がりやすい話題です。",
-      "importantPoint": "ネット上の空気や評判の変化を早めに掴む材料になります。",
-      "targetAudience": [
-        "漫画・アニメ好き",
-        "ネット文化を追う人"
-      ]
-    },
-    {
-      "id": "auto-business-週1朝礼4h-企業が目指す-昭和-news.yahoo.co.jp/pickup/6607774",
-      "title": "週1朝礼4h 企業が目指す「昭和」",
-      "summary": "",
-      "briefSummary": "",
-      "category": "business",
-      "categories": [
-        "business",
-        "general"
-      ],
-      "categoryLabel": "経済",
-      "categoryLabels": [
-        "経済"
-      ],
-      "score": 73,
-      "posts": 1,
-      "metricLabel": "source",
-      "thumbnailUrl": null,
-      "publishedAt": "2026-12-27T03:25:32.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "13時間前",
-      "sourceName": "Yahoo!ニュース / 経済",
-      "sourceUrl": "https://news.yahoo.co.jp/pickup/6607774?source=rss",
-      "hotReasons": [
-        "専門媒体や公式ソースが優先的に拾っています。"
-      ],
-      "sourceSignals": [
-        {
-          "sourceId": "yahoo-business",
-          "source": "Yahoo!ニュース",
-          "sourceName": "Yahoo!ニュース / 経済",
-          "sourceGroup": "important-news",
-          "sourcePriority": 78,
-          "official": false,
-          "specialist": false,
-          "forPersonal": false,
-          "sourceTags": [],
-          "title": "週1朝礼4h 企業が目指す「昭和」",
-          "url": "https://news.yahoo.co.jp/pickup/6607774?source=rss",
-          "canonicalUrl": "https://news.yahoo.co.jp/pickup/6607774?source=rss",
-          "publishedAt": "2026-12-27T03:25:32.000Z",
-          "publishedLabel": "12/27 03:25",
-          "thumbnailUrl": null
-        }
-      ],
-      "whatHappened": "週1朝礼4h 企業が目指す「昭和」",
-      "whyHot": "専門媒体や公式ソースが優先的に拾っています。",
-      "importantPoint": "生活や社会の判断材料として優先度が高い話題です。",
-      "targetAudience": [],
-      "articleThumbnail": {
-        "kind": "yahoo-main-article-og",
-        "pickupUrl": "https://news.yahoo.co.jp/pickup/6607774",
-        "pickupTitle": "週1朝礼4h 企業が目指す「昭和」",
-        "articleUrl": "https://news.yahoo.co.jp/articles/27b3d52a7ecb2fc1fd81dc7ac1e31d77716a49ec",
-        "articleTitle": "週1の朝礼…なんと4時間！“新しい昭和”を目指す企業の挑戦「人間関係のストレスがほとんどない」「1〜2時間の会議が5分の立ち話に」",
-        "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-10301069-abemav-000-1-view.jpg?exp=10800",
-        "width": 1920,
-        "height": 1080
-      }
-    },
-    {
-      "id": "auto-entertainment-主人がとても喜んでました-ニトリの-1290円ステーキ皿-が好評-鉄板に乗せるだけで一瞬でファミレスクオリティ-お店のように楽しめます-news.yahoo.co.jp/articles/4cd0d2b762d26fee1a7c62b9bcaef3c8cbfa5466",
-      "title": "「主人がとても喜んでました」ニトリの“1290円ステーキ皿”が好評　「鉄板に乗せるだけで一瞬でファミレスクオリティ！」「お店のように楽しめます」",
-      "summary": "ニトリの「木台・ハンドル付き ステーキ皿」は、できたての料理をそのまま食卓で楽しめるアイテム。購入者からは、ステーキだけでなくパスタやハンバーグにも活用しているとい…",
-      "briefSummary": "ニトリの「木台・ハンドル付き ステーキ皿」は、できたての料理をそのまま食卓で楽しめるアイテム。購入者からは、ステーキだけでなくパスタやハンバーグにも活用しているという声が寄せられています。【画像】ニト",
-      "category": "entertainment",
-      "categories": [
-        "entertainment",
-        "sns",
-        "net-culture",
-        "general"
-      ],
-      "categoryLabel": "エンタメ",
-      "categoryLabels": [
-        "エンタメ",
-        "SNS",
-        "ネットカルチャー"
-      ],
-      "score": 85,
-      "posts": 1,
-      "metricLabel": "source",
-      "thumbnailUrl": null,
-      "publishedAt": "2026-12-27T03:20:00.000Z",
-      "capturedAt": "2026-12-27T10:03:17.186Z",
-      "time": "6時間前",
-      "sourceName": "ねとらぼ / Yahoo!ニュース",
-      "sourceUrl": "https://news.yahoo.co.jp/articles/4cd0d2b762d26fee1a7c62b9bcaef3c8cbfa5466?source=rss",
-      "hotReasons": [
-        "SNSやネット上で反応が広がりやすい話題です。",
-        "専門媒体や公式ソースが優先的に拾っています。"
-      ],
-      "sourceSignals": [
-        {
-          "sourceId": "netorabo",
-          "source": "ねとらぼ",
-          "sourceName": "ねとらぼ / Yahoo!ニュース",
-          "sourceGroup": "net-culture",
-          "sourcePriority": 84,
-          "official": false,
-          "specialist": true,
-          "forPersonal": true,
-          "sourceTags": [
-            "net-culture",
-            "sns",
-            "buzz",
-            "otaku"
-          ],
-          "title": "「主人がとても喜んでました」ニトリの“1290円ステーキ皿”が好評　「鉄板に乗せるだけで一瞬でファミレスクオリティ！」「お店のように楽しめます」",
-          "url": "https://news.yahoo.co.jp/articles/4cd0d2b762d26fee1a7c62b9bcaef3c8cbfa5466?source=rss",
-          "canonicalUrl": "https://news.yahoo.co.jp/articles/4cd0d2b762d26fee1a7c62b9bcaef3c8cbfa5466?source=rss",
-          "publishedAt": "2026-12-27T03:20:00.000Z",
-          "publishedLabel": "12/27 03:20",
-          "thumbnailUrl": null
-        }
-      ],
-      "whatHappened": "「主人がとても喜んでました」ニトリの“1290円ステーキ皿”が好評 「鉄板に乗せるだけで一瞬…",
-      "whyHot": "SNSやネット上で反応が広がりやすい話題です。",
-      "importantPoint": "ネット上の空気や評判の変化を早めに掴む材料になります。",
-      "targetAudience": [
-        "ネット文化を追う人"
-      ],
-      "articleThumbnail": {
-        "kind": "yahoo-direct-article-og",
-        "ownerTitle": "「主人がとても喜んでました」ニトリの“1290円ステーキ皿”が好評 「鉄板に乗せるだけで一瞬でファミレスクオリティ!」「お店のように楽しめます」",
-        "articleUrl": "https://news.yahoo.co.jp/articles/4cd0d2b762d26fee1a7c62b9bcaef3c8cbfa5466",
-        "articleTitle": "「主人がとても喜んでました」ニトリの“1290円ステーキ皿”が好評 「鉄板に乗せるだけで一瞬でファミレスクオリティ!」「お店のように楽しめます」",
-        "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-10184193-it_nlab-000-1-view.jpg?exp=10800",
-        "width": 2200,
-        "height": 1650
-      }
-    },
-    {
-      "id": "auto-entertainment-blドラマ尽くしの2026年-原因は自分にある-one-n-only-龍宮城のメンバーも出演-青春から大人の恋までマンガ-小説原作7作品を振り返る-animeanime.jp/article/2026/12/27/106003.html",
-      "title": "BLドラマ尽くしの2026年、原因は自分にある。、ONE N' ONLY、龍宮城のメンバーも出演――青春から大人の恋までマンガ＆小説原作7作品を振り返る",
-      "summary": "",
-      "briefSummary": "",
-      "category": "entertainment",
-      "categories": [
-        "entertainment",
-        "manga",
-        "books",
-        "general"
-      ],
-      "categoryLabel": "エンタメ",
-      "categoryLabels": [
-        "エンタメ",
-        "漫画",
-        "本"
-      ],
-      "score": 75,
-      "posts": 1,
-      "metricLabel": "source",
-      "thumbnailUrl": "https://animeanime.jp/imgs/ogp_f/968376.jpg",
-      "publishedAt": "2026-12-27T03:15:02.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "13時間前",
-      "sourceName": "アニメ！アニメ！",
-      "sourceUrl": "https://animeanime.jp/article/2026/12/27/106003.html",
-      "hotReasons": [
-        "専門媒体や公式ソースが優先的に拾っています。"
-      ],
-      "sourceSignals": [
-        {
-          "sourceId": "animeanime",
-          "source": "アニメ！アニメ！",
-          "sourceName": "アニメ！アニメ！",
-          "sourceGroup": "anime",
-          "sourcePriority": 92,
-          "official": false,
-          "specialist": true,
-          "forPersonal": true,
-          "sourceTags": [
-            "anime",
-            "manga",
-            "voice-actor",
-            "movie"
-          ],
-          "title": "BLドラマ尽くしの2026年、原因は自分にある。、ONE N' ONLY、龍宮城のメンバーも出演――青春から大人の恋までマンガ＆小説原作7作品を振り返る",
-          "url": "https://animeanime.jp/article/2026/12/27/106003.html",
-          "canonicalUrl": "https://animeanime.jp/article/2026/12/27/106003.html",
-          "publishedAt": "2026-12-27T03:15:02.000Z",
-          "publishedLabel": "12/27 03:15",
-          "thumbnailUrl": "https://animeanime.jp/imgs/ogp_f/968376.jpg"
-        }
-      ],
-      "whatHappened": "BLドラマ尽くしの2026年、原因は自分にある",
-      "whyHot": "専門媒体や公式ソースが優先的に拾っています。",
-      "importantPoint": "後で追うべきかを短時間で判断する材料になります。",
-      "targetAudience": [
-        "漫画・アニメ好き"
-      ]
-    },
-    {
-      "id": "auto-manga-アオのハコ-第2期最終話-私の彼氏は-大会を終えた大喜のもとに駆け付ける千夏-それぞれの恋が動き出す-mantan-web.jp/article/20261223dog00m200068000a.html",
-      "title": "アオのハコ：第2期最終話「私の彼氏は」　大会を終えた大喜のもとに駆け付ける千夏　それぞれの恋が動き出す",
-      "summary": "「週刊少年ジャンプ」（集英社）で連載された三浦糀さんの人気マンガが原作のテレビアニメ「アオのハコ」の最終話となる第37話「私の彼氏は」が、TBS系で12月27日午後…",
-      "briefSummary": "「週刊少年ジャンプ」（集英社）で連載された三浦糀さんの人気マンガが原作のテレビアニメ「アオのハコ」の最終話となる第37話「私の彼氏は」が、TBS系で12月27日午後4時半から放送さ…",
-      "category": "manga",
-      "categories": [
-        "manga",
-        "anime",
-        "entertainment",
-        "general"
-      ],
-      "categoryLabel": "漫画",
-      "categoryLabels": [
-        "漫画",
-        "アニメ",
-        "エンタメ"
-      ],
-      "score": 74,
-      "posts": 1,
-      "metricLabel": "source",
-      "thumbnailUrl": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/12/23/20261223dog00m200068000a/001.jpg",
-      "publishedAt": "2026-12-27T03:11:00.000Z",
-      "capturedAt": "2026-12-27T16:57:02.224Z",
-      "time": "13時間前",
-      "sourceName": "MANTANWEB",
-      "sourceUrl": "https://mantan-web.jp/article/20261223dog00m200068000a.html",
-      "hotReasons": [
-        "専門媒体や公式ソースが優先的に拾っています。"
-      ],
-      "sourceSignals": [
-        {
-          "sourceId": "mantanweb",
-          "source": "MANTANWEB",
-          "sourceName": "MANTANWEB",
-          "sourceGroup": "anime",
-          "sourcePriority": 84,
-          "official": false,
-          "specialist": true,
-          "forPersonal": true,
-          "sourceTags": [
-            "anime",
-            "manga",
-            "entertainment"
-          ],
-          "title": "アオのハコ：第2期最終話「私の彼氏は」　大会を終えた大喜のもとに駆け付ける千夏　それぞれの恋が動き出す",
-          "url": "https://mantan-web.jp/article/20261223dog00m200068000a.html",
-          "canonicalUrl": "https://mantan-web.jp/article/20261223dog00m200068000a.html",
-          "publishedAt": "2026-12-27T03:11:00.000Z",
-          "publishedLabel": "12/27 03:11",
-          "thumbnailUrl": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/12/23/20261223dog00m200068000a/001.jpg"
-        }
-      ],
-      "whatHappened": "アオのハコ：第2期最終話「私の彼氏は」 大会を終えた大喜のもとに駆け付ける千夏 それぞれの恋…",
-      "whyHot": "専門媒体や公式ソースが優先的に拾っています。",
-      "importantPoint": "後で追うべきかを短時間で判断する材料になります。",
-      "targetAudience": [
-        "漫画・アニメ好き"
-      ]
     }
   ]
 }

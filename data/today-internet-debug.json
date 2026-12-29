@@ -1,40 +1,42 @@
 {
-  "generatedAt": "2026-12-29T02:57:34.032Z",
+  "generatedAt": "2026-12-29T10:49:14.230Z",
   "fallbackUsed": false,
-  "selectedClusterId": "today-cluster-12",
-  "selectedTitle": "【無料】映画『エイリアン』のステルスホラーゲーム『Alien: Isolation』がEpic Games Storeで無料配布中。プレイヤーの行動を学習して追跡してくるエイリアンから逃げ回る高評価作",
+  "selectedClusterId": "today-cluster-31",
+  "selectedTitle": "『マリア様がみてる』はオタクがこぞって読んでたラノベの偉大な作品のひとつだと思うのだが、なぜかラノベ史みたいなやつから抜け落ちている？→当時のコバルト文庫に関して貴重な証言が",
   "candidates": [
     {
-      "clusterId": "today-cluster-12",
-      "title": "【無料】映画『エイリアン』のステルスホラーゲーム『Alien: Isolation』がEpic Games Storeで無料配布中。プレイヤーの行動を学習して追跡してくるエイリアンから逃げ回る高評価作",
-      "category": "games",
+      "clusterId": "today-cluster-31",
+      "title": "『マリア様がみてる』はオタクがこぞって読んでたラノベの偉大な作品のひとつだと思うのだが、なぜかラノベ史みたいなやつから抜け落ちている？→当時のコバルト文庫に関して貴重な証言が",
+      "category": "anime",
       "categories": [
-        "games",
-        "entertainment",
+        "anime",
+        "sns",
         "net-culture",
+        "books",
         "general"
       ],
-      "buzzScore": 68.4,
-      "confidence": 0.48,
-      "articleCount": 3,
-      "sourceCount": 2,
-      "uniqueDomainCount": 2,
+      "buzzScore": 66.6,
+      "confidence": 0.42,
+      "articleCount": 2,
+      "sourceCount": 1,
+      "uniqueDomainCount": 1,
       "whyRanked": [
         "直近数時間で関連記事が増加",
-        "アーカイブ上でも近い話題が連続出現"
+        "既存トレンド指標でも反応が強い",
+        "海外SNSでも関連投稿が増加"
       ],
       "scoreBreakdown": {
-        "coverage": 5.4,
-        "sourceDiversity": 4.7,
-        "trend": 14.1,
-        "internetNativeBoost": 0,
-        "search": 5.4,
-        "social": 7.4,
-        "velocity": 8,
+        "coverage": 3.6,
+        "sourceDiversity": 2.3,
+        "trend": 17.4,
+        "internetNativeBoost": 8,
+        "search": 5.5,
+        "social": 8.4,
+        "velocity": 5.3,
         "freshness": 8.5,
-        "authority": 1,
-        "categoryBias": 14,
-        "penalty": 0
+        "authority": 1.5,
+        "categoryBias": 9,
+        "penalty": -3
       },
       "externalSignalStats": {
         "searchScore": 0,
@@ -44,12 +46,12 @@
       },
       "internalSignalStats": {
         "browseMatchCount": 1,
-        "archiveMatchCount": 2,
-        "repeatedAppearanceScore": 30,
-        "crossCategoryScore": 80,
-        "archiveHeatScore": 64,
-        "internalSearchScore": 41.9,
-        "internalSocialScore": 57.5
+        "archiveMatchCount": 1,
+        "repeatedAppearanceScore": 24,
+        "crossCategoryScore": 100,
+        "archiveHeatScore": 79,
+        "internalSearchScore": 43.3,
+        "internalSocialScore": 65.8
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",
@@ -58,8 +60,63 @@
       ]
     },
     {
-      "clusterId": "today-cluster-405",
-      "title": "仲良しの三男が体調不良に→大型犬を隔離したら……　驚きの行動に「すごいなぁ」「愛情があふれちゃってる」「感動します」",
+      "clusterId": "today-cluster-12",
+      "title": "凶乱令嬢ニア・リストン：テレビアニメ第2クールのPV公開　新キャラ声優に逢坂良太、笠間淳、伊瀬茉莉也、平川大輔",
+      "category": "anime",
+      "categories": [
+        "anime",
+        "entertainment",
+        "manga",
+        "books",
+        "general"
+      ],
+      "buzzScore": 63.6,
+      "confidence": 0.42,
+      "articleCount": 2,
+      "sourceCount": 1,
+      "uniqueDomainCount": 1,
+      "whyRanked": [
+        "直近数時間で関連記事が増加",
+        "既存トレンド指標でも反応が強い",
+        "海外SNSでも関連投稿が増加"
+      ],
+      "scoreBreakdown": {
+        "coverage": 3.6,
+        "sourceDiversity": 2.3,
+        "trend": 17.4,
+        "internetNativeBoost": 8,
+        "search": 5.5,
+        "social": 8.4,
+        "velocity": 5.3,
+        "freshness": 8.5,
+        "authority": 1.5,
+        "categoryBias": 6,
+        "penalty": -3
+      },
+      "externalSignalStats": {
+        "searchScore": 0,
+        "socialScore": 0,
+        "searchAvailable": false,
+        "socialAvailable": false
+      },
+      "internalSignalStats": {
+        "browseMatchCount": 1,
+        "archiveMatchCount": 1,
+        "repeatedAppearanceScore": 24,
+        "crossCategoryScore": 100,
+        "archiveHeatScore": 79,
+        "internalSearchScore": 43.3,
+        "internalSocialScore": 65.8
+      },
+      "externalSignalErrors": [
+        "search:http 429 Too Many Requests",
+        "reddit:http 403 Blocked",
+        "bluesky:http 403 Forbidden"
+      ]
+    },
+    {
+      "clusterId": "today-cluster-264",
+      "title": "「えっ、こんな顔だった？」「一瞬誰かと思った」沢尻エリカの最新姿に「さすがに驚いた」「あの頃より……」",
       "category": "entertainment",
       "categories": [
         "entertainment",
@@ -67,8 +124,8 @@
         "net-culture",
         "general"
       ],
-      "buzzScore": 64,
-      "confidence": 0.35,
+      "buzzScore": 63.2,
+      "confidence": 0.34,
       "articleCount": 1,
       "sourceCount": 1,
       "uniqueDomainCount": 1,
@@ -79,9 +136,9 @@
       "scoreBreakdown": {
         "coverage": 1.8,
         "sourceDiversity": 2.3,
-        "trend": 18,
+        "trend": 17.4,
         "internetNativeBoost": 8,
-        "search": 4.2,
+        "search": 4,
         "social": 6,
         "velocity": 2.7,
         "freshness": 8.5,
@@ -100,8 +157,8 @@
         "archiveMatchCount": 1,
         "repeatedAppearanceScore": 6,
         "crossCategoryScore": 80,
-        "archiveHeatScore": 82,
-        "internalSearchScore": 32.6,
+        "archiveHeatScore": 79,
+        "internalSearchScore": 31.6,
         "internalSocialScore": 46.7
       },
       "externalSignalErrors": [
@@ -111,17 +168,17 @@
       ]
     },
     {
-      "clusterId": "today-cluster-745",
-      "title": "SNSで問題指摘『SNKクロスオーバー』にSNK本体が声明「問題の解決に向けて取り組んでいる」―ゲーム公式は台詞やサウンドの不備を謝罪",
-      "category": "net-culture",
+      "clusterId": "today-cluster-489",
+      "title": "[ITmedia Mobile] フォルダブルスマホの宿命の「折り目」　付かなくなる日は来るのか？――2026年9月を振り返る",
+      "category": "tech",
       "categories": [
-        "net-culture",
-        "games",
+        "tech",
         "sns",
+        "net-culture",
         "general"
       ],
-      "buzzScore": 62,
-      "confidence": 0.33,
+      "buzzScore": 60.4,
+      "confidence": 0.32,
       "articleCount": 1,
       "sourceCount": 1,
       "uniqueDomainCount": 1,
@@ -131,12 +188,12 @@
       "scoreBreakdown": {
         "coverage": 1.8,
         "sourceDiversity": 2.3,
-        "trend": 21.3,
+        "trend": 18.5,
         "internetNativeBoost": 8,
-        "search": 4.7,
-        "social": 5.9,
+        "search": 4.3,
+        "social": 6,
         "velocity": 0,
-        "freshness": 5.5,
+        "freshness": 7,
         "authority": 1.5,
         "categoryBias": 14,
         "penalty": -3
@@ -150,11 +207,11 @@
       "internalSignalStats": {
         "browseMatchCount": 0,
         "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 4.2,
+        "repeatedAppearanceScore": 6,
         "crossCategoryScore": 80,
-        "archiveHeatScore": 97,
-        "internalSearchScore": 36.7,
-        "internalSocialScore": 45.9
+        "archiveHeatScore": 84,
+        "internalSearchScore": 33.3,
+        "internalSocialScore": 46.7
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",
@@ -163,92 +220,35 @@
       ]
     },
     {
-      "clusterId": "today-cluster-49",
-      "title": "米のキューバ攻撃に「国際法違反」相次ぐ　評価避けた高市首相",
-      "category": "politics",
+      "clusterId": "today-cluster-1322",
+      "title": "SNSで問題指摘『SNKクロスオーバー』にSNK本体が声明「問題の解決に向けて取り組んでいる」―ゲーム公式は台詞やサウンドの不備を謝罪",
+      "category": "net-culture",
       "categories": [
-        "politics",
-        "world",
-        "sns",
         "net-culture",
-        "general"
-      ],
-      "buzzScore": 61.3,
-      "confidence": 0.41,
-      "articleCount": 3,
-      "sourceCount": 2,
-      "uniqueDomainCount": 2,
-      "whyRanked": [
-        "既存トレンド指標でも反応が強い",
-        "海外SNSでも関連投稿が増加"
-      ],
-      "scoreBreakdown": {
-        "coverage": 5.4,
-        "sourceDiversity": 4.7,
-        "trend": 18.9,
-        "internetNativeBoost": 8,
-        "search": 5.8,
-        "social": 8.4,
-        "velocity": 0,
-        "freshness": 3.5,
-        "authority": 2.5,
-        "categoryBias": 4,
-        "penalty": 0
-      },
-      "externalSignalStats": {
-        "searchScore": 0,
-        "socialScore": 0,
-        "searchAvailable": false,
-        "socialAvailable": false
-      },
-      "internalSignalStats": {
-        "browseMatchCount": 1,
-        "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 24,
-        "crossCategoryScore": 100,
-        "archiveHeatScore": 86,
-        "internalSearchScore": 45.7,
-        "internalSocialScore": 65.8
-      },
-      "externalSignalErrors": [
-        "search:http 429 Too Many Requests",
-        "reddit:http 403 Blocked",
-        "bluesky:http 403 Forbidden"
-      ]
-    },
-    {
-      "clusterId": "today-cluster-157",
-      "title": "映画『我々は宇宙人』のNOTHING NEW、初のホラーゲーム『REACH 1000』発表　水の恐怖を描く",
-      "category": "games",
-      "categories": [
         "games",
-        "entertainment",
         "sns",
-        "net-culture",
-        "anime",
         "general"
       ],
-      "buzzScore": 60.7,
-      "confidence": 0.41,
-      "articleCount": 4,
-      "sourceCount": 2,
-      "uniqueDomainCount": 2,
+      "buzzScore": 58.8,
+      "confidence": 0.32,
+      "articleCount": 1,
+      "sourceCount": 1,
+      "uniqueDomainCount": 1,
       "whyRanked": [
-        "既存トレンド指標でも反応が強い",
-        "海外SNSでも関連投稿が増加"
+        "既存トレンド指標でも反応が強い"
       ],
       "scoreBreakdown": {
-        "coverage": 7.2,
-        "sourceDiversity": 4.7,
-        "trend": 15.6,
-        "internetNativeBoost": 0,
-        "search": 4.9,
-        "social": 8.3,
+        "coverage": 1.8,
+        "sourceDiversity": 2.3,
+        "trend": 20.5,
+        "internetNativeBoost": 8,
+        "search": 4.4,
+        "social": 5.8,
         "velocity": 0,
         "freshness": 3.5,
-        "authority": 2.5,
+        "authority": 1.5,
         "categoryBias": 14,
-        "penalty": 0
+        "penalty": -3
       },
       "externalSignalStats": {
         "searchScore": 0,
@@ -257,13 +257,13 @@
         "socialAvailable": false
       },
       "internalSignalStats": {
-        "browseMatchCount": 1,
+        "browseMatchCount": 0,
         "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 21,
-        "crossCategoryScore": 100,
-        "archiveHeatScore": 71,
-        "internalSearchScore": 38.5,
-        "internalSocialScore": 64.5
+        "repeatedAppearanceScore": 3,
+        "crossCategoryScore": 80,
+        "archiveHeatScore": 93,
+        "internalSearchScore": 34.5,
+        "internalSocialScore": 45.4
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",

@@ -1,27 +1,26 @@
 {
-  "generatedAt": "2026-12-29T10:49:14.230Z",
+  "generatedAt": "2026-12-29T18:47:20.192Z",
   "fallbackUsed": false,
-  "selectedClusterId": "today-cluster-31",
-  "selectedTitle": "『マリア様がみてる』はオタクがこぞって読んでたラノベの偉大な作品のひとつだと思うのだが、なぜかラノベ史みたいなやつから抜け落ちている？→当時のコバルト文庫に関して貴重な証言が",
+  "selectedClusterId": "today-cluster-24",
+  "selectedTitle": "「やはり新作は良いですよ。何せ好き放題できるから」―『戦刃アレスタ』家庭用版とエムツーのこれからを堀井直樹氏に訊く【インタビュー前編】",
   "candidates": [
     {
-      "clusterId": "today-cluster-31",
-      "title": "『マリア様がみてる』はオタクがこぞって読んでたラノベの偉大な作品のひとつだと思うのだが、なぜかラノベ史みたいなやつから抜け落ちている？→当時のコバルト文庫に関して貴重な証言が",
-      "category": "anime",
+      "clusterId": "today-cluster-24",
+      "title": "「やはり新作は良いですよ。何せ好き放題できるから」―『戦刃アレスタ』家庭用版とエムツーのこれからを堀井直樹氏に訊く【インタビュー前編】",
+      "category": "games",
       "categories": [
-        "anime",
+        "games",
+        "game-features",
         "sns",
         "net-culture",
-        "books",
         "general"
       ],
-      "buzzScore": 66.6,
-      "confidence": 0.42,
+      "buzzScore": 63,
+      "confidence": 0.35,
       "articleCount": 2,
       "sourceCount": 1,
       "uniqueDomainCount": 1,
       "whyRanked": [
-        "直近数時間で関連記事が増加",
         "既存トレンド指標でも反応が強い",
         "海外SNSでも関連投稿が増加"
       ],
@@ -30,12 +29,12 @@
         "sourceDiversity": 2.3,
         "trend": 17.4,
         "internetNativeBoost": 8,
-        "search": 5.5,
-        "social": 8.4,
-        "velocity": 5.3,
-        "freshness": 8.5,
+        "search": 5.4,
+        "social": 8.3,
+        "velocity": 0,
+        "freshness": 5.5,
         "authority": 1.5,
-        "categoryBias": 9,
+        "categoryBias": 14,
         "penalty": -3
       },
       "externalSignalStats": {
@@ -47,11 +46,11 @@
       "internalSignalStats": {
         "browseMatchCount": 1,
         "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 24,
+        "repeatedAppearanceScore": 22.2,
         "crossCategoryScore": 100,
         "archiveHeatScore": 79,
-        "internalSearchScore": 43.3,
-        "internalSocialScore": 65.8
+        "internalSearchScore": 42.1,
+        "internalSocialScore": 65
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",
@@ -60,35 +59,84 @@
       ]
     },
     {
-      "clusterId": "today-cluster-12",
-      "title": "凶乱令嬢ニア・リストン：テレビアニメ第2クールのPV公開　新キャラ声優に逢坂良太、笠間淳、伊瀬茉莉也、平川大輔",
+      "clusterId": "today-cluster-10",
+      "title": "アニメ『PUI PUI モルカー』シリーズ2作品の期間限定一挙配信がYouTubeにて12月30日0時よりスタート！2027年1月10日放送の特別エピソードに向けた復習にピッタリ",
       "category": "anime",
       "categories": [
         "anime",
-        "entertainment",
-        "manga",
-        "books",
+        "games",
+        "net-culture",
+        "general",
+        "entertainment"
+      ],
+      "buzzScore": 58,
+      "confidence": 0.39,
+      "articleCount": 3,
+      "sourceCount": 2,
+      "uniqueDomainCount": 2,
+      "whyRanked": [
+        "既存トレンド指標でも反応が強い"
+      ],
+      "scoreBreakdown": {
+        "coverage": 5.4,
+        "sourceDiversity": 4.7,
+        "trend": 14.3,
+        "internetNativeBoost": 0,
+        "search": 4.8,
+        "social": 6.9,
+        "velocity": 0,
+        "freshness": 7,
+        "authority": 1,
+        "categoryBias": 14,
+        "penalty": 0
+      },
+      "externalSignalStats": {
+        "searchScore": 0,
+        "socialScore": 0,
+        "searchAvailable": false,
+        "socialAvailable": false
+      },
+      "internalSignalStats": {
+        "browseMatchCount": 1,
+        "archiveMatchCount": 1,
+        "repeatedAppearanceScore": 22.2,
+        "crossCategoryScore": 80,
+        "archiveHeatScore": 65,
+        "internalSearchScore": 37.2,
+        "internalSocialScore": 54
+      },
+      "externalSignalErrors": [
+        "search:http 429 Too Many Requests",
+        "reddit:http 403 Blocked",
+        "bluesky:http 403 Forbidden"
+      ]
+    },
+    {
+      "clusterId": "today-cluster-2",
+      "title": "Nintendo Switch『デュアルオーブコレクション』正式発表、来年3月18日発売へ。「日本一ソフトウェア」が黎明期に手がけたRPG2作、令和に甦る",
+      "category": "games",
+      "categories": [
+        "games",
+        "tech",
         "general"
       ],
-      "buzzScore": 63.6,
-      "confidence": 0.42,
+      "buzzScore": 56.9,
+      "confidence": 0.38,
       "articleCount": 2,
       "sourceCount": 1,
       "uniqueDomainCount": 1,
       "whyRanked": [
-        "直近数時間で関連記事が増加",
-        "既存トレンド指標でも反応が強い",
-        "海外SNSでも関連投稿が増加"
+        "既存トレンド指標でも反応が強い"
       ],
       "scoreBreakdown": {
         "coverage": 3.6,
         "sourceDiversity": 2.3,
-        "trend": 17.4,
+        "trend": 19.8,
         "internetNativeBoost": 8,
-        "search": 5.5,
-        "social": 8.4,
-        "velocity": 5.3,
-        "freshness": 8.5,
+        "search": 6,
+        "social": 5.6,
+        "velocity": 0,
+        "freshness": 7,
         "authority": 1.5,
         "categoryBias": 6,
         "penalty": -3
@@ -103,10 +151,10 @@
         "browseMatchCount": 1,
         "archiveMatchCount": 1,
         "repeatedAppearanceScore": 24,
-        "crossCategoryScore": 100,
-        "archiveHeatScore": 79,
-        "internalSearchScore": 43.3,
-        "internalSocialScore": 65.8
+        "crossCategoryScore": 60,
+        "archiveHeatScore": 90,
+        "internalSearchScore": 47.1,
+        "internalSocialScore": 43.8
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",
@@ -115,8 +163,8 @@
       ]
     },
     {
-      "clusterId": "today-cluster-264",
-      "title": "「えっ、こんな顔だった？」「一瞬誰かと思った」沢尻エリカの最新姿に「さすがに驚いた」「あの頃より……」",
+      "clusterId": "today-cluster-1232",
+      "title": "仲良しの三男が体調不良に→大型犬を隔離したら……　驚きの行動に「すごいなぁ」「愛情があふれちゃってる」「感動します」",
       "category": "entertainment",
       "categories": [
         "entertainment",
@@ -124,61 +172,8 @@
         "net-culture",
         "general"
       ],
-      "buzzScore": 63.2,
-      "confidence": 0.34,
-      "articleCount": 1,
-      "sourceCount": 1,
-      "uniqueDomainCount": 1,
-      "whyRanked": [
-        "直近数時間で関連記事が増加",
-        "既存トレンド指標でも反応が強い"
-      ],
-      "scoreBreakdown": {
-        "coverage": 1.8,
-        "sourceDiversity": 2.3,
-        "trend": 17.4,
-        "internetNativeBoost": 8,
-        "search": 4,
-        "social": 6,
-        "velocity": 2.7,
-        "freshness": 8.5,
-        "authority": 1.5,
-        "categoryBias": 14,
-        "penalty": -3
-      },
-      "externalSignalStats": {
-        "searchScore": 0,
-        "socialScore": 0,
-        "searchAvailable": false,
-        "socialAvailable": false
-      },
-      "internalSignalStats": {
-        "browseMatchCount": 0,
-        "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 6,
-        "crossCategoryScore": 80,
-        "archiveHeatScore": 79,
-        "internalSearchScore": 31.6,
-        "internalSocialScore": 46.7
-      },
-      "externalSignalErrors": [
-        "search:http 429 Too Many Requests",
-        "reddit:http 403 Blocked",
-        "bluesky:http 403 Forbidden"
-      ]
-    },
-    {
-      "clusterId": "today-cluster-489",
-      "title": "[ITmedia Mobile] フォルダブルスマホの宿命の「折り目」　付かなくなる日は来るのか？――2026年9月を振り返る",
-      "category": "tech",
-      "categories": [
-        "tech",
-        "sns",
-        "net-culture",
-        "general"
-      ],
-      "buzzScore": 60.4,
-      "confidence": 0.32,
+      "buzzScore": 55.9,
+      "confidence": 0.29,
       "articleCount": 1,
       "sourceCount": 1,
       "uniqueDomainCount": 1,
@@ -188,61 +183,9 @@
       "scoreBreakdown": {
         "coverage": 1.8,
         "sourceDiversity": 2.3,
-        "trend": 18.5,
+        "trend": 18,
         "internetNativeBoost": 8,
-        "search": 4.3,
-        "social": 6,
-        "velocity": 0,
-        "freshness": 7,
-        "authority": 1.5,
-        "categoryBias": 14,
-        "penalty": -3
-      },
-      "externalSignalStats": {
-        "searchScore": 0,
-        "socialScore": 0,
-        "searchAvailable": false,
-        "socialAvailable": false
-      },
-      "internalSignalStats": {
-        "browseMatchCount": 0,
-        "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 6,
-        "crossCategoryScore": 80,
-        "archiveHeatScore": 84,
-        "internalSearchScore": 33.3,
-        "internalSocialScore": 46.7
-      },
-      "externalSignalErrors": [
-        "search:http 429 Too Many Requests",
-        "reddit:http 403 Blocked",
-        "bluesky:http 403 Forbidden"
-      ]
-    },
-    {
-      "clusterId": "today-cluster-1322",
-      "title": "SNSで問題指摘『SNKクロスオーバー』にSNK本体が声明「問題の解決に向けて取り組んでいる」―ゲーム公式は台詞やサウンドの不備を謝罪",
-      "category": "net-culture",
-      "categories": [
-        "net-culture",
-        "games",
-        "sns",
-        "general"
-      ],
-      "buzzScore": 58.8,
-      "confidence": 0.32,
-      "articleCount": 1,
-      "sourceCount": 1,
-      "uniqueDomainCount": 1,
-      "whyRanked": [
-        "既存トレンド指標でも反応が強い"
-      ],
-      "scoreBreakdown": {
-        "coverage": 1.8,
-        "sourceDiversity": 2.3,
-        "trend": 20.5,
-        "internetNativeBoost": 8,
-        "search": 4.4,
+        "search": 3.9,
         "social": 5.8,
         "velocity": 0,
         "freshness": 3.5,
@@ -261,8 +204,60 @@
         "archiveMatchCount": 1,
         "repeatedAppearanceScore": 3,
         "crossCategoryScore": 80,
-        "archiveHeatScore": 93,
-        "internalSearchScore": 34.5,
+        "archiveHeatScore": 82,
+        "internalSearchScore": 30.7,
+        "internalSocialScore": 45.4
+      },
+      "externalSignalErrors": [
+        "search:http 429 Too Many Requests",
+        "reddit:http 403 Blocked",
+        "bluesky:http 403 Forbidden"
+      ]
+    },
+    {
+      "clusterId": "today-cluster-1760",
+      "title": "日本最古の「有志日本語化」って何だろう？調べてみたら、38年前のゲームにたどり着いた",
+      "category": "games",
+      "categories": [
+        "games",
+        "sns",
+        "net-culture",
+        "general"
+      ],
+      "buzzScore": 55.2,
+      "confidence": 0.34,
+      "articleCount": 2,
+      "sourceCount": 2,
+      "uniqueDomainCount": 2,
+      "whyRanked": [
+        "既存トレンド指標でも反応が強い"
+      ],
+      "scoreBreakdown": {
+        "coverage": 3.6,
+        "sourceDiversity": 4.7,
+        "trend": 17.4,
+        "internetNativeBoost": 8,
+        "search": 3.8,
+        "social": 5.8,
+        "velocity": 0,
+        "freshness": 1.5,
+        "authority": 2.5,
+        "categoryBias": 14,
+        "penalty": -6
+      },
+      "externalSignalStats": {
+        "searchScore": 0,
+        "socialScore": 0,
+        "searchAvailable": false,
+        "socialAvailable": false
+      },
+      "internalSignalStats": {
+        "browseMatchCount": 0,
+        "archiveMatchCount": 1,
+        "repeatedAppearanceScore": 3,
+        "crossCategoryScore": 80,
+        "archiveHeatScore": 79,
+        "internalSearchScore": 29.6,
         "internalSocialScore": 45.4
       },
       "externalSignalErrors": [

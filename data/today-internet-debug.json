@@ -1,40 +1,43 @@
 {
-  "generatedAt": "2026-12-30T00:27:41.697Z",
+  "generatedAt": "2026-12-30T07:11:39.321Z",
   "fallbackUsed": false,
-  "selectedClusterId": "today-cluster-18",
-  "selectedTitle": "Google、AI「ジェミニ」のコードがサイバー攻撃で流出　FBIは捜査",
+  "selectedClusterId": "today-cluster-5",
+  "selectedTitle": "AI生成された103分の『鬼滅の刃』非公式アニメ、ソニーの著作権申し立てで削除",
   "candidates": [
     {
-      "clusterId": "today-cluster-18",
-      "title": "Google、AI「ジェミニ」のコードがサイバー攻撃で流出　FBIは捜査",
-      "category": "tech",
+      "clusterId": "today-cluster-5",
+      "title": "AI生成された103分の『鬼滅の刃』非公式アニメ、ソニーの著作権申し立てで削除",
+      "category": "sns",
       "categories": [
-        "tech",
-        "business",
         "sns",
+        "anime",
+        "entertainment",
         "net-culture",
+        "tech",
+        "manga",
         "general"
       ],
-      "buzzScore": 58.5,
-      "confidence": 0.35,
+      "buzzScore": 80.1,
+      "confidence": 0.49,
       "articleCount": 2,
       "sourceCount": 1,
       "uniqueDomainCount": 1,
       "whyRanked": [
+        "直近数時間で関連記事が増加",
         "既存トレンド指標でも反応が強い",
         "海外SNSでも関連投稿が増加"
       ],
       "scoreBreakdown": {
         "coverage": 3.6,
         "sourceDiversity": 2.3,
-        "trend": 17.6,
+        "trend": 20.7,
         "internetNativeBoost": 8,
-        "search": 5.6,
+        "search": 6.2,
         "social": 8.4,
-        "velocity": 0,
-        "freshness": 5.5,
+        "velocity": 8.3,
+        "freshness": 10,
         "authority": 1.5,
-        "categoryBias": 9,
+        "categoryBias": 14,
         "penalty": -3
       },
       "externalSignalStats": {
@@ -48,8 +51,8 @@
         "archiveMatchCount": 1,
         "repeatedAppearanceScore": 24,
         "crossCategoryScore": 100,
-        "archiveHeatScore": 80,
-        "internalSearchScore": 43.6,
+        "archiveHeatScore": 94,
+        "internalSearchScore": 48.5,
         "internalSocialScore": 65.8
       },
       "externalSignalErrors": [
@@ -59,18 +62,125 @@
       ]
     },
     {
-      "clusterId": "today-cluster-17",
-      "title": "北朝鮮IT技術者、AIで身分偽り帯広企業に潜入　核開発の外貨稼ぎか",
-      "category": "business",
+      "clusterId": "today-cluster-11",
+      "title": "星街すいせい擁する「NERD」初の音楽フェスに原口沙輔、SUSHIBOYS、トゲナシトゲアリら",
+      "category": "entertainment",
       "categories": [
-        "business",
-        "tech",
+        "entertainment",
         "sns",
         "net-culture",
         "general"
       ],
-      "buzzScore": 56.6,
-      "confidence": 0.39,
+      "buzzScore": 70.5,
+      "confidence": 0.42,
+      "articleCount": 2,
+      "sourceCount": 1,
+      "uniqueDomainCount": 1,
+      "whyRanked": [
+        "直近数時間で関連記事が増加",
+        "既存トレンド指標でも反応が強い"
+      ],
+      "scoreBreakdown": {
+        "coverage": 3.6,
+        "sourceDiversity": 2.3,
+        "trend": 17.6,
+        "internetNativeBoost": 8,
+        "search": 5.6,
+        "social": 7,
+        "velocity": 5.3,
+        "freshness": 8.5,
+        "authority": 1.5,
+        "categoryBias": 14,
+        "penalty": -3
+      },
+      "externalSignalStats": {
+        "searchScore": 0,
+        "socialScore": 0,
+        "searchAvailable": false,
+        "socialAvailable": false
+      },
+      "internalSignalStats": {
+        "browseMatchCount": 1,
+        "archiveMatchCount": 1,
+        "repeatedAppearanceScore": 24,
+        "crossCategoryScore": 80,
+        "archiveHeatScore": 80,
+        "internalSearchScore": 43.6,
+        "internalSocialScore": 54.8
+      },
+      "externalSignalErrors": [
+        "search:http 429 Too Many Requests",
+        "reddit:http 403 Blocked",
+        "bluesky:http 403 Forbidden"
+      ]
+    },
+    {
+      "clusterId": "today-cluster-155",
+      "title": "『GTA6』のカル役、実は「ディスプレイクラッシャー」の人だった。モニターを殴って突き破る有名ネットミームの俳優が出演していたことに再び注目",
+      "category": "games",
+      "categories": [
+        "games",
+        "entertainment",
+        "net-culture",
+        "general"
+      ],
+      "buzzScore": 67.5,
+      "confidence": 0.38,
+      "articleCount": 1,
+      "sourceCount": 1,
+      "uniqueDomainCount": 1,
+      "whyRanked": [
+        "直近数時間で関連記事が増加",
+        "既存トレンド指標でも反応が強い"
+      ],
+      "scoreBreakdown": {
+        "coverage": 1.8,
+        "sourceDiversity": 2.3,
+        "trend": 18.5,
+        "internetNativeBoost": 8,
+        "search": 4.3,
+        "social": 6,
+        "velocity": 4.2,
+        "freshness": 10,
+        "authority": 1.5,
+        "categoryBias": 14,
+        "penalty": -3
+      },
+      "externalSignalStats": {
+        "searchScore": 0,
+        "socialScore": 0,
+        "searchAvailable": false,
+        "socialAvailable": false
+      },
+      "internalSignalStats": {
+        "browseMatchCount": 0,
+        "archiveMatchCount": 1,
+        "repeatedAppearanceScore": 6,
+        "crossCategoryScore": 80,
+        "archiveHeatScore": 84,
+        "internalSearchScore": 33.3,
+        "internalSocialScore": 46.7
+      },
+      "externalSignalErrors": [
+        "search:http 429 Too Many Requests",
+        "reddit:http 403 Blocked",
+        "bluesky:http 403 Forbidden"
+      ]
+    },
+    {
+      "clusterId": "today-cluster-72",
+      "title": "高市首相、冬休みは公邸で「ＶＩＶＡＮＴ」三昧？…キューバ情勢や日韓シャトル外交準備で短い休息か",
+      "category": "politics",
+      "categories": [
+        "politics",
+        "sns",
+        "net-culture",
+        "world",
+        "entertainment",
+        "general"
+      ],
+      "buzzScore": 66.8,
+      "confidence": 0.41,
       "articleCount": 3,
       "sourceCount": 2,
       "uniqueDomainCount": 2,
@@ -81,10 +191,10 @@
       "scoreBreakdown": {
         "coverage": 5.4,
         "sourceDiversity": 4.7,
-        "trend": 15.8,
-        "internetNativeBoost": 0,
-        "search": 5.2,
-        "social": 8.4,
+        "trend": 18,
+        "internetNativeBoost": 8,
+        "search": 5.4,
+        "social": 8.3,
         "velocity": 0,
         "freshness": 5.5,
         "authority": 2.5,
@@ -100,117 +210,11 @@
       "internalSignalStats": {
         "browseMatchCount": 1,
         "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 24,
-        "crossCategoryScore": 100,
-        "archiveHeatScore": 72,
-        "internalSearchScore": 40.8,
-        "internalSocialScore": 65.8
-      },
-      "externalSignalErrors": [
-        "search:http 429 Too Many Requests",
-        "reddit:http 403 Blocked",
-        "bluesky:http 403 Forbidden"
-      ]
-    },
-    {
-      "clusterId": "today-cluster-691",
-      "title": "「やはり新作は良いですよ。何せ好き放題できるから」―『戦刃アレスタ』家庭用版とエムツーのこれからを堀井直樹氏に訊く【インタビュー前編】",
-      "category": "games",
-      "categories": [
-        "games",
-        "game-features",
-        "sns",
-        "net-culture",
-        "general"
-      ],
-      "buzzScore": 56.5,
-      "confidence": 0.29,
-      "articleCount": 1,
-      "sourceCount": 1,
-      "uniqueDomainCount": 1,
-      "whyRanked": [
-        "既存トレンド指標でも反応が強い"
-      ],
-      "scoreBreakdown": {
-        "coverage": 1.8,
-        "sourceDiversity": 2.3,
-        "trend": 17.4,
-        "internetNativeBoost": 8,
-        "search": 3.8,
-        "social": 7.2,
-        "velocity": 0,
-        "freshness": 3.5,
-        "authority": 1.5,
-        "categoryBias": 14,
-        "penalty": -3
-      },
-      "externalSignalStats": {
-        "searchScore": 0,
-        "socialScore": 0,
-        "searchAvailable": false,
-        "socialAvailable": false
-      },
-      "internalSignalStats": {
-        "browseMatchCount": 0,
-        "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 3,
-        "crossCategoryScore": 100,
-        "archiveHeatScore": 79,
-        "internalSearchScore": 29.6,
-        "internalSocialScore": 56.4
-      },
-      "externalSignalErrors": [
-        "search:http 429 Too Many Requests",
-        "reddit:http 403 Blocked",
-        "bluesky:http 403 Forbidden"
-      ]
-    },
-    {
-      "clusterId": "today-cluster-27",
-      "title": "アニメ『PUI PUI モルカー』シリーズ2作品の期間限定一挙配信がYouTubeにて12月30日0時よりスタート！2027年1月10日放送の特別エピソードに向けた復習にピッタリ",
-      "category": "anime",
-      "categories": [
-        "anime",
-        "games",
-        "net-culture",
-        "general",
-        "entertainment"
-      ],
-      "buzzScore": 55.3,
-      "confidence": 0.38,
-      "articleCount": 3,
-      "sourceCount": 2,
-      "uniqueDomainCount": 2,
-      "whyRanked": [
-        "複数の話題候補の中で最も総合スコアが高い"
-      ],
-      "scoreBreakdown": {
-        "coverage": 5.4,
-        "sourceDiversity": 4.7,
-        "trend": 13.4,
-        "internetNativeBoost": 0,
-        "search": 4.5,
-        "social": 6.8,
-        "velocity": 0,
-        "freshness": 5.5,
-        "authority": 1,
-        "categoryBias": 14,
-        "penalty": 0
-      },
-      "externalSignalStats": {
-        "searchScore": 0,
-        "socialScore": 0,
-        "searchAvailable": false,
-        "socialAvailable": false
-      },
-      "internalSignalStats": {
-        "browseMatchCount": 1,
-        "archiveMatchCount": 1,
         "repeatedAppearanceScore": 21,
-        "crossCategoryScore": 80,
-        "archiveHeatScore": 61,
-        "internalSearchScore": 35,
-        "internalSocialScore": 53.5
+        "crossCategoryScore": 100,
+        "archiveHeatScore": 82,
+        "internalSearchScore": 42.4,
+        "internalSocialScore": 64.5
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",
@@ -219,16 +223,16 @@
       ]
     },
     {
-      "clusterId": "today-cluster-19",
-      "title": "Nintendo Switch『デュアルオーブコレクション』正式発表、来年3月18日発売へ。「日本一ソフトウェア」が黎明期に手がけたRPG2作、令和に甦る",
+      "clusterId": "today-cluster-3",
+      "title": "荒れ果てた病院を探索するサバイバルホラー『LATENT – Fragment 01』Steamにてリリース。ビジュアルがよすぎる",
       "category": "games",
       "categories": [
         "games",
-        "tech",
+        "net-culture",
         "general"
       ],
-      "buzzScore": 52.5,
-      "confidence": 0.35,
+      "buzzScore": 66.7,
+      "confidence": 0.39,
       "articleCount": 2,
       "sourceCount": 1,
       "uniqueDomainCount": 1,
@@ -238,14 +242,14 @@
       "scoreBreakdown": {
         "coverage": 3.6,
         "sourceDiversity": 2.3,
-        "trend": 17.6,
+        "trend": 21.3,
         "internetNativeBoost": 8,
-        "search": 5.4,
-        "social": 5.5,
+        "search": 6.3,
+        "social": 5.6,
         "velocity": 0,
-        "freshness": 5.5,
+        "freshness": 7,
         "authority": 1.5,
-        "categoryBias": 6,
+        "categoryBias": 14,
         "penalty": -3
       },
       "externalSignalStats": {
@@ -257,11 +261,11 @@
       "internalSignalStats": {
         "browseMatchCount": 1,
         "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 22.2,
+        "repeatedAppearanceScore": 24,
         "crossCategoryScore": 60,
-        "archiveHeatScore": 80,
-        "internalSearchScore": 42.4,
-        "internalSocialScore": 43
+        "archiveHeatScore": 97,
+        "internalSearchScore": 49.6,
+        "internalSocialScore": 43.8
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",

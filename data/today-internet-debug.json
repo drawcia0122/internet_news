@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-31T17:32:44.253Z",
+  "generatedAt": "2026-12-31T22:54:00.776Z",
   "fallbackUsed": false,
-  "selectedClusterId": "today-cluster-9",
-  "selectedTitle": "サカナクション：紅白の時代劇セットに登場した俳優が話題　トレンド入り",
+  "selectedClusterId": "today-cluster-2",
+  "selectedTitle": "Netflix映画『シティーハンター2』4月に配信決定　脚本の完成度に鈴木亮平「正直ビビりました」",
   "candidates": [
     {
-      "clusterId": "today-cluster-9",
-      "title": "サカナクション：紅白の時代劇セットに登場した俳優が話題　トレンド入り",
+      "clusterId": "today-cluster-2",
+      "title": "Netflix映画『シティーハンター2』4月に配信決定　脚本の完成度に鈴木亮平「正直ビビりました」",
       "category": "entertainment",
       "categories": [
         "entertainment",
-        "manga",
         "sns",
+        "net-culture",
         "general"
       ],
-      "buzzScore": 74.7,
-      "confidence": 0.46,
+      "buzzScore": 75.5,
+      "confidence": 0.47,
       "articleCount": 2,
       "sourceCount": 1,
       "uniqueDomainCount": 1,
@@ -26,12 +26,12 @@
       "scoreBreakdown": {
         "coverage": 3.6,
         "sourceDiversity": 2.3,
-        "trend": 21.1,
+        "trend": 18,
         "internetNativeBoost": 8,
-        "search": 6.3,
+        "search": 5.7,
         "social": 7,
-        "velocity": 5.3,
-        "freshness": 8.5,
+        "velocity": 8.3,
+        "freshness": 10,
         "authority": 1.5,
         "categoryBias": 14,
         "penalty": -3
@@ -47,8 +47,8 @@
         "archiveMatchCount": 1,
         "repeatedAppearanceScore": 24,
         "crossCategoryScore": 80,
-        "archiveHeatScore": 96,
-        "internalSearchScore": 49.2,
+        "archiveHeatScore": 82,
+        "internalSearchScore": 44.3,
         "internalSocialScore": 54.8
       },
       "externalSignalErrors": [
@@ -58,90 +58,37 @@
       ]
     },
     {
-      "clusterId": "today-cluster-2",
-      "title": "『ゲームセンターCX』関連書籍4冊が初の電子書籍化。有野課長のインタビュー集も電子版共通特典として収録",
-      "category": "games",
-      "categories": [
-        "games",
-        "game-features",
-        "net-culture",
-        "books",
-        "general",
-        "entertainment"
-      ],
-      "buzzScore": 66.8,
-      "confidence": 0.47,
-      "articleCount": 3,
-      "sourceCount": 2,
-      "uniqueDomainCount": 2,
-      "whyRanked": [
-        "直近数時間で関連記事が増加",
-        "海外SNSでも関連投稿が増加"
-      ],
-      "scoreBreakdown": {
-        "coverage": 5.4,
-        "sourceDiversity": 4.7,
-        "trend": 12.3,
-        "internetNativeBoost": 0,
-        "search": 4.5,
-        "social": 8.4,
-        "velocity": 8,
-        "freshness": 8.5,
-        "authority": 1,
-        "categoryBias": 14,
-        "penalty": 0
-      },
-      "externalSignalStats": {
-        "searchScore": 0,
-        "socialScore": 0,
-        "searchAvailable": false,
-        "socialAvailable": false
-      },
-      "internalSignalStats": {
-        "browseMatchCount": 1,
-        "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 24,
-        "crossCategoryScore": 100,
-        "archiveHeatScore": 56,
-        "internalSearchScore": 35.2,
-        "internalSocialScore": 65.8
-      },
-      "externalSignalErrors": [
-        "search:http 429 Too Many Requests",
-        "reddit:http 403 Blocked",
-        "bluesky:http 403 Forbidden"
-      ]
-    },
-    {
-      "clusterId": "today-cluster-1297",
-      "title": "【AIこんな感じで使ってます】 駅に着くたびAIが反応する。MuseとHermes Agentを常駐させた毎日",
+      "clusterId": "today-cluster-167",
+      "title": "昔実家で飼っていた猫をAIに「人間にして」と頼んだら……「お貴族さまー！」「イケオジすぎ」",
       "category": "tech",
       "categories": [
         "tech",
+        "entertainment",
         "sns",
         "net-culture",
         "general"
       ],
-      "buzzScore": 64,
-      "confidence": 0.35,
-      "articleCount": 2,
-      "sourceCount": 2,
-      "uniqueDomainCount": 2,
+      "buzzScore": 72.9,
+      "confidence": 0.41,
+      "articleCount": 1,
+      "sourceCount": 1,
+      "uniqueDomainCount": 1,
       "whyRanked": [
+        "直近数時間で関連記事が増加",
         "既存トレンド指標でも反応が強い"
       ],
       "scoreBreakdown": {
-        "coverage": 3.6,
-        "sourceDiversity": 4.7,
-        "trend": 18,
+        "coverage": 1.8,
+        "sourceDiversity": 2.3,
+        "trend": 21.8,
         "internetNativeBoost": 8,
-        "search": 3.9,
-        "social": 5.8,
-        "velocity": 0,
-        "freshness": 3.5,
-        "authority": 2.5,
+        "search": 4.9,
+        "social": 7.4,
+        "velocity": 4.2,
+        "freshness": 10,
+        "authority": 1.5,
         "categoryBias": 14,
-        "penalty": 0
+        "penalty": -3
       },
       "externalSignalStats": {
         "searchScore": 0,
@@ -152,11 +99,11 @@
       "internalSignalStats": {
         "browseMatchCount": 0,
         "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 3,
-        "crossCategoryScore": 80,
-        "archiveHeatScore": 82,
-        "internalSearchScore": 30.7,
-        "internalSocialScore": 45.4
+        "repeatedAppearanceScore": 6,
+        "crossCategoryScore": 100,
+        "archiveHeatScore": 99,
+        "internalSearchScore": 38.6,
+        "internalSocialScore": 57.7
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",
@@ -165,17 +112,17 @@
       ]
     },
     {
-      "clusterId": "today-cluster-77",
-      "title": "大人気女性向けノベルゲーム『古書店街の橋姫』と『大穢』の舞台化が決定！『古書店街の橋姫』は2028年1月に上演予定",
-      "category": "games",
+      "clusterId": "today-cluster-30",
+      "title": "サカナクション：紅白の時代劇セットに登場した俳優が話題　トレンド入り",
+      "category": "entertainment",
       "categories": [
-        "games",
-        "books",
-        "net-culture",
+        "entertainment",
+        "manga",
+        "sns",
         "general"
       ],
-      "buzzScore": 63.2,
-      "confidence": 0.37,
+      "buzzScore": 65.1,
+      "confidence": 0.38,
       "articleCount": 2,
       "sourceCount": 1,
       "uniqueDomainCount": 1,
@@ -185,12 +132,12 @@
       "scoreBreakdown": {
         "coverage": 3.6,
         "sourceDiversity": 2.3,
-        "trend": 20.5,
+        "trend": 20.2,
         "internetNativeBoost": 8,
-        "search": 5.9,
-        "social": 6.8,
+        "search": 6,
+        "social": 6.9,
         "velocity": 0,
-        "freshness": 3.5,
+        "freshness": 5.5,
         "authority": 1.5,
         "categoryBias": 14,
         "penalty": -3
@@ -204,11 +151,11 @@
       "internalSignalStats": {
         "browseMatchCount": 1,
         "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 21,
+        "repeatedAppearanceScore": 22.2,
         "crossCategoryScore": 80,
-        "archiveHeatScore": 93,
-        "internalSearchScore": 46.2,
-        "internalSocialScore": 53.5
+        "archiveHeatScore": 92,
+        "internalSearchScore": 46.6,
+        "internalSocialScore": 54
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",
@@ -217,34 +164,88 @@
       ]
     },
     {
-      "clusterId": "today-cluster-76",
-      "title": "ピーナッツくん、VTuberの転生に切り込む楽曲「輪廻 Remix」発表　ksonら4名を“召喚”",
+      "clusterId": "today-cluster-215",
+      "title": "【紅白】ちいかわSPステージ、記念イラストにSNS騒然「ちょっと！よく見たら」「映画を見た人、全員震えるぞこれ」「みんな気が付いた？」",
       "category": "entertainment",
       "categories": [
         "entertainment",
+        "net-culture",
+        "sns",
+        "general"
+      ],
+      "buzzScore": 63.7,
+      "confidence": 0.35,
+      "articleCount": 1,
+      "sourceCount": 1,
+      "uniqueDomainCount": 1,
+      "whyRanked": [
+        "直近数時間で関連記事が増加",
+        "既存トレンド指標でも反応が強い"
+      ],
+      "scoreBreakdown": {
+        "coverage": 1.8,
+        "sourceDiversity": 2.3,
+        "trend": 17.8,
+        "internetNativeBoost": 8,
+        "search": 4.1,
+        "social": 6,
+        "velocity": 2.7,
+        "freshness": 8.5,
+        "authority": 1.5,
+        "categoryBias": 14,
+        "penalty": -3
+      },
+      "externalSignalStats": {
+        "searchScore": 0,
+        "socialScore": 0,
+        "searchAvailable": false,
+        "socialAvailable": false
+      },
+      "internalSignalStats": {
+        "browseMatchCount": 0,
+        "archiveMatchCount": 1,
+        "repeatedAppearanceScore": 6,
+        "crossCategoryScore": 80,
+        "archiveHeatScore": 81,
+        "internalSearchScore": 32.3,
+        "internalSocialScore": 46.7
+      },
+      "externalSignalErrors": [
+        "search:http 429 Too Many Requests",
+        "reddit:http 403 Blocked",
+        "bluesky:http 403 Forbidden"
+      ]
+    },
+    {
+      "clusterId": "today-cluster-7",
+      "title": "【独自】「私的訓練」逮捕の陸自ＯＢ、隊員ら５０人グループ化…７年前から活動・「駐屯地で訓練」証言も",
+      "category": "crime",
+      "categories": [
+        "crime",
         "sns",
         "net-culture",
         "general"
       ],
-      "buzzScore": 60,
-      "confidence": 0.34,
+      "buzzScore": 63.6,
+      "confidence": 0.45,
       "articleCount": 2,
       "sourceCount": 1,
       "uniqueDomainCount": 1,
       "whyRanked": [
+        "直近数時間で関連記事が増加",
         "既存トレンド指標でも反応が強い"
       ],
       "scoreBreakdown": {
         "coverage": 3.6,
         "sourceDiversity": 2.3,
-        "trend": 17.8,
+        "trend": 20.2,
         "internetNativeBoost": 8,
-        "search": 5.4,
-        "social": 6.8,
-        "velocity": 0,
-        "freshness": 3.5,
+        "search": 6.1,
+        "social": 7,
+        "velocity": 5.3,
+        "freshness": 8.5,
         "authority": 1.5,
-        "categoryBias": 14,
+        "categoryBias": 4,
         "penalty": -3
       },
       "externalSignalStats": {
@@ -256,11 +257,11 @@
       "internalSignalStats": {
         "browseMatchCount": 1,
         "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 21,
+        "repeatedAppearanceScore": 24,
         "crossCategoryScore": 80,
-        "archiveHeatScore": 81,
-        "internalSearchScore": 42,
-        "internalSocialScore": 53.5
+        "archiveHeatScore": 92,
+        "internalSearchScore": 47.8,
+        "internalSocialScore": 54.8
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",

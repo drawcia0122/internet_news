@@ -1,38 +1,37 @@
 {
-  "generatedAt": "2026-12-30T21:18:53.513Z",
+  "generatedAt": "2026-12-31T01:57:37.521Z",
   "fallbackUsed": false,
-  "selectedClusterId": "today-cluster-65",
-  "selectedTitle": "日本レコード大賞：「ギャップすごすぎ」「本当に圧巻」　見事な歌唱力見せた“ももきゅん”にSNS騒然",
+  "selectedClusterId": "today-cluster-266",
+  "selectedTitle": "ピカチュウが紅白で異例「通訳」付き会見　今年の漢字は？　サトシ役の松本梨香さんも反応",
   "candidates": [
     {
-      "clusterId": "today-cluster-65",
-      "title": "日本レコード大賞：「ギャップすごすぎ」「本当に圧巻」　見事な歌唱力見せた“ももきゅん”にSNS騒然",
+      "clusterId": "today-cluster-266",
+      "title": "ピカチュウが紅白で異例「通訳」付き会見　今年の漢字は？　サトシ役の松本梨香さんも反応",
       "category": "entertainment",
       "categories": [
         "entertainment",
-        "manga",
         "sns",
         "net-culture",
         "general"
       ],
-      "buzzScore": 64.9,
-      "confidence": 0.36,
-      "articleCount": 2,
+      "buzzScore": 64.5,
+      "confidence": 0.35,
+      "articleCount": 1,
       "sourceCount": 1,
       "uniqueDomainCount": 1,
       "whyRanked": [
-        "既存トレンド指標でも反応が強い",
-        "海外SNSでも関連投稿が増加"
+        "直近数時間で関連記事が増加",
+        "既存トレンド指標でも反応が強い"
       ],
       "scoreBreakdown": {
-        "coverage": 3.6,
+        "coverage": 1.8,
         "sourceDiversity": 2.3,
-        "trend": 18.9,
+        "trend": 18.5,
         "internetNativeBoost": 8,
-        "search": 5.7,
-        "social": 8.3,
-        "velocity": 0,
-        "freshness": 5.5,
+        "search": 4.3,
+        "social": 6,
+        "velocity": 2.7,
+        "freshness": 8.5,
         "authority": 1.5,
         "categoryBias": 14,
         "penalty": -3
@@ -44,13 +43,13 @@
         "socialAvailable": false
       },
       "internalSignalStats": {
-        "browseMatchCount": 1,
+        "browseMatchCount": 0,
         "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 22.2,
-        "crossCategoryScore": 100,
-        "archiveHeatScore": 86,
-        "internalSearchScore": 44.5,
-        "internalSocialScore": 65
+        "repeatedAppearanceScore": 6,
+        "crossCategoryScore": 80,
+        "archiveHeatScore": 84,
+        "internalSearchScore": 33.3,
+        "internalSocialScore": 46.7
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",
@@ -59,35 +58,90 @@
       ]
     },
     {
-      "clusterId": "today-cluster-75",
-      "title": "1984年にセイブ開発から発売されたアクションゲーム『功夫大君』が「アケアカ」「アケアカ2」で復刻。12月31日より配信開始",
-      "category": "games",
+      "clusterId": "today-cluster-334",
+      "title": "ロングヘアの女性、大胆カット＆初パーマしたら……　印象ガラリの変身に「大成功です」「女優さんみたい」",
+      "category": "entertainment",
       "categories": [
-        "games",
         "entertainment",
+        "sns",
         "net-culture",
         "general"
       ],
-      "buzzScore": 58,
-      "confidence": 0.39,
-      "articleCount": 3,
-      "sourceCount": 2,
-      "uniqueDomainCount": 2,
+      "buzzScore": 63.5,
+      "confidence": 0.34,
+      "articleCount": 1,
+      "sourceCount": 1,
+      "uniqueDomainCount": 1,
       "whyRanked": [
+        "直近数時間で関連記事が増加",
         "既存トレンド指標でも反応が強い"
       ],
       "scoreBreakdown": {
-        "coverage": 5.4,
-        "sourceDiversity": 4.7,
-        "trend": 16.1,
-        "internetNativeBoost": 0,
-        "search": 5,
-        "social": 6.8,
+        "coverage": 1.8,
+        "sourceDiversity": 2.3,
+        "trend": 17.6,
+        "internetNativeBoost": 8,
+        "search": 4.1,
+        "social": 6,
+        "velocity": 2.7,
+        "freshness": 8.5,
+        "authority": 1.5,
+        "categoryBias": 14,
+        "penalty": -3
+      },
+      "externalSignalStats": {
+        "searchScore": 0,
+        "socialScore": 0,
+        "searchAvailable": false,
+        "socialAvailable": false
+      },
+      "internalSignalStats": {
+        "browseMatchCount": 0,
+        "archiveMatchCount": 1,
+        "repeatedAppearanceScore": 6,
+        "crossCategoryScore": 80,
+        "archiveHeatScore": 80,
+        "internalSearchScore": 31.9,
+        "internalSocialScore": 46.7
+      },
+      "externalSignalErrors": [
+        "search:http 429 Too Many Requests",
+        "reddit:http 403 Blocked",
+        "bluesky:http 403 Forbidden"
+      ]
+    },
+    {
+      "clusterId": "today-cluster-94",
+      "title": "日本レコード大賞：「ギャップすごすぎ」「本当に圧巻」　見事な歌唱力見せた“ももきゅん”にSNS騒然",
+      "category": "entertainment",
+      "categories": [
+        "entertainment",
+        "manga",
+        "sns",
+        "net-culture",
+        "general"
+      ],
+      "buzzScore": 61.7,
+      "confidence": 0.35,
+      "articleCount": 2,
+      "sourceCount": 1,
+      "uniqueDomainCount": 1,
+      "whyRanked": [
+        "既存トレンド指標でも反応が強い",
+        "海外SNSでも関連投稿が増加"
+      ],
+      "scoreBreakdown": {
+        "coverage": 3.6,
+        "sourceDiversity": 2.3,
+        "trend": 18,
+        "internetNativeBoost": 8,
+        "search": 5.4,
+        "social": 8.3,
         "velocity": 0,
         "freshness": 3.5,
-        "authority": 2.5,
+        "authority": 1.5,
         "categoryBias": 14,
-        "penalty": 0
+        "penalty": -3
       },
       "externalSignalStats": {
         "searchScore": 0,
@@ -99,10 +153,10 @@
         "browseMatchCount": 1,
         "archiveMatchCount": 1,
         "repeatedAppearanceScore": 21,
-        "crossCategoryScore": 80,
-        "archiveHeatScore": 73,
-        "internalSearchScore": 39.2,
-        "internalSocialScore": 53.5
+        "crossCategoryScore": 100,
+        "archiveHeatScore": 82,
+        "internalSearchScore": 42.4,
+        "internalSocialScore": 64.5
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",
@@ -111,8 +165,8 @@
       ]
     },
     {
-      "clusterId": "today-cluster-454",
-      "title": "パパと散歩中、犬が突然……「えっ、ヤバい」　ニンゲンなら分かる反応に「気づいてるんだ」「10回くらい見ちゃいました」",
+      "clusterId": "today-cluster-378",
+      "title": "腕に“毒のある虫”→思わず「あーーっ」と叫んだら……　まさかの正体に「私も悲鳴あげます笑」「これだけ慣れない」",
       "category": "entertainment",
       "categories": [
         "entertainment",
@@ -120,60 +174,8 @@
         "net-culture",
         "general"
       ],
-      "buzzScore": 57,
-      "confidence": 0.3,
-      "articleCount": 1,
-      "sourceCount": 1,
-      "uniqueDomainCount": 1,
-      "whyRanked": [
-        "既存トレンド指標でも反応が強い"
-      ],
-      "scoreBreakdown": {
-        "coverage": 1.8,
-        "sourceDiversity": 2.3,
-        "trend": 17.2,
-        "internetNativeBoost": 8,
-        "search": 3.8,
-        "social": 5.9,
-        "velocity": 0,
-        "freshness": 5.5,
-        "authority": 1.5,
-        "categoryBias": 14,
-        "penalty": -3
-      },
-      "externalSignalStats": {
-        "searchScore": 0,
-        "socialScore": 0,
-        "searchAvailable": false,
-        "socialAvailable": false
-      },
-      "internalSignalStats": {
-        "browseMatchCount": 0,
-        "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 4.2,
-        "crossCategoryScore": 80,
-        "archiveHeatScore": 78,
-        "internalSearchScore": 30,
-        "internalSocialScore": 45.9
-      },
-      "externalSignalErrors": [
-        "search:http 429 Too Many Requests",
-        "reddit:http 403 Blocked",
-        "bluesky:http 403 Forbidden"
-      ]
-    },
-    {
-      "clusterId": "today-cluster-1092",
-      "title": "新幹線に乗った娘「トイレで落ち込んでる人がいる」→何かと思い、父が見ると……　「どうしてくれるんだ」驚きの光景に「良く気が付いた」「ほんまや！」　投稿者に話を聞いた",
-      "category": "sns",
-      "categories": [
-        "sns",
-        "net-culture",
-        "entertainment",
-        "general"
-      ],
-      "buzzScore": 55.9,
-      "confidence": 0.29,
+      "buzzScore": 59.8,
+      "confidence": 0.31,
       "articleCount": 1,
       "sourceCount": 1,
       "uniqueDomainCount": 1,
@@ -185,10 +187,10 @@
         "sourceDiversity": 2.3,
         "trend": 18,
         "internetNativeBoost": 8,
-        "search": 3.9,
-        "social": 5.8,
+        "search": 4.2,
+        "social": 6,
         "velocity": 0,
-        "freshness": 3.5,
+        "freshness": 7,
         "authority": 1.5,
         "categoryBias": 14,
         "penalty": -3
@@ -202,11 +204,11 @@
       "internalSignalStats": {
         "browseMatchCount": 0,
         "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 3,
+        "repeatedAppearanceScore": 6,
         "crossCategoryScore": 80,
         "archiveHeatScore": 82,
-        "internalSearchScore": 30.7,
-        "internalSocialScore": 45.4
+        "internalSearchScore": 32.6,
+        "internalSocialScore": 46.7
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",
@@ -215,35 +217,38 @@
       ]
     },
     {
-      "clusterId": "today-cluster-1074",
-      "title": "←娘1人の帰省だと思った父　孫もいると気付いた父→　凄まじいギャップが1400万再生「まさかのw」「超笑った」【海外家族記事3選】",
-      "category": "entertainment",
+      "clusterId": "today-cluster-2",
+      "title": "【無料】アニメ『アイドルマスター』全25話の無料公開がYouTubeにてスタート。同じく無料公開中のアニメ『デレマス』とあわせて2作品を楽しめる",
+      "category": "anime",
       "categories": [
-        "entertainment",
-        "sns",
+        "anime",
+        "games",
         "net-culture",
+        "entertainment",
         "general"
       ],
-      "buzzScore": 55.4,
-      "confidence": 0.29,
-      "articleCount": 1,
+      "buzzScore": 59.3,
+      "confidence": 0.45,
+      "articleCount": 2,
       "sourceCount": 1,
       "uniqueDomainCount": 1,
       "whyRanked": [
-        "既存トレンド指標でも反応が強い"
+        "直近数時間で関連記事が増加",
+        "既存トレンド指標でも反応が強い",
+        "海外SNSでも関連投稿が増加"
       ],
       "scoreBreakdown": {
-        "coverage": 1.8,
+        "coverage": 3.6,
         "sourceDiversity": 2.3,
-        "trend": 17.6,
-        "internetNativeBoost": 8,
-        "search": 3.8,
-        "social": 5.8,
-        "velocity": 0,
-        "freshness": 3.5,
+        "trend": 15.8,
+        "internetNativeBoost": 0,
+        "search": 5.2,
+        "social": 8.4,
+        "velocity": 8.3,
+        "freshness": 10,
         "authority": 1.5,
         "categoryBias": 14,
-        "penalty": -3
+        "penalty": -10
       },
       "externalSignalStats": {
         "searchScore": 0,
@@ -252,13 +257,13 @@
         "socialAvailable": false
       },
       "internalSignalStats": {
-        "browseMatchCount": 0,
+        "browseMatchCount": 1,
         "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 3,
-        "crossCategoryScore": 80,
-        "archiveHeatScore": 80,
-        "internalSearchScore": 30,
-        "internalSocialScore": 45.4
+        "repeatedAppearanceScore": 24,
+        "crossCategoryScore": 100,
+        "archiveHeatScore": 72,
+        "internalSearchScore": 40.8,
+        "internalSocialScore": 65.8
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",

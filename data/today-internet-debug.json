@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-31T22:54:00.776Z",
+  "generatedAt": "2027-01-01T03:48:58.767Z",
   "fallbackUsed": false,
-  "selectedClusterId": "today-cluster-2",
-  "selectedTitle": "Netflix映画『シティーハンター2』4月に配信決定　脚本の完成度に鈴木亮平「正直ビビりました」",
+  "selectedClusterId": "today-cluster-17",
+  "selectedTitle": "FouRTe Project、KEY TO LITデビュー曲のカバー動画を非公開に「配慮を欠いておりました」",
   "candidates": [
     {
-      "clusterId": "today-cluster-2",
-      "title": "Netflix映画『シティーハンター2』4月に配信決定　脚本の完成度に鈴木亮平「正直ビビりました」",
-      "category": "entertainment",
+      "clusterId": "today-cluster-17",
+      "title": "FouRTe Project、KEY TO LITデビュー曲のカバー動画を非公開に「配慮を欠いておりました」",
+      "category": "sns",
       "categories": [
-        "entertainment",
         "sns",
+        "entertainment",
         "net-culture",
         "general"
       ],
-      "buzzScore": 75.5,
-      "confidence": 0.47,
+      "buzzScore": 75,
+      "confidence": 0.46,
       "articleCount": 2,
       "sourceCount": 1,
       "uniqueDomainCount": 1,
@@ -26,9 +26,9 @@
       "scoreBreakdown": {
         "coverage": 3.6,
         "sourceDiversity": 2.3,
-        "trend": 18,
+        "trend": 17.6,
         "internetNativeBoost": 8,
-        "search": 5.7,
+        "search": 5.6,
         "social": 7,
         "velocity": 8.3,
         "freshness": 10,
@@ -47,8 +47,8 @@
         "archiveMatchCount": 1,
         "repeatedAppearanceScore": 24,
         "crossCategoryScore": 80,
-        "archiveHeatScore": 82,
-        "internalSearchScore": 44.3,
+        "archiveHeatScore": 80,
+        "internalSearchScore": 43.6,
         "internalSocialScore": 54.8
       },
       "externalSignalErrors": [
@@ -58,17 +58,72 @@
       ]
     },
     {
-      "clusterId": "today-cluster-167",
-      "title": "昔実家で飼っていた猫をAIに「人間にして」と頼んだら……「お貴族さまー！」「イケオジすぎ」",
-      "category": "tech",
+      "clusterId": "today-cluster-194",
+      "title": "「旦那さんが撮影しましたか!?」福原遥が最新姿を公開→夫・久保建英の反応に「早すぎておもしろい」「ラブラブなの伝わってくる」",
+      "category": "sports",
       "categories": [
-        "tech",
+        "sports",
         "entertainment",
         "sns",
         "net-culture",
         "general"
       ],
-      "buzzScore": 72.9,
+      "buzzScore": 74.3,
+      "confidence": 0.39,
+      "articleCount": 1,
+      "sourceCount": 1,
+      "uniqueDomainCount": 1,
+      "whyRanked": [
+        "直近数時間で関連記事が増加",
+        "既存トレンド指標でも反応が強い"
+      ],
+      "scoreBreakdown": {
+        "coverage": 1.8,
+        "sourceDiversity": 2.3,
+        "trend": 20.5,
+        "internetNativeBoost": 8,
+        "search": 4.7,
+        "social": 7.4,
+        "velocity": 4.2,
+        "freshness": 10,
+        "authority": 1.5,
+        "categoryBias": 17,
+        "penalty": -3
+      },
+      "externalSignalStats": {
+        "searchScore": 0,
+        "socialScore": 0,
+        "searchAvailable": false,
+        "socialAvailable": false
+      },
+      "internalSignalStats": {
+        "browseMatchCount": 0,
+        "archiveMatchCount": 1,
+        "repeatedAppearanceScore": 6,
+        "crossCategoryScore": 100,
+        "archiveHeatScore": 93,
+        "internalSearchScore": 36.4,
+        "internalSocialScore": 57.7
+      },
+      "externalSignalErrors": [
+        "search:http 429 Too Many Requests",
+        "reddit:http 403 Blocked",
+        "bluesky:http 403 Forbidden"
+      ]
+    },
+    {
+      "clusterId": "today-cluster-191",
+      "title": "2026年バズったアニメ名言は？「呪術廻戦」“人の心とかないんか？”、「超巡」“私の声最強だから”など、思わずまねしたくなるセリフが続々！【2026年アニメ！アニメ！総選挙】",
+      "category": "anime",
+      "categories": [
+        "anime",
+        "entertainment",
+        "politics",
+        "sns",
+        "net-culture",
+        "general"
+      ],
+      "buzzScore": 68.2,
       "confidence": 0.41,
       "articleCount": 1,
       "sourceCount": 1,
@@ -80,10 +135,63 @@
       "scoreBreakdown": {
         "coverage": 1.8,
         "sourceDiversity": 2.3,
-        "trend": 21.8,
+        "trend": 22,
         "internetNativeBoost": 8,
-        "search": 4.9,
+        "search": 5,
         "social": 7.4,
+        "velocity": 4.2,
+        "freshness": 10,
+        "authority": 1.5,
+        "categoryBias": 9,
+        "penalty": -3
+      },
+      "externalSignalStats": {
+        "searchScore": 0,
+        "socialScore": 0,
+        "searchAvailable": false,
+        "socialAvailable": false
+      },
+      "internalSignalStats": {
+        "browseMatchCount": 0,
+        "archiveMatchCount": 1,
+        "repeatedAppearanceScore": 6,
+        "crossCategoryScore": 100,
+        "archiveHeatScore": 100,
+        "internalSearchScore": 38.9,
+        "internalSocialScore": 57.7
+      },
+      "externalSignalErrors": [
+        "search:http 429 Too Many Requests",
+        "reddit:http 403 Blocked",
+        "bluesky:http 403 Forbidden"
+      ]
+    },
+    {
+      "clusterId": "today-cluster-172",
+      "title": "【紅白】「うちのおばあちゃんには刺激が強すぎた」ちゃんみな、大胆衣装に「NHK大丈夫なん？」「凍りつくお茶の間」",
+      "category": "entertainment",
+      "categories": [
+        "entertainment",
+        "sns",
+        "net-culture",
+        "general"
+      ],
+      "buzzScore": 66.2,
+      "confidence": 0.37,
+      "articleCount": 1,
+      "sourceCount": 1,
+      "uniqueDomainCount": 1,
+      "whyRanked": [
+        "直近数時間で関連記事が増加",
+        "既存トレンド指標でも反応が強い"
+      ],
+      "scoreBreakdown": {
+        "coverage": 1.8,
+        "sourceDiversity": 2.3,
+        "trend": 17.4,
+        "internetNativeBoost": 8,
+        "search": 4,
+        "social": 6,
         "velocity": 4.2,
         "freshness": 10,
         "authority": 1.5,
@@ -100,114 +208,9 @@
         "browseMatchCount": 0,
         "archiveMatchCount": 1,
         "repeatedAppearanceScore": 6,
-        "crossCategoryScore": 100,
-        "archiveHeatScore": 99,
-        "internalSearchScore": 38.6,
-        "internalSocialScore": 57.7
-      },
-      "externalSignalErrors": [
-        "search:http 429 Too Many Requests",
-        "reddit:http 403 Blocked",
-        "bluesky:http 403 Forbidden"
-      ]
-    },
-    {
-      "clusterId": "today-cluster-30",
-      "title": "サカナクション：紅白の時代劇セットに登場した俳優が話題　トレンド入り",
-      "category": "entertainment",
-      "categories": [
-        "entertainment",
-        "manga",
-        "sns",
-        "general"
-      ],
-      "buzzScore": 65.1,
-      "confidence": 0.38,
-      "articleCount": 2,
-      "sourceCount": 1,
-      "uniqueDomainCount": 1,
-      "whyRanked": [
-        "既存トレンド指標でも反応が強い"
-      ],
-      "scoreBreakdown": {
-        "coverage": 3.6,
-        "sourceDiversity": 2.3,
-        "trend": 20.2,
-        "internetNativeBoost": 8,
-        "search": 6,
-        "social": 6.9,
-        "velocity": 0,
-        "freshness": 5.5,
-        "authority": 1.5,
-        "categoryBias": 14,
-        "penalty": -3
-      },
-      "externalSignalStats": {
-        "searchScore": 0,
-        "socialScore": 0,
-        "searchAvailable": false,
-        "socialAvailable": false
-      },
-      "internalSignalStats": {
-        "browseMatchCount": 1,
-        "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 22.2,
         "crossCategoryScore": 80,
-        "archiveHeatScore": 92,
-        "internalSearchScore": 46.6,
-        "internalSocialScore": 54
-      },
-      "externalSignalErrors": [
-        "search:http 429 Too Many Requests",
-        "reddit:http 403 Blocked",
-        "bluesky:http 403 Forbidden"
-      ]
-    },
-    {
-      "clusterId": "today-cluster-215",
-      "title": "【紅白】ちいかわSPステージ、記念イラストにSNS騒然「ちょっと！よく見たら」「映画を見た人、全員震えるぞこれ」「みんな気が付いた？」",
-      "category": "entertainment",
-      "categories": [
-        "entertainment",
-        "net-culture",
-        "sns",
-        "general"
-      ],
-      "buzzScore": 63.7,
-      "confidence": 0.35,
-      "articleCount": 1,
-      "sourceCount": 1,
-      "uniqueDomainCount": 1,
-      "whyRanked": [
-        "直近数時間で関連記事が増加",
-        "既存トレンド指標でも反応が強い"
-      ],
-      "scoreBreakdown": {
-        "coverage": 1.8,
-        "sourceDiversity": 2.3,
-        "trend": 17.8,
-        "internetNativeBoost": 8,
-        "search": 4.1,
-        "social": 6,
-        "velocity": 2.7,
-        "freshness": 8.5,
-        "authority": 1.5,
-        "categoryBias": 14,
-        "penalty": -3
-      },
-      "externalSignalStats": {
-        "searchScore": 0,
-        "socialScore": 0,
-        "searchAvailable": false,
-        "socialAvailable": false
-      },
-      "internalSignalStats": {
-        "browseMatchCount": 0,
-        "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 6,
-        "crossCategoryScore": 80,
-        "archiveHeatScore": 81,
-        "internalSearchScore": 32.3,
+        "archiveHeatScore": 79,
+        "internalSearchScore": 31.6,
         "internalSocialScore": 46.7
       },
       "externalSignalErrors": [
@@ -217,35 +220,36 @@
       ]
     },
     {
-      "clusterId": "today-cluster-7",
-      "title": "【独自】「私的訓練」逮捕の陸自ＯＢ、隊員ら５０人グループ化…７年前から活動・「駐屯地で訓練」証言も",
-      "category": "crime",
+      "clusterId": "today-cluster-46",
+      "title": "『ミルキー☆サブウェイ』舞台化決定　銀河の底辺たちが上野スタァライト劇場に大集合",
+      "category": "anime",
       "categories": [
-        "crime",
+        "anime",
+        "entertainment",
         "sns",
         "net-culture",
         "general"
       ],
-      "buzzScore": 63.6,
-      "confidence": 0.45,
+      "buzzScore": 65.3,
+      "confidence": 0.36,
       "articleCount": 2,
       "sourceCount": 1,
       "uniqueDomainCount": 1,
       "whyRanked": [
-        "直近数時間で関連記事が増加",
-        "既存トレンド指標でも反応が強い"
+        "既存トレンド指標でも反応が強い",
+        "海外SNSでも関連投稿が増加"
       ],
       "scoreBreakdown": {
         "coverage": 3.6,
         "sourceDiversity": 2.3,
-        "trend": 20.2,
+        "trend": 17.8,
         "internetNativeBoost": 8,
-        "search": 6.1,
-        "social": 7,
-        "velocity": 5.3,
-        "freshness": 8.5,
+        "search": 5.6,
+        "social": 8.4,
+        "velocity": 0,
+        "freshness": 7,
         "authority": 1.5,
-        "categoryBias": 4,
+        "categoryBias": 14,
         "penalty": -3
       },
       "externalSignalStats": {
@@ -258,10 +262,10 @@
         "browseMatchCount": 1,
         "archiveMatchCount": 1,
         "repeatedAppearanceScore": 24,
-        "crossCategoryScore": 80,
-        "archiveHeatScore": 92,
-        "internalSearchScore": 47.8,
-        "internalSocialScore": 54.8
+        "crossCategoryScore": 100,
+        "archiveHeatScore": 81,
+        "internalSearchScore": 44,
+        "internalSocialScore": 65.8
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",

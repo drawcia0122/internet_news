@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T03:56:42.738Z",
-  "checkedAt": "2027-01-01T03:56:42.738Z",
-  "status": "ok",
+  "generatedAt": "2027-01-01T12:45:31.841Z",
+  "checkedAt": "2027-01-01T12:45:31.841Z",
+  "status": "partial",
   "sources": [
     {
       "id": "gamehard",
@@ -10,9 +10,9 @@
       "siteUrl": "https://aatyu.livedoor.blog/",
       "feedUrl": "https://aatyu.livedoor.blog/index.rdf",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T03:56:42.738Z",
+      "lastSuccessAt": "2027-01-01T12:45:31.841Z",
       "error": null,
-      "itemCount": 19,
+      "itemCount": 20,
       "retainedCount": 39,
       "entryCount": 20
     },
@@ -21,12 +21,11 @@
       "name": "ジャンプまとめ速報",
       "siteUrl": "https://jumpmatome2ch.biz/",
       "feedUrl": "https://jumpmatome2ch.biz/feed",
-      "status": "ok",
+      "status": "error",
       "lastSuccessAt": "2027-01-01T03:56:42.738Z",
-      "error": null,
-      "itemCount": 15,
-      "retainedCount": 43,
-      "entryCount": 15
+      "error": "http_403",
+      "itemCount": 0,
+      "retainedCount": 41
     },
     {
       "id": "nwknews",
@@ -34,14 +33,106 @@
       "siteUrl": "https://nwknews.jp/",
       "feedUrl": "https://nwknews.jp/index.rdf",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T03:56:42.738Z",
+      "lastSuccessAt": "2027-01-01T12:45:31.841Z",
       "error": null,
-      "itemCount": 3,
+      "itemCount": 4,
       "retainedCount": 39,
       "entryCount": 10
     }
   ],
   "items": [
+    {
+      "id": "matome-4c0998d3050a18b7",
+      "title": "【悲報】オックスフォード大教授が唱えた「この世界はシミュレーションかもしれない」説、考えれば考えるほど怖すぎる",
+      "url": "https://nwknews.jp/archives/6282115.html",
+      "sourceId": "nwknews",
+      "sourceName": "哲学ニュースnwk",
+      "sourceUrl": "https://nwknews.jp/",
+      "categories": [
+        "chat"
+      ],
+      "feedCategories": [
+        "哲学"
+      ],
+      "publishedAt": "2027-01-01T12:38:10.000Z",
+      "firstSeenAt": "2027-01-01T12:45:31.841Z",
+      "fetchedAt": "2027-01-01T12:45:31.841Z",
+      "cached": false
+    },
+    {
+      "id": "matome-bfb7736658c0f518",
+      "title": "お前ら「ペルソナ3はギスギスしスギィ！」お前ら「ペルソナ4は仲間ごっこしすぎだねぇ…」",
+      "url": "https://aatyu.livedoor.blog/archives/2179211.html",
+      "sourceId": "gamehard",
+      "sourceName": "ゲーハー黙示録",
+      "sourceUrl": "https://aatyu.livedoor.blog/",
+      "categories": [
+        "game"
+      ],
+      "feedCategories": [
+        "なんでも実況J"
+      ],
+      "publishedAt": "2027-01-01T11:45:55.000Z",
+      "firstSeenAt": "2027-01-01T12:45:31.841Z",
+      "fetchedAt": "2027-01-01T12:45:31.841Z",
+      "cached": false
+    },
+    {
+      "id": "matome-523ca3848f6b0105",
+      "title": "子供ワイ「星のカービィアニメ化！？どのゲームをアニメ化するんや！？漫画の方か！？ﾜｸﾜｸ」",
+      "url": "https://aatyu.livedoor.blog/archives/2179205.html",
+      "sourceId": "gamehard",
+      "sourceName": "ゲーハー黙示録",
+      "sourceUrl": "https://aatyu.livedoor.blog/",
+      "categories": [
+        "game",
+        "anime"
+      ],
+      "feedCategories": [
+        "なんでも実況J"
+      ],
+      "publishedAt": "2027-01-01T10:18:18.000Z",
+      "firstSeenAt": "2027-01-01T12:45:31.841Z",
+      "fetchedAt": "2027-01-01T12:45:31.841Z",
+      "cached": false
+    },
+    {
+      "id": "matome-3164ff7238ecb591",
+      "title": "【封印作品】ガンダム、パロディに本気を出しすぎてDVDにも収録されなくなった幻の作品が存在したｗｗｗ",
+      "url": "https://nwknews.jp/archives/6282076.html",
+      "sourceId": "nwknews",
+      "sourceName": "哲学ニュースnwk",
+      "sourceUrl": "https://nwknews.jp/",
+      "categories": [
+        "anime",
+        "neta"
+      ],
+      "feedCategories": [
+        "アニメ・漫画"
+      ],
+      "publishedAt": "2027-01-01T09:00:16.000Z",
+      "firstSeenAt": "2027-01-01T12:45:31.841Z",
+      "fetchedAt": "2027-01-01T12:45:31.841Z",
+      "cached": false
+    },
+    {
+      "id": "matome-874e9862f6e4f0ca",
+      "title": "FF9「最強武器入手の条件か～、ん～ラスダンへ12時間以内に到着せな消える宝箱おこ」←これ",
+      "url": "https://aatyu.livedoor.blog/archives/2179204.html",
+      "sourceId": "gamehard",
+      "sourceName": "ゲーハー黙示録",
+      "sourceUrl": "https://aatyu.livedoor.blog/",
+      "categories": [
+        "game"
+      ],
+      "feedCategories": [
+        "なんでも実況J"
+      ],
+      "publishedAt": "2027-01-01T08:44:53.000Z",
+      "firstSeenAt": "2027-01-01T12:45:31.841Z",
+      "fetchedAt": "2027-01-01T12:45:31.841Z",
+      "cached": false
+    },
     {
       "id": "matome-912d248172646e71",
       "title": "ゲーム屋でカセット買った後帰りの車で説明書読むの楽しみにしてた奴ｗｗｗｗｗｗ",
@@ -58,7 +149,7 @@
       ],
       "publishedAt": "2027-01-01T03:10:18.000Z",
       "firstSeenAt": "2027-01-01T03:56:42.738Z",
-      "fetchedAt": "2027-01-01T03:56:42.738Z",
+      "fetchedAt": "2027-01-01T12:45:31.841Z",
       "cached": false
     },
     {
@@ -78,7 +169,7 @@
       "publishedAt": "2027-01-01T02:25:35.000Z",
       "firstSeenAt": "2027-01-01T03:56:42.738Z",
       "fetchedAt": "2027-01-01T03:56:42.738Z",
-      "cached": false
+      "cached": true
     },
     {
       "id": "matome-1cc43fc7cd6b202c",
@@ -95,7 +186,7 @@
       ],
       "publishedAt": "2026-12-31T23:00:39.000Z",
       "firstSeenAt": "2027-01-01T03:56:42.738Z",
-      "fetchedAt": "2027-01-01T03:56:42.738Z",
+      "fetchedAt": "2027-01-01T12:45:31.841Z",
       "cached": false
     },
     {
@@ -113,7 +204,7 @@
       ],
       "publishedAt": "2026-12-31T22:35:19.000Z",
       "firstSeenAt": "2026-12-31T23:00:54.648Z",
-      "fetchedAt": "2027-01-01T03:56:42.738Z",
+      "fetchedAt": "2027-01-01T12:45:31.841Z",
       "cached": false
     },
     {
@@ -132,7 +223,7 @@
       "publishedAt": "2026-12-31T22:01:02.000Z",
       "firstSeenAt": "2026-12-31T23:00:54.648Z",
       "fetchedAt": "2027-01-01T03:56:42.738Z",
-      "cached": false
+      "cached": true
     },
     {
       "id": "matome-1402c0ddecc77474",
@@ -149,7 +240,7 @@
       ],
       "publishedAt": "2026-12-31T16:00:00.000Z",
       "firstSeenAt": "2026-12-31T17:39:56.043Z",
-      "fetchedAt": "2027-01-01T03:56:42.738Z",
+      "fetchedAt": "2027-01-01T12:45:31.841Z",
       "cached": false
     },
     {
@@ -168,7 +259,7 @@
       "publishedAt": "2026-12-31T15:55:31.000Z",
       "firstSeenAt": "2026-12-31T17:39:56.043Z",
       "fetchedAt": "2027-01-01T03:56:42.738Z",
-      "cached": false
+      "cached": true
     },
     {
       "id": "matome-996a915f50245452",
@@ -188,7 +279,7 @@
       "publishedAt": "2026-12-31T14:25:33.000Z",
       "firstSeenAt": "2026-12-31T17:39:56.043Z",
       "fetchedAt": "2027-01-01T03:56:42.738Z",
-      "cached": false
+      "cached": true
     },
     {
       "id": "matome-31eee0662318fdda",
@@ -205,7 +296,7 @@
       ],
       "publishedAt": "2026-12-31T13:45:33.000Z",
       "firstSeenAt": "2026-12-31T17:39:56.043Z",
-      "fetchedAt": "2027-01-01T03:56:42.738Z",
+      "fetchedAt": "2027-01-01T12:45:31.841Z",
       "cached": false
     },
     {
@@ -242,7 +333,7 @@
       ],
       "publishedAt": "2026-12-31T12:10:35.000Z",
       "firstSeenAt": "2026-12-31T17:39:56.043Z",
-      "fetchedAt": "2027-01-01T03:56:42.738Z",
+      "fetchedAt": "2027-01-01T12:45:31.841Z",
       "cached": false
     },
     {
@@ -261,7 +352,7 @@
       "publishedAt": "2026-12-31T11:19:26.000Z",
       "firstSeenAt": "2026-12-31T17:39:56.043Z",
       "fetchedAt": "2027-01-01T03:56:42.738Z",
-      "cached": false
+      "cached": true
     },
     {
       "id": "matome-cdddcdd4066480da",
@@ -278,7 +369,7 @@
       ],
       "publishedAt": "2026-12-31T10:10:46.000Z",
       "firstSeenAt": "2026-12-31T17:39:56.043Z",
-      "fetchedAt": "2027-01-01T03:56:42.738Z",
+      "fetchedAt": "2027-01-01T12:45:31.841Z",
       "cached": false
     },
     {
@@ -314,7 +405,7 @@
       ],
       "publishedAt": "2026-12-31T08:42:02.000Z",
       "firstSeenAt": "2026-12-31T09:28:02.015Z",
-      "fetchedAt": "2027-01-01T03:56:42.738Z",
+      "fetchedAt": "2027-01-01T12:45:31.841Z",
       "cached": false
     },
     {
@@ -334,7 +425,7 @@
       "publishedAt": "2026-12-31T07:25:05.000Z",
       "firstSeenAt": "2026-12-31T09:28:02.015Z",
       "fetchedAt": "2027-01-01T03:56:42.738Z",
-      "cached": false
+      "cached": true
     },
     {
       "id": "matome-6c0a6d5f05312c61",
@@ -353,7 +444,7 @@
       "publishedAt": "2026-12-31T04:05:44.000Z",
       "firstSeenAt": "2026-12-31T09:28:02.015Z",
       "fetchedAt": "2027-01-01T03:56:42.738Z",
-      "cached": false
+      "cached": true
     },
     {
       "id": "matome-82d999d6b08be399",
@@ -370,7 +461,7 @@
       ],
       "publishedAt": "2026-12-31T03:10:47.000Z",
       "firstSeenAt": "2026-12-31T09:28:02.015Z",
-      "fetchedAt": "2027-01-01T03:56:42.738Z",
+      "fetchedAt": "2027-01-01T12:45:31.841Z",
       "cached": false
     },
     {
@@ -408,7 +499,7 @@
       "publishedAt": "2026-12-31T00:42:37.000Z",
       "firstSeenAt": "2026-12-31T02:04:11.116Z",
       "fetchedAt": "2027-01-01T03:56:42.738Z",
-      "cached": false
+      "cached": true
     },
     {
       "id": "matome-aebeda5daa28f727",
@@ -443,7 +534,7 @@
       ],
       "publishedAt": "2026-12-30T22:35:04.000Z",
       "firstSeenAt": "2026-12-31T02:04:11.116Z",
-      "fetchedAt": "2027-01-01T03:56:42.738Z",
+      "fetchedAt": "2027-01-01T12:45:31.841Z",
       "cached": false
     },
     {
@@ -516,7 +607,7 @@
       ],
       "publishedAt": "2026-12-30T13:50:41.000Z",
       "firstSeenAt": "2026-12-30T15:11:06.370Z",
-      "fetchedAt": "2027-01-01T03:56:42.738Z",
+      "fetchedAt": "2027-01-01T12:45:31.841Z",
       "cached": false
     },
     {
@@ -535,7 +626,7 @@
       "publishedAt": "2026-12-30T13:49:23.000Z",
       "firstSeenAt": "2026-12-30T15:11:06.370Z",
       "fetchedAt": "2027-01-01T03:56:42.738Z",
-      "cached": false
+      "cached": true
     },
     {
       "id": "matome-a4421349bbcab6a5",
@@ -553,7 +644,7 @@
       ],
       "publishedAt": "2026-12-30T12:20:40.000Z",
       "firstSeenAt": "2026-12-30T15:11:06.370Z",
-      "fetchedAt": "2027-01-01T03:56:42.738Z",
+      "fetchedAt": "2027-01-01T12:45:31.841Z",
       "cached": false
     },
     {
@@ -591,7 +682,7 @@
       "publishedAt": "2026-12-30T10:55:07.000Z",
       "firstSeenAt": "2026-12-30T15:11:06.370Z",
       "fetchedAt": "2027-01-01T03:56:42.738Z",
-      "cached": false
+      "cached": true
     },
     {
       "id": "matome-7c7180c428d429cc",
@@ -608,7 +699,7 @@
       ],
       "publishedAt": "2026-12-30T10:10:41.000Z",
       "firstSeenAt": "2026-12-30T15:11:06.370Z",
-      "fetchedAt": "2027-01-01T03:56:42.738Z",
+      "fetchedAt": "2027-01-01T12:45:31.841Z",
       "cached": false
     },
     {
@@ -627,7 +718,7 @@
       "publishedAt": "2026-12-30T09:37:38.000Z",
       "firstSeenAt": "2026-12-30T15:11:06.370Z",
       "fetchedAt": "2027-01-01T03:56:42.738Z",
-      "cached": false
+      "cached": true
     },
     {
       "id": "matome-ebe262f2411ce371",
@@ -664,7 +755,7 @@
       "publishedAt": "2026-12-30T05:09:00.000Z",
       "firstSeenAt": "2026-12-30T07:20:15.254Z",
       "fetchedAt": "2027-01-01T03:56:42.738Z",
-      "cached": false
+      "cached": true
     },
     {
       "id": "matome-83cac7a54a961f1d",
@@ -682,7 +773,7 @@
       "publishedAt": "2026-12-30T03:45:44.000Z",
       "firstSeenAt": "2026-12-30T07:20:15.254Z",
       "fetchedAt": "2027-01-01T03:56:42.738Z",
-      "cached": false
+      "cached": true
     },
     {
       "id": "matome-2e1827d1b0c6aa81",
@@ -699,7 +790,7 @@
       ],
       "publishedAt": "2026-12-30T03:10:09.000Z",
       "firstSeenAt": "2026-12-30T07:20:15.254Z",
-      "fetchedAt": "2027-01-01T03:56:42.738Z",
+      "fetchedAt": "2027-01-01T12:45:31.841Z",
       "cached": false
     },
     {
@@ -718,7 +809,7 @@
       "publishedAt": "2026-12-30T00:45:04.000Z",
       "firstSeenAt": "2026-12-30T07:20:15.254Z",
       "fetchedAt": "2027-01-01T03:56:42.738Z",
-      "cached": false
+      "cached": true
     },
     {
       "id": "matome-be5d43f8ee3c455d",
@@ -753,7 +844,7 @@
       ],
       "publishedAt": "2026-12-29T22:35:30.000Z",
       "firstSeenAt": "2026-12-30T00:35:37.895Z",
-      "fetchedAt": "2027-01-01T03:56:42.738Z",
+      "fetchedAt": "2027-01-01T12:45:31.841Z",
       "cached": false
     },
     {
@@ -827,7 +918,7 @@
       "publishedAt": "2026-12-29T15:05:18.000Z",
       "firstSeenAt": "2026-12-29T18:54:16.718Z",
       "fetchedAt": "2027-01-01T03:56:42.738Z",
-      "cached": false
+      "cached": true
     },
     {
       "id": "matome-78e612c3860c187b",
@@ -862,7 +953,7 @@
       ],
       "publishedAt": "2026-12-29T14:10:29.000Z",
       "firstSeenAt": "2026-12-29T18:54:16.718Z",
-      "fetchedAt": "2027-01-01T03:56:42.738Z",
+      "fetchedAt": "2027-01-01T12:45:31.841Z",
       "cached": false
     },
     {
@@ -882,7 +973,7 @@
       "publishedAt": "2026-12-29T13:45:51.000Z",
       "firstSeenAt": "2026-12-29T18:54:16.718Z",
       "fetchedAt": "2026-12-31T23:00:54.648Z",
-      "cached": false
+      "cached": true
     },
     {
       "id": "matome-463b26a9078e2c39",
@@ -900,7 +991,7 @@
       ],
       "publishedAt": "2026-12-29T11:46:23.000Z",
       "firstSeenAt": "2026-12-29T18:54:16.718Z",
-      "fetchedAt": "2027-01-01T03:56:42.738Z",
+      "fetchedAt": "2027-01-01T12:45:31.841Z",
       "cached": false
     },
     {
@@ -919,7 +1010,7 @@
       "publishedAt": "2026-12-29T10:45:54.000Z",
       "firstSeenAt": "2026-12-29T10:58:46.780Z",
       "fetchedAt": "2026-12-31T17:39:56.043Z",
-      "cached": false
+      "cached": true
     },
     {
       "id": "matome-01c6a0657dba1351",
@@ -936,7 +1027,7 @@
       ],
       "publishedAt": "2026-12-29T09:37:01.000Z",
       "firstSeenAt": "2026-12-29T10:58:46.780Z",
-      "fetchedAt": "2027-01-01T03:56:42.738Z",
+      "fetchedAt": "2027-01-01T12:45:31.841Z",
       "cached": false
     },
     {
@@ -991,7 +1082,7 @@
       "publishedAt": "2026-12-29T03:20:21.000Z",
       "firstSeenAt": "2026-12-29T10:58:46.780Z",
       "fetchedAt": "2026-12-31T09:28:02.015Z",
-      "cached": false
+      "cached": true
     },
     {
       "id": "matome-f415368be0c2e126",
@@ -1008,7 +1099,7 @@
       ],
       "publishedAt": "2026-12-29T03:10:50.000Z",
       "firstSeenAt": "2026-12-29T10:58:46.780Z",
-      "fetchedAt": "2027-01-01T03:56:42.738Z",
+      "fetchedAt": "2027-01-01T12:45:31.841Z",
       "cached": false
     },
     {
@@ -1027,7 +1118,7 @@
       "publishedAt": "2026-12-29T03:00:50.000Z",
       "firstSeenAt": "2026-12-29T03:05:44.634Z",
       "fetchedAt": "2026-12-31T09:28:02.015Z",
-      "cached": false
+      "cached": true
     },
     {
       "id": "matome-83537b0e499cab41",
@@ -1045,7 +1136,7 @@
       "publishedAt": "2026-12-28T23:59:12.000Z",
       "firstSeenAt": "2026-12-29T03:05:44.634Z",
       "fetchedAt": "2026-12-31T09:28:02.015Z",
-      "cached": false
+      "cached": true
     },
     {
       "id": "matome-327455d7466933bb",
@@ -1118,7 +1209,7 @@
       "publishedAt": "2026-12-28T13:47:23.000Z",
       "firstSeenAt": "2026-12-28T20:11:41.870Z",
       "fetchedAt": "2026-12-31T02:04:11.116Z",
-      "cached": false
+      "cached": true
     },
     {
       "id": "matome-6830aa569d98f848",
@@ -1155,7 +1246,7 @@
       "publishedAt": "2026-12-28T11:49:09.000Z",
       "firstSeenAt": "2026-12-28T20:11:41.870Z",
       "fetchedAt": "2026-12-31T02:04:11.116Z",
-      "cached": false
+      "cached": true
     },
     {
       "id": "matome-d7ea75b7109cc211",
@@ -1210,7 +1301,7 @@
       "publishedAt": "2026-12-28T08:45:25.000Z",
       "firstSeenAt": "2026-12-28T09:02:33.027Z",
       "fetchedAt": "2026-12-30T21:25:22.536Z",
-      "cached": false
+      "cached": true
     },
     {
       "id": "matome-235829a112ea7a67",
@@ -1248,7 +1339,7 @@
       "publishedAt": "2026-12-28T07:45:17.000Z",
       "firstSeenAt": "2026-12-28T09:02:33.027Z",
       "fetchedAt": "2026-12-30T07:20:15.254Z",
-      "cached": false
+      "cached": true
     },
     {
       "id": "matome-0bd6862768bae9cf",
@@ -1286,7 +1377,7 @@
       "publishedAt": "2026-12-28T04:05:38.000Z",
       "firstSeenAt": "2026-12-28T09:02:33.027Z",
       "fetchedAt": "2026-12-30T07:20:15.254Z",
-      "cached": false
+      "cached": true
     },
     {
       "id": "matome-588cae95035b4389",
@@ -1324,7 +1415,7 @@
       "publishedAt": "2026-12-28T01:19:41.000Z",
       "firstSeenAt": "2026-12-28T01:45:39.150Z",
       "fetchedAt": "2026-12-30T07:20:15.254Z",
-      "cached": false
+      "cached": true
     },
     {
       "id": "matome-466f5eab61d94b50",
@@ -1342,7 +1433,7 @@
       "publishedAt": "2026-12-27T23:45:33.000Z",
       "firstSeenAt": "2026-12-28T01:45:39.150Z",
       "fetchedAt": "2026-12-30T00:35:37.895Z",
-      "cached": false
+      "cached": true
     },
     {
       "id": "matome-7549e60b49abc113",
@@ -1432,7 +1523,7 @@
       "publishedAt": "2026-12-27T14:45:29.000Z",
       "firstSeenAt": "2026-12-27T17:06:14.920Z",
       "fetchedAt": "2026-12-30T00:35:37.895Z",
-      "cached": false
+      "cached": true
     },
     {
       "id": "matome-769efcf420ba8d8f",
@@ -1487,7 +1578,7 @@
       "publishedAt": "2026-12-27T11:15:53.000Z",
       "firstSeenAt": "2026-12-27T17:06:14.920Z",
       "fetchedAt": "2026-12-29T10:58:46.780Z",
-      "cached": false
+      "cached": true
     },
     {
       "id": "matome-fe05dcc81b504747",
@@ -1505,7 +1596,7 @@
       "publishedAt": "2026-12-27T10:45:05.000Z",
       "firstSeenAt": "2026-12-27T17:06:14.920Z",
       "fetchedAt": "2026-12-29T10:58:46.780Z",
-      "cached": false
+      "cached": true
     },
     {
       "id": "matome-5369993738a97df0",
@@ -1579,7 +1670,7 @@
       "publishedAt": "2026-12-27T06:25:34.000Z",
       "firstSeenAt": "2026-12-27T10:12:35.549Z",
       "fetchedAt": "2026-12-29T03:05:44.634Z",
-      "cached": false
+      "cached": true
     },
     {
       "id": "matome-fda67052b02afb86",
@@ -1615,7 +1706,7 @@
       "publishedAt": "2026-12-27T03:45:19.000Z",
       "firstSeenAt": "2026-12-27T10:12:35.549Z",
       "fetchedAt": "2026-12-29T03:05:44.634Z",
-      "cached": false
+      "cached": true
     },
     {
       "id": "matome-2a5b847fb66953ea",
@@ -1670,7 +1761,7 @@
       "publishedAt": "2026-12-27T00:45:33.000Z",
       "firstSeenAt": "2026-12-27T02:59:23.516Z",
       "fetchedAt": "2026-12-28T20:11:41.870Z",
-      "cached": false
+      "cached": true
     },
     {
       "id": "matome-d40632b0bc9120cc",
@@ -1743,7 +1834,7 @@
       "publishedAt": "2026-12-26T15:18:51.000Z",
       "firstSeenAt": "2026-12-26T15:49:24.936Z",
       "fetchedAt": "2026-12-28T20:11:41.870Z",
-      "cached": false
+      "cached": true
     },
     {
       "id": "matome-424500c3836f8df7",
@@ -1762,7 +1853,7 @@
       "publishedAt": "2026-12-26T14:04:49.000Z",
       "firstSeenAt": "2026-12-26T15:49:24.936Z",
       "fetchedAt": "2026-12-28T09:02:33.027Z",
-      "cached": false
+      "cached": true
     },
     {
       "id": "matome-88f84f8cf8aadec8",
@@ -1854,7 +1945,7 @@
       "publishedAt": "2026-12-26T09:25:11.000Z",
       "firstSeenAt": "2026-12-26T15:49:24.936Z",
       "fetchedAt": "2026-12-28T09:02:33.027Z",
-      "cached": false
+      "cached": true
     },
     {
       "id": "matome-2324b3e6ab8cba1c",
@@ -1928,7 +2019,7 @@
       "publishedAt": "2026-12-26T04:25:07.000Z",
       "firstSeenAt": "2026-12-26T09:13:00.569Z",
       "fetchedAt": "2026-12-28T01:45:39.150Z",
-      "cached": false
+      "cached": true
     },
     {
       "id": "matome-2b8e0c1d6996f468",
@@ -1982,7 +2073,7 @@
       "publishedAt": "2026-12-26T02:01:04.000Z",
       "firstSeenAt": "2026-12-26T02:45:54.212Z",
       "fetchedAt": "2026-12-28T01:45:39.150Z",
-      "cached": false
+      "cached": true
     },
     {
       "id": "matome-9f2c667b6626a105",
@@ -2001,7 +2092,7 @@
       "publishedAt": "2026-12-26T00:22:24.000Z",
       "firstSeenAt": "2026-12-26T02:45:54.212Z",
       "fetchedAt": "2026-12-28T01:45:39.150Z",
-      "cached": false
+      "cached": true
     },
     {
       "id": "matome-3a3d21605ac2a4a0",
@@ -2074,7 +2165,7 @@
       "publishedAt": "2026-12-25T15:05:29.000Z",
       "firstSeenAt": "2026-12-25T17:33:09.585Z",
       "fetchedAt": "2026-12-27T21:33:25.340Z",
-      "cached": false
+      "cached": true
     },
     {
       "id": "matome-be4cdb5311c65dec",
@@ -2129,136 +2220,7 @@
       "publishedAt": "2026-12-25T13:05:39.000Z",
       "firstSeenAt": "2026-12-25T17:33:09.585Z",
       "fetchedAt": "2026-12-27T21:33:25.340Z",
-      "cached": false
-    },
-    {
-      "id": "matome-c80053bfedbdb325",
-      "title": "人間って本当にすべて科学で説明できるのか？「意識」や「心」の正体って何なんだろう",
-      "url": "https://nwknews.jp/archives/6280945.html",
-      "sourceId": "nwknews",
-      "sourceName": "哲学ニュースnwk",
-      "sourceUrl": "https://nwknews.jp/",
-      "categories": [
-        "chat"
-      ],
-      "feedCategories": [
-        "哲学"
-      ],
-      "publishedAt": "2026-12-25T12:01:17.000Z",
-      "firstSeenAt": "2026-12-25T17:33:09.585Z",
-      "fetchedAt": "2026-12-26T02:45:54.212Z",
-      "cached": false
-    },
-    {
-      "id": "matome-259189f5ff2a5c7b",
-      "title": "【悲報】『ダークソウル2』のボス、思い出せないｗｗｗｗ",
-      "url": "https://aatyu.livedoor.blog/archives/2179006.html",
-      "sourceId": "gamehard",
-      "sourceName": "ゲーハー黙示録",
-      "sourceUrl": "https://aatyu.livedoor.blog/",
-      "categories": [
-        "game",
-        "neta"
-      ],
-      "feedCategories": [
-        "なんでも実況J"
-      ],
-      "publishedAt": "2026-12-25T11:35:16.000Z",
-      "firstSeenAt": "2026-12-25T17:33:09.585Z",
-      "fetchedAt": "2026-12-28T20:11:41.870Z",
-      "cached": false
-    },
-    {
-      "id": "matome-288c2ee6df54dc3c",
-      "title": "【画像】キングダム秦の大将軍、遂に集結するｗｗｗｗ",
-      "url": "https://jumpmatome2ch.biz/archives/471709",
-      "sourceId": "jumpmatome",
-      "sourceName": "ジャンプまとめ速報",
-      "sourceUrl": "https://jumpmatome2ch.biz/",
-      "categories": [
-        "anime",
-        "neta"
-      ],
-      "feedCategories": [
-        "キングダム"
-      ],
-      "publishedAt": "2026-12-25T11:05:05.000Z",
-      "firstSeenAt": "2026-12-25T17:33:09.585Z",
-      "fetchedAt": "2026-12-27T21:33:25.340Z",
-      "cached": false
-    },
-    {
-      "id": "matome-33f51f9544f3f2f6",
-      "title": "【朗報】マリオのゲームで最高傑作、決まる",
-      "url": "https://aatyu.livedoor.blog/archives/2179005.html",
-      "sourceId": "gamehard",
-      "sourceName": "ゲーハー黙示録",
-      "sourceUrl": "https://aatyu.livedoor.blog/",
-      "categories": [
-        "game"
-      ],
-      "feedCategories": [
-        "なんでも実況J"
-      ],
-      "publishedAt": "2026-12-25T10:15:45.000Z",
-      "firstSeenAt": "2026-12-25T10:27:10.162Z",
-      "fetchedAt": "2026-12-28T09:02:33.027Z",
-      "cached": false
-    },
-    {
-      "id": "matome-fa9081478c49f660",
-      "title": "俺「RPG買った！Wiki見ながらやるど！宝箱にちゃんと銅の剣入ってる！たのしー」お前ら「何が楽しいんだよ…」←？",
-      "url": "https://aatyu.livedoor.blog/archives/2179004.html",
-      "sourceId": "gamehard",
-      "sourceName": "ゲーハー黙示録",
-      "sourceUrl": "https://aatyu.livedoor.blog/",
-      "categories": [
-        "game"
-      ],
-      "feedCategories": [
-        "VIP"
-      ],
-      "publishedAt": "2026-12-25T08:41:45.000Z",
-      "firstSeenAt": "2026-12-25T10:27:10.162Z",
-      "fetchedAt": "2026-12-28T09:02:33.027Z",
-      "cached": false
-    },
-    {
-      "id": "matome-ce98340886ee5339",
-      "title": "【議論】漫画ってどんなに面白くても「30巻以内」で完結すべきだよな？",
-      "url": "https://nwknews.jp/archives/6280897.html",
-      "sourceId": "nwknews",
-      "sourceName": "哲学ニュースnwk",
-      "sourceUrl": "https://nwknews.jp/",
-      "categories": [
-        "anime"
-      ],
-      "feedCategories": [
-        "アニメ・漫画"
-      ],
-      "publishedAt": "2026-12-25T07:00:49.000Z",
-      "firstSeenAt": "2026-12-25T10:27:10.162Z",
-      "fetchedAt": "2026-12-25T22:20:14.886Z",
-      "cached": false
-    },
-    {
-      "id": "matome-a2223ae0cba25991",
-      "title": "【悲報】ワンピ大好き読者さん、尾田っちになったつもりでルフィのサイン色紙まで描いてしまうｗｗｗ",
-      "url": "https://jumpmatome2ch.biz/archives/471519",
-      "sourceId": "jumpmatome",
-      "sourceName": "ジャンプまとめ速報",
-      "sourceUrl": "https://jumpmatome2ch.biz/",
-      "categories": [
-        "anime",
-        "neta"
-      ],
-      "feedCategories": [
-        "ワンピース"
-      ],
-      "publishedAt": "2026-12-25T05:45:37.000Z",
-      "firstSeenAt": "2026-12-25T10:27:10.162Z",
-      "fetchedAt": "2026-12-27T10:12:35.549Z",
-      "cached": false
+      "cached": true
     }
   ]
 }

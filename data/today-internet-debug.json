@@ -1,39 +1,38 @@
 {
-  "generatedAt": "2027-01-02T08:26:22.993Z",
+  "generatedAt": "2027-01-02T15:47:22.837Z",
   "fallbackUsed": false,
-  "selectedClusterId": "today-cluster-2",
+  "selectedClusterId": "today-cluster-23",
   "selectedTitle": "「マンガ」スタジオ経営シミュレーションゲーム『Manga Artist Tycoon』発表。完成したマンガは実際に読める",
   "candidates": [
     {
-      "clusterId": "today-cluster-2",
+      "clusterId": "today-cluster-23",
       "title": "「マンガ」スタジオ経営シミュレーションゲーム『Manga Artist Tycoon』発表。完成したマンガは実際に読める",
-      "category": "games",
+      "category": "manga",
       "categories": [
-        "games",
         "manga",
+        "games",
         "entertainment",
         "net-culture",
         "general"
       ],
-      "buzzScore": 81.7,
-      "confidence": 0.5,
+      "buzzScore": 67.3,
+      "confidence": 0.38,
       "articleCount": 2,
       "sourceCount": 1,
       "uniqueDomainCount": 1,
       "whyRanked": [
-        "直近数時間で関連記事が増加",
         "既存トレンド指標でも反応が強い",
         "海外SNSでも関連投稿が増加"
       ],
       "scoreBreakdown": {
         "coverage": 3.6,
         "sourceDiversity": 2.3,
-        "trend": 22,
+        "trend": 20.9,
         "internetNativeBoost": 8,
-        "search": 6.5,
-        "social": 8.4,
-        "velocity": 8.3,
-        "freshness": 10,
+        "search": 6.1,
+        "social": 8.3,
+        "velocity": 0,
+        "freshness": 5.5,
         "authority": 1.5,
         "categoryBias": 14,
         "penalty": -3
@@ -47,11 +46,11 @@
       "internalSignalStats": {
         "browseMatchCount": 1,
         "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 24,
+        "repeatedAppearanceScore": 22.2,
         "crossCategoryScore": 100,
-        "archiveHeatScore": 100,
-        "internalSearchScore": 50.6,
-        "internalSocialScore": 65.8
+        "archiveHeatScore": 95,
+        "internalSearchScore": 47.7,
+        "internalSocialScore": 65
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",
@@ -60,8 +59,8 @@
       ]
     },
     {
-      "clusterId": "today-cluster-11",
-      "title": "SixTONESジェシーと綾瀬はるかが結婚を発表　STARTO ENTERTAINMENT、ホリプロを通じてコメント公開",
+      "clusterId": "today-cluster-186",
+      "title": "「ええええぇ??」「また役作り!?」吉沢亮、【国宝】地上波初放送で注目→最新姿に「ふっくらした？」「やっぱりその髪型良い！」",
       "category": "entertainment",
       "categories": [
         "entertainment",
@@ -69,113 +68,8 @@
         "net-culture",
         "general"
       ],
-      "buzzScore": 73.1,
-      "confidence": 0.44,
-      "articleCount": 2,
-      "sourceCount": 1,
-      "uniqueDomainCount": 1,
-      "whyRanked": [
-        "直近数時間で関連記事が増加",
-        "既存トレンド指標でも反応が強い"
-      ],
-      "scoreBreakdown": {
-        "coverage": 3.6,
-        "sourceDiversity": 2.3,
-        "trend": 19.8,
-        "internetNativeBoost": 8,
-        "search": 6,
-        "social": 7,
-        "velocity": 5.3,
-        "freshness": 8.5,
-        "authority": 1.5,
-        "categoryBias": 14,
-        "penalty": -3
-      },
-      "externalSignalStats": {
-        "searchScore": 0,
-        "socialScore": 0,
-        "searchAvailable": false,
-        "socialAvailable": false
-      },
-      "internalSignalStats": {
-        "browseMatchCount": 1,
-        "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 24,
-        "crossCategoryScore": 80,
-        "archiveHeatScore": 90,
-        "internalSearchScore": 47.1,
-        "internalSocialScore": 54.8
-      },
-      "externalSignalErrors": [
-        "search:http 429 Too Many Requests",
-        "reddit:http 403 Blocked",
-        "bluesky:http 403 Forbidden"
-      ]
-    },
-    {
-      "clusterId": "today-cluster-961",
-      "title": "『いないいないばあっ！』3代目“女の子”→現在の姿にSNS騒然「え、まって結婚したの!?」「女優さんみたい」",
-      "category": "net-culture",
-      "categories": [
-        "net-culture",
-        "entertainment",
-        "sns",
-        "general"
-      ],
-      "buzzScore": 68.8,
-      "confidence": 0.39,
-      "articleCount": 2,
-      "sourceCount": 2,
-      "uniqueDomainCount": 2,
-      "whyRanked": [
-        "既存トレンド指標でも反応が強い"
-      ],
-      "scoreBreakdown": {
-        "coverage": 3.6,
-        "sourceDiversity": 4.7,
-        "trend": 22,
-        "internetNativeBoost": 8,
-        "search": 4.7,
-        "social": 5.8,
-        "velocity": 0,
-        "freshness": 3.5,
-        "authority": 2.5,
-        "categoryBias": 14,
-        "penalty": 0
-      },
-      "externalSignalStats": {
-        "searchScore": 0,
-        "socialScore": 0,
-        "searchAvailable": false,
-        "socialAvailable": false
-      },
-      "internalSignalStats": {
-        "browseMatchCount": 0,
-        "archiveMatchCount": 1,
-        "repeatedAppearanceScore": 3,
-        "crossCategoryScore": 80,
-        "archiveHeatScore": 100,
-        "internalSearchScore": 37,
-        "internalSocialScore": 45.4
-      },
-      "externalSignalErrors": [
-        "search:http 429 Too Many Requests",
-        "reddit:http 403 Blocked",
-        "bluesky:http 403 Forbidden"
-      ]
-    },
-    {
-      "clusterId": "today-cluster-246",
-      "title": "「ジェシー結婚した後に言うコメントか」→SixTONESメンバーが“まさかのひと言”　「崩れ落ちた」「それどころじゃないのよ笑」",
-      "category": "sns",
-      "categories": [
-        "sns",
-        "entertainment",
-        "net-culture",
-        "general"
-      ],
-      "buzzScore": 66.9,
-      "confidence": 0.37,
+      "buzzScore": 65.6,
+      "confidence": 0.36,
       "articleCount": 1,
       "sourceCount": 1,
       "uniqueDomainCount": 1,
@@ -186,9 +80,9 @@
       "scoreBreakdown": {
         "coverage": 1.8,
         "sourceDiversity": 2.3,
-        "trend": 20.5,
+        "trend": 19.4,
         "internetNativeBoost": 8,
-        "search": 4.7,
+        "search": 4.4,
         "social": 6,
         "velocity": 2.7,
         "freshness": 8.5,
@@ -207,8 +101,8 @@
         "archiveMatchCount": 1,
         "repeatedAppearanceScore": 6,
         "crossCategoryScore": 80,
-        "archiveHeatScore": 93,
-        "internalSearchScore": 36.4,
+        "archiveHeatScore": 88,
+        "internalSearchScore": 34.7,
         "internalSocialScore": 46.7
       },
       "externalSignalErrors": [
@@ -219,16 +113,16 @@
     },
     {
       "clusterId": "today-cluster-44",
-      "title": "「ファイアーエムブレム 万紫千紅」の感想。私はたぶん，このゲームがけっこう嫌いだが，かなり大好きだ",
-      "category": "games",
+      "title": "SixTONESジェシーと綾瀬はるかが結婚を発表　STARTO ENTERTAINMENT、ホリプロを通じてコメント公開",
+      "category": "entertainment",
       "categories": [
-        "games",
+        "entertainment",
         "sns",
         "net-culture",
         "general"
       ],
-      "buzzScore": 66.8,
-      "confidence": 0.38,
+      "buzzScore": 62.7,
+      "confidence": 0.36,
       "articleCount": 2,
       "sourceCount": 1,
       "uniqueDomainCount": 1,
@@ -238,12 +132,12 @@
       "scoreBreakdown": {
         "coverage": 3.6,
         "sourceDiversity": 2.3,
-        "trend": 20.2,
+        "trend": 18.3,
         "internetNativeBoost": 8,
-        "search": 6.1,
-        "social": 7,
+        "search": 5.6,
+        "social": 6.9,
         "velocity": 0,
-        "freshness": 7,
+        "freshness": 5.5,
         "authority": 1.5,
         "categoryBias": 14,
         "penalty": -3
@@ -257,11 +151,115 @@
       "internalSignalStats": {
         "browseMatchCount": 1,
         "archiveMatchCount": 1,
+        "repeatedAppearanceScore": 22.2,
+        "crossCategoryScore": 80,
+        "archiveHeatScore": 83,
+        "internalSearchScore": 43.5,
+        "internalSocialScore": 54
+      },
+      "externalSignalErrors": [
+        "search:http 429 Too Many Requests",
+        "reddit:http 403 Blocked",
+        "bluesky:http 403 Forbidden"
+      ]
+    },
+    {
+      "clusterId": "today-cluster-40",
+      "title": "冬ごもり特選集：選挙制度　勝手に変えてみた　完全比例代表制なら「自民大敗、高市退陣」？",
+      "category": "politics",
+      "categories": [
+        "politics",
+        "sns",
+        "net-culture",
+        "general"
+      ],
+      "buzzScore": 60.8,
+      "confidence": 0.41,
+      "articleCount": 3,
+      "sourceCount": 2,
+      "uniqueDomainCount": 2,
+      "whyRanked": [
+        "既存トレンド指標でも反応が強い"
+      ],
+      "scoreBreakdown": {
+        "coverage": 5.4,
+        "sourceDiversity": 4.7,
+        "trend": 18,
+        "internetNativeBoost": 8,
+        "search": 5.7,
+        "social": 7,
+        "velocity": 0,
+        "freshness": 5.5,
+        "authority": 2.5,
+        "categoryBias": 4,
+        "penalty": 0
+      },
+      "externalSignalStats": {
+        "searchScore": 0,
+        "socialScore": 0,
+        "searchAvailable": false,
+        "socialAvailable": false
+      },
+      "internalSignalStats": {
+        "browseMatchCount": 1,
+        "archiveMatchCount": 1,
         "repeatedAppearanceScore": 24,
         "crossCategoryScore": 80,
-        "archiveHeatScore": 92,
-        "internalSearchScore": 47.8,
+        "archiveHeatScore": 82,
+        "internalSearchScore": 44.3,
         "internalSocialScore": 54.8
+      },
+      "externalSignalErrors": [
+        "search:http 429 Too Many Requests",
+        "reddit:http 403 Blocked",
+        "bluesky:http 403 Forbidden"
+      ]
+    },
+    {
+      "clusterId": "today-cluster-324",
+      "title": "宅配の人に「今日は何もないよ～」と言われた大型犬→“1秒後の表情”に「配達なくても寄っちゃうな」「近所のアイドルやん」【2026年にねとらぼで読まれた犬記事トップ5】",
+      "category": "entertainment",
+      "categories": [
+        "entertainment",
+        "sns",
+        "net-culture",
+        "general"
+      ],
+      "buzzScore": 59.3,
+      "confidence": 0.31,
+      "articleCount": 1,
+      "sourceCount": 1,
+      "uniqueDomainCount": 1,
+      "whyRanked": [
+        "既存トレンド指標でも反応が強い"
+      ],
+      "scoreBreakdown": {
+        "coverage": 1.8,
+        "sourceDiversity": 2.3,
+        "trend": 17.6,
+        "internetNativeBoost": 8,
+        "search": 4.1,
+        "social": 6,
+        "velocity": 0,
+        "freshness": 7,
+        "authority": 1.5,
+        "categoryBias": 14,
+        "penalty": -3
+      },
+      "externalSignalStats": {
+        "searchScore": 0,
+        "socialScore": 0,
+        "searchAvailable": false,
+        "socialAvailable": false
+      },
+      "internalSignalStats": {
+        "browseMatchCount": 0,
+        "archiveMatchCount": 1,
+        "repeatedAppearanceScore": 6,
+        "crossCategoryScore": 80,
+        "archiveHeatScore": 80,
+        "internalSearchScore": 31.9,
+        "internalSocialScore": 46.7
       },
       "externalSignalErrors": [
         "search:http 429 Too Many Requests",

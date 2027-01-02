@@ -1,9 +1,92 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T20:32:00.379Z",
+  "generatedAt": "2027-01-02T01:48:40.125Z",
   "country": "JP",
   "currency": "JPY",
   "status": "ok",
-  "items": [],
-  "sources": []
+  "items": [
+    {
+      "id": "steam:814380",
+      "appId": 814380,
+      "title": "Sekiro™: Shadows Die Twice - GOTY Edition",
+      "edition": "base-game",
+      "store": "Steam",
+      "platform": "PC",
+      "storeUrl": "https://store.steampowered.com/app/814380/?cc=jp&l=japanese",
+      "regularPrice": 8360,
+      "salePrice": 4180,
+      "discountPercent": 50,
+      "currency": "JPY",
+      "country": "JP",
+      "checkedAt": "2027-01-02T01:48:40.125Z",
+      "endsAt": null,
+      "deadlineSource": null,
+      "freshUntil": "2027-01-02T07:48:40.125Z",
+      "priceValidUntil": "2027-01-03T01:48:40.125Z",
+      "status": "verified",
+      "priceSource": {
+        "url": "https://store.steampowered.com/api/appdetails?appids=814380&cc=jp&l=japanese",
+        "kind": "steam-appdetails"
+      },
+      "thumbnailUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
+      "articleUrls": [
+        "https://news.denfaminicogamer.jp/news/270102b"
+      ],
+      "articles": [
+        {
+          "url": "https://news.denfaminicogamer.jp/news/270102b",
+          "title": "【半額】『SEKIRO』がSteam・PSストアにて50％オフとなるセールが開催中！8360円→「4180円」で購入できる",
+          "publishedAt": "2027-01-02T01:27:28.000Z",
+          "topicId": "auto-games-半額-sekiro-がsteam・psストアにて50-オフとなるセールが開催中-8360円-4180円-で購入できる-news.denfaminicogamer.jp/news/270102b",
+          "gameTitle": "SEKIRO: SHADOWS DIE TWICE"
+        }
+      ],
+      "featuredInArticle": true,
+      "followObservations": [
+        {
+          "identity": {
+            "kind": "steam",
+            "appId": 814380
+          },
+          "kind": "release",
+          "checkedAt": "2027-01-02T01:48:40.125Z",
+          "freshUntil": "2027-01-02T07:48:40.125Z",
+          "date": "2019-03-21",
+          "status": "released",
+          "source": {
+            "kind": "steam-appdetails",
+            "url": "https://store.steampowered.com/api/appdetails?appids=814380&cc=jp&l=japanese",
+            "verified": true
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "article",
+      "url": "https://news.denfaminicogamer.jp/news/270102b",
+      "checkedAt": "2027-01-02T01:48:40.125Z",
+      "status": "ok",
+      "candidates": [
+        {
+          "appId": 814380,
+          "articleGameTitle": "SEKIRO: SHADOWS DIE TWICE"
+        }
+      ]
+    },
+    {
+      "kind": "steam",
+      "appId": 814380,
+      "url": "https://store.steampowered.com/api/appdetails?appids=814380&cc=jp&l=japanese",
+      "checkedAt": "2027-01-02T01:48:40.125Z",
+      "status": "ok",
+      "discounted": true,
+      "articleUrls": [
+        "https://news.denfaminicogamer.jp/news/270102b"
+      ],
+      "deadlineStatus": "unknown",
+      "followUpdateStatus": "none"
+    }
+  ]
 }

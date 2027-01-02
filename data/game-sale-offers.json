@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T01:48:40.125Z",
+  "generatedAt": "2027-01-02T08:33:24.147Z",
   "country": "JP",
   "currency": "JPY",
   "status": "ok",
@@ -18,11 +18,11 @@
       "discountPercent": 50,
       "currency": "JPY",
       "country": "JP",
-      "checkedAt": "2027-01-02T01:48:40.125Z",
+      "checkedAt": "2027-01-02T08:33:24.147Z",
       "endsAt": null,
       "deadlineSource": null,
-      "freshUntil": "2027-01-02T07:48:40.125Z",
-      "priceValidUntil": "2027-01-03T01:48:40.125Z",
+      "freshUntil": "2027-01-02T14:33:24.147Z",
+      "priceValidUntil": "2027-01-03T08:33:24.147Z",
       "status": "verified",
       "priceSource": {
         "url": "https://store.steampowered.com/api/appdetails?appids=814380&cc=jp&l=japanese",
@@ -49,8 +49,8 @@
             "appId": 814380
           },
           "kind": "release",
-          "checkedAt": "2027-01-02T01:48:40.125Z",
-          "freshUntil": "2027-01-02T07:48:40.125Z",
+          "checkedAt": "2027-01-02T08:33:24.147Z",
+          "freshUntil": "2027-01-02T14:33:24.147Z",
           "date": "2019-03-21",
           "status": "released",
           "source": {
@@ -65,8 +65,15 @@
   "sources": [
     {
       "kind": "article",
+      "url": "https://automaton-media.com/articles/newsjp/20270102-488139",
+      "checkedAt": "2027-01-02T08:33:24.147Z",
+      "status": "ok",
+      "candidates": []
+    },
+    {
+      "kind": "article",
       "url": "https://news.denfaminicogamer.jp/news/270102b",
-      "checkedAt": "2027-01-02T01:48:40.125Z",
+      "checkedAt": "2027-01-02T08:33:24.147Z",
       "status": "ok",
       "candidates": [
         {
@@ -79,7 +86,7 @@
       "kind": "steam",
       "appId": 814380,
       "url": "https://store.steampowered.com/api/appdetails?appids=814380&cc=jp&l=japanese",
-      "checkedAt": "2027-01-02T01:48:40.125Z",
+      "checkedAt": "2027-01-02T08:33:24.147Z",
       "status": "ok",
       "discounted": true,
       "articleUrls": [
